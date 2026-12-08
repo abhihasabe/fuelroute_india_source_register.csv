@@ -1,0 +1,28 @@
+name: Build CNG State UT Excel Workbook
+on:
+  push:
+    branches: [feat/single-national-cng-register]
+    paths:
+      - 'data/cng_stations.json'
+      - 'scripts/export_cng_state_workbook.py'
+      - '.github/workflows/build-cng-state-workbook.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+actions: read
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install openpyxl
+      - run: python scripts/export_cng_state_workbook.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fuelroute-cng-state-ut-workbook
+          path: exports/FuelRoute_India_CNG_Pumps_By_State_UT.xlsx
+          if-no-files-found: error
+          retention-days: 30
