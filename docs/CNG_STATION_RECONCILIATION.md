@@ -206,3 +206,21 @@ Captured the published city/area labels from the CNGRadar state pages for Rajast
 Each state's sum of city/area counts matches the page headline at capture time. These are publisher aggregates, not station-level records or independently verified counts. All rows remain `city_aggregate_not_station_rows`, `source_claim_unverified` and `not_reconciled_to_lgd`; none are merged into `data/cng_stations.json`. Source labels such as industrial areas, localities and urban names are retained verbatim and must not be assumed to be LGD districts or municipalities. Recheck the live source before using these values operationally.
 
 Sources: [Rajasthan](https://www.cngradar.in/state/rajasthan), [Tamil Nadu](https://www.cngradar.in/state/tamil-nadu), [Madhya Pradesh](https://www.cngradar.in/state/madhya-pradesh), [Punjab](https://www.cngradar.in/state/punjab), [CNGRadar methodology](https://cngradar.in/methodology).
+
+
+## First station-detail candidate sample — four priority cities
+
+Added `data/cng_source_station_detail_candidates_cngradar_sample.csv` with 13 station-detail candidates: Jaipur (4), Chennai (3), Indore (4) and Patiala (2). Each row stores the publisher's detail URL, source name, operator/fuel claims, verbatim address, coordinates, pincode/indicative price where present, and explicit verification/geographic review statuses.
+
+These are **not verified production outlets**. All 13 remain `source_claim_unverified`; all official operator cross-checks remain `not_yet_station_matched`. No candidate was merged into `data/cng_stations.json`.
+
+### Geographic and source-quality exceptions to resolve
+- Jaipur's Mohini Filling Station is listed under Jaipur but its source address says Kothputli; hold district assignment for spatial/LGD review.
+- Jaipur's RSGL listing needs direct operator confirmation because the Rajasthan government CGD directory identifies RSGL's authorized area as Kota City; the directory mismatch is a review flag, not proof the station claim is false.
+- Chennai entries at Thirumazhisai and Siruseri/Egattur are listed under Chennai but need exact district/GA reconciliation.
+- Indore's Adani Gas entry has a serious internal inconsistency: its address names Tikamgarh while the city label is Indore and the listed coordinates are near Indore. Quarantine from geographic assignment.
+- Patiala's Sandhu Filling Station address says Rajpura while its city label is Patiala; resolve the exact district/locality from coordinates.
+
+CNGRadar explicitly describes its locations/prices as indicative and says it does not report real-time station status or queue length. Official operator matching and spatial review are still required before any production promotion.
+
+Source city indexes: [Jaipur](https://www.cngradar.in/city/jaipur), [Chennai](https://www.cngradar.in/city/chennai), [Indore](https://www.cngradar.in/city/indore), [Patiala](https://www.cngradar.in/city/patiala). Official jurisdiction reference: [Rajasthan government CGD entity directory](https://cgd.rajasthan.gov.in/Home/Servicespage) and [PNGRB entity weblinks](https://www.pngrb.gov.in/eng-web/entity-weblinks.html).
