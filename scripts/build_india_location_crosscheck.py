@@ -9,7 +9,7 @@ ADMIN.mkdir(parents=True,exist_ok=True); REPORTS.mkdir(parents=True,exist_ok=Tru
 UPSTREAM="https://raw.githubusercontent.com/vanga/india-local-government-directory/main/data/"
 ATTRIBUTION="Local Government Directory (LGD), Government of India"
 EXPECTED=["Andaman and Nicobar Islands","Andhra Pradesh","Arunachal Pradesh","Assam","Bihar","Chandigarh","Chhattisgarh","Dadra and Nagar Haveli and Daman and Diu","Delhi","Goa","Gujarat","Haryana","Himachal Pradesh","Jammu and Kashmir","Jharkhand","Karnataka","Kerala","Ladakh","Lakshadweep","Madhya Pradesh","Maharashtra","Manipur","Meghalaya","Mizoram","Nagaland","Odisha","Puducherry","Punjab","Rajasthan","Sikkim","Tamil Nadu","Telangana","Tripura","Uttar Pradesh","Uttarakhand","West Bengal"]
-ALIASES={"jammukashmir":"jammuandkashmir","orissa":"odisha","pondicherry":"puducherry","uttaranchal":"uttarakhand","nctofdelhi":"delhi","thedadraandnagarhavelianddamanddiu":"dadraandnagarhavelianddamanddiu"}
+ALIASES={"jammukashmir":"jammuandkashmir","orissa":"odisha","pondicherry":"puducherry","uttaranchal":"uttarakhand","nctofdelhi":"delhi","thedadraandnagarhavelianddamananddiu":"dadraandnagarhavelianddamananddiu"}
 def norm(v):
  s=re.sub(r"[^a-z0-9]","",str(v or "").lower()); return ALIASES.get(s,s)
 def readj(p): return json.loads(p.read_text(encoding="utf-8"))
@@ -63,7 +63,7 @@ writecsv(REPORTS/"india_admin_coverage_by_state.csv",state_rows,["state_code","s
 # Cross-check every station row; exact matches only. Unmatched cities can be valid
 # localities not represented by the ULB/subdistrict/village name layers.
 datasets=[("cng",DATA/"cng_stations.json","json"),("ev",DATA/"ev_charging_stations.csv","csv"),("petrol",DATA/"petrol_stations.csv","csv"),("diesel",DATA/"diesel_stations.csv","csv")]
-summary=Counter(); reviews=[]; fields=["dataset","station_id","station_name","state","district","place","state_match","district_match","place_match","review_reason","source_url"]
+summary=Counter(); reviews=[]; state_station=Counter(); district_station=Counter(); place_station=Counter(); fields=["dataset","station_id","station_name","state","district","place","state_match","district_match","place_match","review_reason","source_url"]
 for ds,path,kind in datasets:
  if not path.exists(): continue
  if kind=="json": records=readj(path)
@@ -90,6 +90,24 @@ for ds,path,kind in datasets:
     if any(p in names for (state_code,_),names in subdistrict_names_by_district.items() if state_code==code):
      kinds.append("subdistrict_state_only_candidate")
   smatch=bool(st); pmatch=bool(kinds); reasons=[]
+  lat=row.get("latitude") or row.get("lat") or ""; lon=row.get("longitude") or row.get("lon") or row.get("lng") or ""
+  state_key=(ds,code if code else "UNMATCHED",st["name"] if st else (state or "NOT_SUPPLIED"))
+  state_station[(state_key,"records")]+=1
+  state_station[(state_key,"district_matched")]+=int(dmatch)
+  state_station[(state_key,"place_matched")]+=int(pmatch)
+  state_station[(state_key,"district_missing")]+=int(not bool(district))
+  state_station[(state_key,"place_missing")]+=int(not bool(place))
+  state_station[(state_key,"coordinates_missing")]+=int(not (lat and lon))
+  district_key=(ds,code if code else "UNMATCHED",str(district_obj.get("code") or "") if district_obj else "",district_obj.get("name") if district_obj else (district or "NOT_SUPPLIED"))
+  district_station[(district_key,"records")]+=1
+  district_station[(district_key,"district_matched")]+=int(dmatch)
+  district_station[(district_key,"place_matched")]+=int(pmatch)
+  district_station[(district_key,"place_missing")]+=int(not bool(place))
+  district_station[(district_key,"coordinates_missing")]+=int(not (lat and lon))
+  if place:
+   place_key=(ds,code if code else "UNMATCHED",st["name"] if st else state,district_obj.get("name") if district_obj else district,place)
+   place_station[(place_key,"records")]+=1
+   place_station[(place_key,"place_matched")]+=int(pmatch)
   if not smatch: reasons.append("state_not_exactly_matched_to_LGD")
   if not district: reasons.append("district_not_supplied_by_source")
   elif not dmatch: reasons.append("district_not_exactly_matched_to_LGD")
@@ -110,8 +128,27 @@ for ds,_,_ in datasets:
  if not n: continue
  summary_rows.append({"dataset":ds,"records":n,"state_exact_match":summary[(ds,"state_match")],"district_supplied":summary[(ds,"district_supplied")],"district_exact_match":summary[(ds,"district_match")],"place_supplied":summary[(ds,"place_supplied")],"place_exact_match":summary[(ds,"place_match")],"review_queue_rows":sum(1 for x in reviews if x["dataset"]==ds),"interpretation":"Hierarchical exact-name comparison; ULB source has state scope only because districtCode is absent; unmatched names may be legitimate localities."})
 writecsv(REPORTS/"station_location_crosscheck_summary.csv",summary_rows,["dataset","records","state_exact_match","district_supplied","district_exact_match","place_supplied","place_exact_match","review_queue_rows","interpretation"])
+# Nationwide station coverage reports, with zero-count administrative districts retained.
+state_rows_out=[]
+for ds,_,_ in datasets:
+ for st in states:
+  code=str(st["code"]); sk=(ds,code,st["name"])
+  state_rows_out.append({"dataset":ds,"state_code":code,"state_name":st["name"],"station_records":state_station[(sk,"records")],"district_matched_records":state_station[(sk,"district_matched")],"place_matched_records":state_station[(sk,"place_matched")],"district_missing_records":state_station[(sk,"district_missing")],"place_missing_records":state_station[(sk,"place_missing")],"coordinates_missing_records":state_station[(sk,"coordinates_missing")]})
+writecsv(REPORTS/"station_coverage_by_state.csv",state_rows_out,["dataset","state_code","state_name","station_records","district_matched_records","place_matched_records","district_missing_records","place_missing_records","coordinates_missing_records"])
+district_rows_out=[]
+for ds,_,_ in datasets:
+ for d in districts:
+  code=str(d.get("stateCode") or ""); so=next((x for x in states if str(x["code"])==code),{})
+  dk=(ds,code,str(d.get("code") or ""),d.get("name",""))
+  district_rows_out.append({"dataset":ds,"state_code":code,"state_name":so.get("name",""),"district_code":dk[2],"district_name":dk[3],"station_records":district_station[(dk,"records")],"district_matched_records":district_station[(dk,"district_matched")],"place_matched_records":district_station[(dk,"place_matched")],"place_missing_records":district_station[(dk,"place_missing")],"coordinates_missing_records":district_station[(dk,"coordinates_missing")]})
+writecsv(REPORTS/"station_coverage_by_district.csv",district_rows_out,["dataset","state_code","state_name","district_code","district_name","station_records","district_matched_records","place_matched_records","place_missing_records","coordinates_missing_records"])
+place_rows_out=[]
+for key in set(k[0] for k in place_station):
+ place_rows_out.append({"dataset":key[0],"state_code":key[1],"state_name":key[2],"district_name":key[3],"place_name":key[4],"station_records":place_station[(key,"records")],"place_matched_records":place_station[(key,"place_matched")]})
+writecsv(REPORTS/"station_coverage_by_place.csv",place_rows_out,["dataset","state_code","state_name","district_name","place_name","station_records","place_matched_records"])
+
 source_meta={"administrative_standard":"Local Government Directory (LGD), Government of India","official_source":"https://lgdirectory.gov.in/","open_data_catalog":"https://data.gov.in/catalog/local-government-directory-lgd","village_source_mirror":"https://github.com/vanga/india-local-government-directory","village_source_metadata":meta,"village_parquet_sha256_verified":digest,"state_district_subdistrict_ulb_snapshot":"2026-09-23","attribution_required":"Local Government Directory (LGD), Government of India","limitations":["LGD administrative names and codes are not fuel-station inventories.","Village export may lag the latest LGD portal.","Urban Local Bodies are separate from revenue villages; informal city/locality names may not exactly equal ULB names.","A station place-name match does not prove that the station exists, is open, or dispenses a fuel.","Do not auto-delete nearby station records or overwrite original source fields based only on name matching."]}
 (ADMIN/"source_metadata.json").write_text(json.dumps(source_meta,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
-result={"states_in_directory":len(states),"expected_state_ut_names":len(EXPECTED),"districts":len(districts),"subdistricts":len(subdistricts),"urban_local_bodies":len(ulbs),"villages":len(villages),"village_snapshot_generated_at":meta.get("generated_at"),"station_records_crosschecked":sum(summary[(d,"records")] for d,_,_ in datasets),"station_records_in_review_queue":len(reviews),"files":["data/admin/villages.csv.gz","reports/india_admin_coverage_by_state.csv","reports/station_location_crosscheck_summary.csv","reports/station_location_review_queue.csv.gz"]}
+result={"states_in_directory":len(states),"expected_state_ut_names":len(EXPECTED),"districts":len(districts),"subdistricts":len(subdistricts),"urban_local_bodies":len(ulbs),"villages":len(villages),"village_snapshot_generated_at":meta.get("generated_at"),"station_records_crosschecked":sum(summary[(d,"records")] for d,_,_ in datasets),"station_records_in_review_queue":len(reviews),"files":["data/admin/villages.csv.gz","reports/india_admin_coverage_by_state.csv","reports/station_location_crosscheck_summary.csv","reports/station_location_review_queue.csv.gz","reports/station_coverage_by_state.csv","reports/station_coverage_by_district.csv","reports/station_coverage_by_place.csv"]}
 (REPORTS/"india_location_crosscheck_summary.json").write_text(json.dumps(result,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
 print(json.dumps(result,indent=2))
