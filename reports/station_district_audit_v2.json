@@ -1,0 +1,181 @@
+{
+  "method": "Independent rebuild from station inventories and LGD state/district masters",
+  "states_in_LGD_master": 36,
+  "districts_in_LGD_master": 784,
+  "datasets": [
+    {
+      "dataset": "cng",
+      "station_records": 1499,
+      "records_with_exact_LGD_district_match": 2,
+      "records_not_counted_in_an_LGD_district": 1497,
+      "LGD_districts_with_one_or_more_matched_records": 1,
+      "LGD_districts_with_zero_exact_matches": 783,
+      "review_queue_records": 1497,
+      "warning": "Coverage is based on existing inventory records and exact normalized district names, not an independent census of operating stations."
+    },
+    {
+      "dataset": "ev",
+      "station_records": 30601,
+      "records_with_exact_LGD_district_match": 24266,
+      "records_not_counted_in_an_LGD_district": 6335,
+      "LGD_districts_with_one_or_more_matched_records": 561,
+      "LGD_districts_with_zero_exact_matches": 223,
+      "review_queue_records": 13391,
+      "warning": "Coverage is based on existing inventory records and exact normalized district names, not an independent census of operating stations."
+    },
+    {
+      "dataset": "petrol",
+      "station_records": 87953,
+      "records_with_exact_LGD_district_match": 67654,
+      "records_not_counted_in_an_LGD_district": 20299,
+      "LGD_districts_with_one_or_more_matched_records": 674,
+      "LGD_districts_with_zero_exact_matches": 110,
+      "review_queue_records": 87953,
+      "warning": "Coverage is based on existing inventory records and exact normalized district names, not an independent census of operating stations."
+    },
+    {
+      "dataset": "diesel",
+      "station_records": 87953,
+      "records_with_exact_LGD_district_match": 67654,
+      "records_not_counted_in_an_LGD_district": 20299,
+      "LGD_districts_with_one_or_more_matched_records": 674,
+      "LGD_districts_with_zero_exact_matches": 110,
+      "review_queue_records": 87953,
+      "warning": "Coverage is based on existing inventory records and exact normalized district names, not an independent census of operating stations."
+    }
+  ],
+  "unmatched_issue_counts": [
+    {
+      "dataset": "cng",
+      "issue": "district_missing_in_station_source",
+      "records": 821
+    },
+    {
+      "dataset": "cng",
+      "issue": "district_missing_in_station_source;city_town_village_missing",
+      "records": 670
+    },
+    {
+      "dataset": "cng",
+      "issue": "state_unmatched_to_LGD;district_missing_in_station_source;city_town_village_missing",
+      "records": 6
+    },
+    {
+      "dataset": "diesel",
+      "issue": "city_town_village_missing",
+      "records": 66552
+    },
+    {
+      "dataset": "diesel",
+      "issue": "city_town_village_missing;coordinates_missing",
+      "records": 1102
+    },
+    {
+      "dataset": "diesel",
+      "issue": "district_missing_in_station_source;city_town_village_missing",
+      "records": 2241
+    },
+    {
+      "dataset": "diesel",
+      "issue": "district_unmatched_to_LGD_within_state;city_town_village_missing",
+      "records": 16685
+    },
+    {
+      "dataset": "diesel",
+      "issue": "district_unmatched_to_LGD_within_state;city_town_village_missing;coordinates_missing",
+      "records": 366
+    },
+    {
+      "dataset": "diesel",
+      "issue": "state_missing;district_missing_in_station_source;city_town_village_missing",
+      "records": 1007
+    },
+    {
+      "dataset": "ev",
+      "issue": "city_town_village_missing",
+      "records": 7056
+    },
+    {
+      "dataset": "ev",
+      "issue": "district_missing_in_station_source",
+      "records": 163
+    },
+    {
+      "dataset": "ev",
+      "issue": "district_missing_in_station_source;city_town_village_missing",
+      "records": 69
+    },
+    {
+      "dataset": "ev",
+      "issue": "district_unmatched_to_LGD_within_state",
+      "records": 3937
+    },
+    {
+      "dataset": "ev",
+      "issue": "district_unmatched_to_LGD_within_state;city_town_village_missing",
+      "records": 2076
+    },
+    {
+      "dataset": "ev",
+      "issue": "state_missing;district_missing_in_station_source",
+      "records": 5
+    },
+    {
+      "dataset": "ev",
+      "issue": "state_missing;district_missing_in_station_source;city_town_village_missing",
+      "records": 2
+    },
+    {
+      "dataset": "ev",
+      "issue": "state_unmatched_to_LGD;district_unmatched_to_LGD_within_state",
+      "records": 78
+    },
+    {
+      "dataset": "ev",
+      "issue": "state_unmatched_to_LGD;district_unmatched_to_LGD_within_state;city_town_village_missing",
+      "records": 5
+    },
+    {
+      "dataset": "petrol",
+      "issue": "city_town_village_missing",
+      "records": 66552
+    },
+    {
+      "dataset": "petrol",
+      "issue": "city_town_village_missing;coordinates_missing",
+      "records": 1102
+    },
+    {
+      "dataset": "petrol",
+      "issue": "district_missing_in_station_source;city_town_village_missing",
+      "records": 2241
+    },
+    {
+      "dataset": "petrol",
+      "issue": "district_unmatched_to_LGD_within_state;city_town_village_missing",
+      "records": 16685
+    },
+    {
+      "dataset": "petrol",
+      "issue": "district_unmatched_to_LGD_within_state;city_town_village_missing;coordinates_missing",
+      "records": 366
+    },
+    {
+      "dataset": "petrol",
+      "issue": "state_missing;district_missing_in_station_source;city_town_village_missing",
+      "records": 1007
+    }
+  ],
+  "outputs": [
+    "reports/station_coverage_by_district_validated.csv",
+    "reports/district_zero_station_candidates.csv",
+    "reports/station_location_review_queue_v2.csv",
+    "reports/station_district_reconciliation_summary_v2.csv"
+  ],
+  "safety": [
+    "No station records are changed or deleted.",
+    "No district is inferred from a city name or unverified coordinate.",
+    "Zero-match districts are investigation candidates, not confirmed station-free districts.",
+    "Petrol and diesel inventories are audited separately as fuel declarations, not counted as independent physical outlets."
+  ]
+}

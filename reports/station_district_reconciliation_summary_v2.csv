@@ -1,0 +1,5 @@
+﻿dataset,station_records,records_with_exact_LGD_district_match,records_not_counted_in_an_LGD_district,LGD_districts_with_one_or_more_matched_records,LGD_districts_with_zero_exact_matches,review_queue_records,warning
+cng,1499,2,1497,1,783,1497,"Coverage is based on existing inventory records and exact normalized district names, not an independent census of operating stations."
+ev,30601,24266,6335,561,223,13391,"Coverage is based on existing inventory records and exact normalized district names, not an independent census of operating stations."
+petrol,87953,67654,20299,674,110,87953,"Coverage is based on existing inventory records and exact normalized district names, not an independent census of operating stations."
+diesel,87953,67654,20299,674,110,87953,"Coverage is based on existing inventory records and exact normalized district names, not an independent census of operating stations."
