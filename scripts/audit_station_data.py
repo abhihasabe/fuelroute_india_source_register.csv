@@ -15,7 +15,11 @@ STATES = {
 UTS = {"Andaman and Nicobar Islands","Chandigarh","Dadra and Nagar Haveli and Daman and Diu",
 "Delhi","Jammu and Kashmir","Ladakh","Lakshadweep","Puducherry"}
 ALIASES = {"Jammu & Kashmir":"Jammu and Kashmir","NCT of Delhi":"Delhi","New Delhi":"Delhi",
-"Dadra & Nagar Haveli and Daman & Diu":"Dadra and Nagar Haveli and Daman and Diu"}
+"Dadra & Nagar Haveli and Daman & Diu":"Dadra and Nagar Haveli and Daman and Diu",
+"Daman & Diu":"Dadra and Nagar Haveli and Daman and Diu","Daman and Diu":"Dadra and Nagar Haveli and Daman and Diu",
+"Dadara & Nagar Havelli":"Dadra and Nagar Haveli and Daman and Diu",
+"Andaman & Nicobar Island":"Andaman and Nicobar Islands","Andaman and Nicobar Islands":"Andaman and Nicobar Islands",
+"Andaman and Nicobar Island":"Andaman and Nicobar Islands","Arunanchal Pradesh":"Arunachal Pradesh","Tamilnadu":"Tamil Nadu"}
 REQUIRED = {
 "petrol_stations.csv":{"source","source_id","brand","name","lat","lon","state","district","petrol_declaration"},
 "diesel_stations.csv":{"source","source_id","brand","name","lat","lon","state","district","diesel_declaration"},
