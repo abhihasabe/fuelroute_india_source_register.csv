@@ -620,7 +620,7 @@ cng,1,Jammu And Kashmir,624,Samba,0,zero_exact_matches_in_current_inventory,Zero
 cng,21,Odisha,371,Sambalpur,0,zero_exact_matches_in_current_inventory,Zero means no current inventory row matched this LGD district code; it does not prove no station exists.
 cng,9,Uttar Pradesh,659,Sambhal,0,zero_exact_matches_in_current_inventory,Zero means no current inventory row matched this LGD district code; it does not prove no station exists.
 cng,36,Telangana,691,Sangareddy,0,zero_exact_matches_in_current_inventory,Zero means no current inventory row matched this LGD district code; it does not prove no station exists.
-cng,27,Maharashtra,493,Sangli,2,matched_records_present,Zero means no current inventory row matched this LGD district code; it does not prove no station exists.
+cng,27,Maharashtra,493,Sangli,0,zero_exact_matches_in_current_inventory,Zero means no current inventory row matched this LGD district code; it does not prove no station exists.
 cng,3,Punjab,43,Sangrur,0,zero_exact_matches_in_current_inventory,Zero means no current inventory row matched this LGD district code; it does not prove no station exists.
 cng,9,Uttar Pradesh,178,Sant Kabir Nagar,0,zero_exact_matches_in_current_inventory,Zero means no current inventory row matched this LGD district code; it does not prove no station exists.
 cng,20,Jharkhand,341,Saraikela Kharsawan,0,zero_exact_matches_in_current_inventory,Zero means no current inventory row matched this LGD district code; it does not prove no station exists.

@@ -1,5 +1,5 @@
 dataset,records,state_exact_match,district_supplied,district_exact_match,place_supplied,place_exact_match,review_queue_rows,interpretation
-cng,1499,1493,2,2,823,434,1497,Hierarchical exact-name comparison; ULB source has state scope only because districtCode is absent; unmatched names may be legitimate localities.
+cng,1497,1491,0,0,821,432,1497,Hierarchical exact-name comparison; ULB source has state scope only because districtCode is absent; unmatched names may be legitimate localities.
 ev,30601,30511,30362,24266,21393,14096,21959,Hierarchical exact-name comparison; ULB source has state scope only because districtCode is absent; unmatched names may be legitimate localities.
 petrol,87953,86946,84705,67217,0,0,87953,Hierarchical exact-name comparison; ULB source has state scope only because districtCode is absent; unmatched names may be legitimate localities.
 diesel,87953,86946,84705,67217,0,0,87953,Hierarchical exact-name comparison; ULB source has state scope only because districtCode is absent; unmatched names may be legitimate localities.

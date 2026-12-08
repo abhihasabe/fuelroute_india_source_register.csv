@@ -5,11 +5,11 @@
   "datasets": [
     {
       "dataset": "cng",
-      "station_records": 1499,
-      "records_with_exact_LGD_district_match": 2,
+      "station_records": 1497,
+      "records_with_exact_LGD_district_match": 0,
       "records_not_counted_in_an_LGD_district": 1497,
-      "LGD_districts_with_one_or_more_matched_records": 1,
-      "LGD_districts_with_zero_exact_matches": 783,
+      "LGD_districts_with_one_or_more_matched_records": 0,
+      "LGD_districts_with_zero_exact_matches": 784,
       "review_queue_records": 1497,
       "warning": "Coverage is based on existing inventory records and exact normalized district names, not an independent census of operating stations."
     },

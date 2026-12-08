@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:45:01.208604+00:00",
+  "generated_at": "2026-12-08T20:43:08.549579+00:00",
   "expected_geographies": {
     "states": 28,
     "union_territories": 8,
@@ -7677,7 +7677,7 @@
       ]
     },
     "cng_stations.json": {
-      "records": 1499,
+      "records": 1497,
       "coverage": {
         "states_present": [
           "Andaman and Nicobar Islands",
@@ -7736,7 +7736,7 @@
           "Karnataka": 48,
           "Kerala": 61,
           "Madhya Pradesh": 49,
-          "Maharashtra": 177,
+          "Maharashtra": 175,
           "Manipur": 5,
           "Meghalaya": 12,
           "Mizoram": 1,
@@ -7751,9 +7751,7 @@
           "Uttarakhand": 27,
           "West Bengal": 5
         },
-        "districts_by_state": {
-          "Maharashtra": 1
-        },
+        "districts_by_state": {},
         "cities_by_state": {
           "Andhra Pradesh": 1,
           "Arunachal Pradesh": 1,
@@ -7768,7 +7766,7 @@
           "Karnataka": 4,
           "Kerala": 9,
           "Madhya Pradesh": 8,
-          "Maharashtra": 95,
+          "Maharashtra": 94,
           "Meghalaya": 3,
           "Odisha": 36,
           "Punjab": 1,
@@ -7779,8 +7777,8 @@
           "Uttar Pradesh": 21,
           "Uttarakhand": 3
         },
-        "unique_districts": 1,
-        "unique_cities": 245,
+        "unique_districts": 0,
+        "unique_cities": 244,
         "blank_state": 0,
         "blank_district": 1497,
         "blank_city": 676
@@ -7794,8 +7792,7 @@
         "osm_allstations": 39,
         "gail_pdf": 217,
         "mngl": 122,
-        "igl_mgl": 4,
-        "cngwala": 2
+        "igl_mgl": 4
       },
       "generic_or_blank_names_row_numbers": [
         9,
@@ -7963,11 +7960,11 @@
     ]
   },
   "cng_verification": {
-    "records_queued": 1499,
+    "records_queued": 1497,
     "verified_as_actual_cng_dispensers": 0,
     "status": "not_verified_by_available_dataset",
     "priority_counts": {
-      "normal": 1177,
+      "normal": 1175,
       "high": 322
     },
     "source_counts": {
@@ -7979,8 +7976,7 @@
       "osm_allstations": 39,
       "gail_pdf": 217,
       "mngl": 122,
-      "igl_mgl": 4,
-      "cngwala": 2
+      "igl_mgl": 4
     },
     "required_evidence": [
       "operator or CGD company station locator / official station list",
