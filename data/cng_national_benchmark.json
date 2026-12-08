@@ -1,0 +1,31 @@
+{
+  "dataset": "FuelRoute India CNG national reconciliation benchmark",
+  "benchmark_type": "aggregate_only_not_station_inventory",
+  "as_of": "2026-10",
+  "cng_station_count": 9338,
+  "source_authority": "Petroleum and Natural Gas Regulatory Board (PNGRB)",
+  "source_entity": "CGD entities",
+  "source_url": "https://pngrb.gov.in/eng-web/",
+  "retrieved_on": "2026-12-09",
+  "comparison_points": [
+    {
+      "as_of": "2026-09",
+      "cng_station_count": 9266,
+      "source_url": "https://pngrb.gov.in/data-bank/20260931-CGD-MIS.pdf"
+    },
+    {
+      "as_of": "2026-06-30",
+      "cng_station_count": 9026,
+      "source_url": "https://pngrb.gov.in/data-bank/20261028-CGD-Q1.pdf"
+    }
+  ],
+  "station_level_file_published_by_pngrB": false,
+  "notes": [
+    "The October 2026 figure is an aggregate dashboard statistic sourced from CGD entities.",
+    "Do not generate placeholder rows to make the station register total equal 9,338.",
+    "The September PNGRB CGD MIS report includes GA/entity-level station achievement totals, not individual retail outlet names or coordinates.",
+    "Obtain station-level submissions directly from PNGRB/authorized CGD entities or capture official operator station locators.",
+    "A FuelRoute station record must retain source URL, source station ID where available, retrieval timestamp, coordinate provenance, verification status and availability status."
+  ],
+  "contact_for_official_clarification": "e-statistics@pngrb.gov.in"
+}
