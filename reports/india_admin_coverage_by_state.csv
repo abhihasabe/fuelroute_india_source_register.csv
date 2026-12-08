@@ -35,4 +35,3 @@ state_code,state_name,state_type,district_count,subdistrict_count,urban_local_bo
 9,Uttar Pradesh,S,75,350,770,110274,matched
 5,Uttarakhand,S,13,129,107,17343,matched
 19,West Bengal,S,23,346,128,41006,matched
-,Dadra and Nagar Haveli and Daman and Diu,,0,0,0,0,missing_from_state_master

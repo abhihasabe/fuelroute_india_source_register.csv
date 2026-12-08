@@ -12,6 +12,9 @@
     "data/admin/villages.csv.gz",
     "reports/india_admin_coverage_by_state.csv",
     "reports/station_location_crosscheck_summary.csv",
-    "reports/station_location_review_queue.csv.gz"
+    "reports/station_location_review_queue.csv.gz",
+    "reports/station_coverage_by_state.csv",
+    "reports/station_coverage_by_district.csv",
+    "reports/station_coverage_by_place.csv"
   ]
 }

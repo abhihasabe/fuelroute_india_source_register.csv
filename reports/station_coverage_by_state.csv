@@ -1,0 +1,145 @@
+dataset,state_code,state_name,station_records,district_matched_records,place_matched_records,district_missing_records,place_missing_records,coordinates_missing_records
+cng,35,Andaman And Nicobar Islands,1,0,0,1,1,0
+cng,28,Andhra Pradesh,46,0,46,46,0,0
+cng,12,Arunachal Pradesh,14,0,0,14,13,0
+cng,18,Assam,101,0,1,101,91,0
+cng,10,Bihar,19,0,19,19,0,0
+cng,4,Chandigarh,45,0,17,45,26,0
+cng,22,Chhattisgarh,109,0,3,109,103,0
+cng,7,Delhi,85,0,2,85,77,0
+cng,30,Goa,0,0,0,0,0,0
+cng,24,Gujarat,115,0,63,115,48,0
+cng,6,Haryana,63,0,31,63,23,0
+cng,2,Himachal Pradesh,0,0,0,0,0,0
+cng,1,Jammu And Kashmir,0,0,0,0,0,0
+cng,20,Jharkhand,23,0,1,23,6,0
+cng,29,Karnataka,48,0,0,48,6,0
+cng,32,Kerala,61,0,48,61,8,0
+cng,37,Ladakh,0,0,0,0,0,0
+cng,31,Lakshadweep,0,0,0,0,0,0
+cng,23,Madhya Pradesh,49,0,26,49,6,0
+cng,27,Maharashtra,177,2,88,175,28,0
+cng,14,Manipur,5,0,0,5,5,0
+cng,17,Meghalaya,12,0,1,12,9,0
+cng,15,Mizoram,1,0,0,1,1,0
+cng,13,Nagaland,9,0,0,9,9,0
+cng,21,Odisha,164,0,65,164,85,0
+cng,34,Puducherry,0,0,0,0,0,0
+cng,3,Punjab,7,0,0,7,6,0
+cng,8,Rajasthan,38,0,3,38,24,0
+cng,11,Sikkim,0,0,0,0,0,0
+cng,33,Tamil Nadu,99,0,0,99,19,0
+cng,36,Telangana,12,0,0,12,2,0
+cng,38,The Dadra And Nagar Haveli And Daman And Diu,0,0,0,0,0,0
+cng,16,Tripura,7,0,0,7,2,0
+cng,9,Uttar Pradesh,151,0,12,151,65,0
+cng,5,Uttarakhand,27,0,8,27,2,0
+cng,19,West Bengal,5,0,0,5,5,0
+ev,35,Andaman And Nicobar Islands,0,0,0,0,0,0
+ev,28,Andhra Pradesh,1218,1067,407,19,398,0
+ev,12,Arunachal Pradesh,0,0,0,0,0,0
+ev,18,Assam,369,275,196,2,95,0
+ev,10,Bihar,430,397,242,1,131,0
+ev,4,Chandigarh,63,63,44,0,13,0
+ev,22,Chhattisgarh,382,285,204,1,150,0
+ev,7,Delhi,1070,1029,65,29,372,0
+ev,30,Goa,221,214,36,7,86,0
+ev,24,Gujarat,1934,1421,800,2,625,0
+ev,6,Haryana,1299,892,692,15,263,0
+ev,2,Himachal Pradesh,171,146,110,1,32,0
+ev,1,Jammu And Kashmir,130,112,37,3,48,0
+ev,20,Jharkhand,256,199,128,2,74,0
+ev,29,Karnataka,2831,781,503,15,1132,0
+ev,32,Kerala,3238,3229,2103,9,629,0
+ev,37,Ladakh,0,0,0,0,0,0
+ev,31,Lakshadweep,0,0,0,0,0,0
+ev,23,Madhya Pradesh,1351,1324,855,1,426,0
+ev,27,Maharashtra,4034,3431,1702,33,1391,0
+ev,14,Manipur,42,41,27,1,3,0
+ev,17,Meghalaya,62,61,6,1,16,0
+ev,15,Mizoram,44,42,28,0,14,0
+ev,13,Nagaland,30,30,2,0,2,0
+ev,21,Odisha,671,488,299,3,271,0
+ev,34,Puducherry,49,42,26,3,13,0
+ev,3,Punjab,780,657,417,5,224,0
+ev,8,Rajasthan,1853,1728,1295,5,409,0
+ev,11,Sikkim,11,0,0,0,4,0
+ev,33,Tamil Nadu,2631,2489,1021,9,912,0
+ev,36,Telangana,1732,977,767,43,574,0
+ev,38,The Dadra And Nagar Haveli And Daman And Diu,2,0,2,2,0,0
+ev,16,Tripura,51,40,1,1,4,0
+ev,9,Uttar Pradesh,2435,2215,1561,8,577,0
+ev,5,Uttarakhand,303,237,171,1,86,0
+ev,19,West Bengal,818,354,349,10,227,0
+petrol,35,Andaman And Nicobar Islands,19,5,0,0,19,0
+petrol,28,Andhra Pradesh,4211,3080,0,83,4211,80
+petrol,12,Arunachal Pradesh,218,185,0,0,218,3
+petrol,18,Assam,1372,1153,0,41,1372,15
+petrol,10,Bihar,3638,2980,0,55,3638,59
+petrol,4,Chandigarh,45,43,0,0,45,0
+petrol,22,Chhattisgarh,2221,1757,0,47,2221,42
+petrol,7,Delhi,377,288,0,2,377,3
+petrol,30,Goa,141,122,0,0,141,2
+petrol,24,Gujarat,4897,3858,0,274,4897,60
+petrol,6,Haryana,3764,3269,0,107,3764,26
+petrol,2,Himachal Pradesh,704,570,0,29,704,4
+petrol,1,Jammu And Kashmir,683,642,0,0,683,11
+petrol,20,Jharkhand,1785,1371,0,63,1785,34
+petrol,29,Karnataka,6139,2320,0,125,6139,117
+petrol,32,Kerala,2707,2289,0,57,2707,23
+petrol,37,Ladakh,31,8,0,0,31,1
+petrol,31,Lakshadweep,5,0,0,0,5,0
+petrol,23,Madhya Pradesh,6051,5245,0,197,6051,108
+petrol,27,Maharashtra,8058,5781,0,258,8058,180
+petrol,14,Manipur,188,149,0,0,188,0
+petrol,17,Meghalaya,279,214,0,7,279,1
+petrol,15,Mizoram,103,98,0,0,103,0
+petrol,13,Nagaland,169,157,0,1,169,0
+petrol,21,Odisha,2432,1241,0,71,2432,59
+petrol,34,Puducherry,142,137,0,0,142,4
+petrol,3,Punjab,3989,3055,0,112,3989,68
+petrol,8,Rajasthan,6001,5248,0,134,6001,78
+petrol,11,Sikkim,67,33,0,0,67,0
+petrol,33,Tamil Nadu,6815,5412,0,112,6815,137
+petrol,36,Telangana,4042,3709,0,54,4042,107
+petrol,38,The Dadra And Nagar Haveli And Daman And Diu,61,31,0,3,61,1
+petrol,16,Tripura,140,115,0,0,140,0
+petrol,9,Uttar Pradesh,11480,9843,0,303,11480,151
+petrol,5,Uttarakhand,805,629,0,26,805,11
+petrol,19,West Bengal,3167,2180,0,80,3167,83
+diesel,35,Andaman And Nicobar Islands,19,5,0,0,19,0
+diesel,28,Andhra Pradesh,4211,3080,0,83,4211,80
+diesel,12,Arunachal Pradesh,218,185,0,0,218,3
+diesel,18,Assam,1372,1153,0,41,1372,15
+diesel,10,Bihar,3638,2980,0,55,3638,59
+diesel,4,Chandigarh,45,43,0,0,45,0
+diesel,22,Chhattisgarh,2221,1757,0,47,2221,42
+diesel,7,Delhi,377,288,0,2,377,3
+diesel,30,Goa,141,122,0,0,141,2
+diesel,24,Gujarat,4897,3858,0,274,4897,60
+diesel,6,Haryana,3764,3269,0,107,3764,26
+diesel,2,Himachal Pradesh,704,570,0,29,704,4
+diesel,1,Jammu And Kashmir,683,642,0,0,683,11
+diesel,20,Jharkhand,1785,1371,0,63,1785,34
+diesel,29,Karnataka,6139,2320,0,125,6139,117
+diesel,32,Kerala,2707,2289,0,57,2707,23
+diesel,37,Ladakh,31,8,0,0,31,1
+diesel,31,Lakshadweep,5,0,0,0,5,0
+diesel,23,Madhya Pradesh,6051,5245,0,197,6051,108
+diesel,27,Maharashtra,8058,5781,0,258,8058,180
+diesel,14,Manipur,188,149,0,0,188,0
+diesel,17,Meghalaya,279,214,0,7,279,1
+diesel,15,Mizoram,103,98,0,0,103,0
+diesel,13,Nagaland,169,157,0,1,169,0
+diesel,21,Odisha,2432,1241,0,71,2432,59
+diesel,34,Puducherry,142,137,0,0,142,4
+diesel,3,Punjab,3989,3055,0,112,3989,68
+diesel,8,Rajasthan,6001,5248,0,134,6001,78
+diesel,11,Sikkim,67,33,0,0,67,0
+diesel,33,Tamil Nadu,6815,5412,0,112,6815,137
+diesel,36,Telangana,4042,3709,0,54,4042,107
+diesel,38,The Dadra And Nagar Haveli And Daman And Diu,61,31,0,3,61,1
+diesel,16,Tripura,140,115,0,0,140,0
+diesel,9,Uttar Pradesh,11480,9843,0,303,11480,151
+diesel,5,Uttarakhand,805,629,0,26,805,11
+diesel,19,West Bengal,3167,2180,0,80,3167,83

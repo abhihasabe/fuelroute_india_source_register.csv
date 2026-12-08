@@ -1,0 +1,3137 @@
+dataset,state_code,state_name,district_code,district_name,station_records,district_matched_records,place_matched_records,place_missing_records,coordinates_missing_records
+cng,36,Telangana,501,Adilabad,0,0,0,0,0
+cng,23,Madhya Pradesh,667,Agar-Malwa,0,0,0,0,0
+cng,9,Uttar Pradesh,118,Agra,0,0,0,0,0
+cng,27,Maharashtra,466,Ahilyanagar,0,0,0,0,0
+cng,24,Gujarat,438,Ahmedabad,0,0,0,0,0
+cng,15,Mizoram,261,Aizawl,0,0,0,0,0
+cng,8,Rajasthan,86,Ajmer,0,0,0,0,0
+cng,27,Maharashtra,467,Akola,0,0,0,0,0
+cng,32,Kerala,554,Alappuzha,0,0,0,0,0
+cng,9,Uttar Pradesh,119,Aligarh,0,0,0,0,0
+cng,19,West Bengal,664,Alipurduar,0,0,0,0,0
+cng,23,Madhya Pradesh,639,Alirajpur,0,0,0,0,0
+cng,28,Andhra Pradesh,745,Alluri Sitharama Raju,0,0,0,0,0
+cng,5,Uttarakhand,45,Almora,0,0,0,0,0
+cng,8,Rajasthan,87,Alwar,0,0,0,0,0
+cng,6,Haryana,58,Ambala,0,0,0,0,0
+cng,9,Uttar Pradesh,121,Ambedkar Nagar,0,0,0,0,0
+cng,9,Uttar Pradesh,640,Amethi,0,0,0,0,0
+cng,27,Maharashtra,468,Amravati,0,0,0,0,0
+cng,24,Gujarat,439,Amreli,0,0,0,0,0
+cng,3,Punjab,27,Amritsar,0,0,0,0,0
+cng,9,Uttar Pradesh,154,Amroha,0,0,0,0,0
+cng,28,Andhra Pradesh,744,Anakapalli,0,0,0,0,0
+cng,24,Gujarat,440,Anand,0,0,0,0,0
+cng,28,Andhra Pradesh,502,Ananthapuramu,0,0,0,0,0
+cng,1,Jammu And Kashmir,1,Anantnag,0,0,0,0,0
+cng,12,Arunachal Pradesh,628,Anjaw,0,0,0,0,0
+cng,28,Andhra Pradesh,753,Annamayya,0,0,0,0,0
+cng,21,Odisha,344,Anugola,0,0,0,0,0
+cng,23,Madhya Pradesh,390,Anuppur,0,0,0,0,0
+cng,10,Bihar,188,Araria,0,0,0,0,0
+cng,33,Tamil Nadu,610,Ariyalur,0,0,0,0,0
+cng,24,Gujarat,672,Arvalli,0,0,0,0,0
+cng,10,Bihar,611,Arwal,0,0,0,0,0
+cng,23,Madhya Pradesh,391,Ashoknagar,0,0,0,0,0
+cng,9,Uttar Pradesh,122,Auraiya,0,0,0,0,0
+cng,10,Bihar,189,Aurangabad,0,0,0,0,0
+cng,9,Uttar Pradesh,140,Ayodhya,0,0,0,0,0
+cng,9,Uttar Pradesh,123,Azamgarh,0,0,0,0,0
+cng,29,Karnataka,524,Bagalkote,0,0,0,0,0
+cng,5,Uttarakhand,46,Bageshwar,0,0,0,0,0
+cng,9,Uttar Pradesh,124,Baghpat,0,0,0,0,0
+cng,9,Uttar Pradesh,125,Bahraich,0,0,0,0,0
+cng,18,Assam,739,Bajali,0,0,0,0,0
+cng,18,Assam,616,Baksa,0,0,0,0,0
+cng,23,Madhya Pradesh,392,Balaghat,0,0,0,0,0
+cng,21,Odisha,345,Balangir,0,0,0,0,0
+cng,21,Odisha,346,Baleshwar,0,0,0,0,0
+cng,29,Karnataka,528,Ballari,0,0,0,0,0
+cng,9,Uttar Pradesh,126,Ballia,0,0,0,0,0
+cng,22,Chhattisgarh,646,Balod,0,0,0,0,0
+cng,22,Chhattisgarh,644,Balodabazar-Bhatapara,0,0,0,0,0
+cng,8,Rajasthan,775,Balotra,0,0,0,0,0
+cng,9,Uttar Pradesh,127,Balrampur,0,0,0,0,0
+cng,22,Chhattisgarh,649,Balrampur-Ramanujganj,0,0,0,0,0
+cng,24,Gujarat,441,Banas Kantha,0,0,0,0,0
+cng,9,Uttar Pradesh,128,Banda,0,0,0,0,0
+cng,1,Jammu And Kashmir,623,Bandipora,0,0,0,0,0
+cng,10,Bihar,190,Banka,0,0,0,0,0
+cng,19,West Bengal,305,Bankura,0,0,0,0,0
+cng,8,Rajasthan,88,Banswara,0,0,0,0,0
+cng,28,Andhra Pradesh,750,Bapatla,0,0,0,0,0
+cng,9,Uttar Pradesh,129,Bara Banki,0,0,0,0,0
+cng,21,Odisha,347,Baragada,0,0,0,0,0
+cng,1,Jammu And Kashmir,3,Baramulla,0,0,0,0,0
+cng,8,Rajasthan,89,Baran,0,0,0,0,0
+cng,9,Uttar Pradesh,130,Bareilly,0,0,0,0,0
+cng,8,Rajasthan,90,Barmer,0,0,0,0,0
+cng,3,Punjab,605,Barnala,0,0,0,0,0
+cng,18,Assam,280,Barpeta,0,0,0,0,0
+cng,23,Madhya Pradesh,393,Barwani,0,0,0,0,0
+cng,22,Chhattisgarh,374,Bastar,0,0,0,0,0
+cng,9,Uttar Pradesh,131,Basti,0,0,0,0,0
+cng,3,Punjab,28,Bathinda,0,0,0,0,0
+cng,8,Rajasthan,774,Beawar,0,0,0,0,0
+cng,27,Maharashtra,470,Beed,0,0,0,0,0
+cng,10,Bihar,191,Begusarai,0,0,0,0,0
+cng,29,Karnataka,527,Belagavi,0,0,0,0,0
+cng,22,Chhattisgarh,650,Bemetara,0,0,0,0,0
+cng,29,Karnataka,526,Bengaluru Rural,0,0,0,0,0
+cng,29,Karnataka,631,Bengaluru South,0,0,0,0,0
+cng,29,Karnataka,525,Bengaluru Urban,0,0,0,0,0
+cng,23,Madhya Pradesh,394,Betul,0,0,0,0,0
+cng,9,Uttar Pradesh,179,Bhadohi,0,0,0,0,0
+cng,36,Telangana,690,Bhadradri Kothagudem,0,0,0,0,0
+cng,21,Odisha,348,Bhadrak,0,0,0,0,0
+cng,10,Bihar,192,Bhagalpur,0,0,0,0,0
+cng,27,Maharashtra,471,Bhandara,0,0,0,0,0
+cng,8,Rajasthan,91,Bharatpur,0,0,0,0,0
+cng,24,Gujarat,442,Bharuch,0,0,0,0,0
+cng,24,Gujarat,443,Bhavnagar,0,0,0,0,0
+cng,8,Rajasthan,92,Bhilwara,0,0,0,0,0
+cng,23,Madhya Pradesh,395,Bhind,0,0,0,0,0
+cng,6,Haryana,59,Bhiwani,0,0,0,0,0
+cng,10,Bihar,193,Bhojpur,0,0,0,0,0
+cng,23,Madhya Pradesh,396,Bhopal,0,0,0,0,0
+cng,12,Arunachal Pradesh,787,Bichom,0,0,0,0,0
+cng,29,Karnataka,529,Bidar,0,0,0,0,0
+cng,22,Chhattisgarh,636,Bijapur,0,0,0,0,0
+cng,9,Uttar Pradesh,132,Bijnor,0,0,0,0,0
+cng,8,Rajasthan,93,Bikaner,0,0,0,0,0
+cng,22,Chhattisgarh,375,Bilaspur,0,0,0,0,0
+cng,2,Himachal Pradesh,15,Bilaspur,0,0,0,0,0
+cng,19,West Bengal,307,Birbhum,0,0,0,0,0
+cng,14,Manipur,252,Bishnupur,0,0,0,0,0
+cng,18,Assam,705,Biswanath,0,0,0,0,0
+cng,20,Jharkhand,322,Bokaro,0,0,0,0,0
+cng,18,Assam,281,Bongaigaon,0,0,0,0,0
+cng,24,Gujarat,676,Botad,0,0,0,0,0
+cng,21,Odisha,349,Boudh,0,0,0,0,0
+cng,9,Uttar Pradesh,133,Budaun,0,0,0,0,0
+cng,1,Jammu And Kashmir,2,Budgam,0,0,0,0,0
+cng,9,Uttar Pradesh,134,Bulandshahr,0,0,0,0,0
+cng,27,Maharashtra,472,Buldhana,0,0,0,0,0
+cng,8,Rajasthan,94,Bundi,0,0,0,0,0
+cng,23,Madhya Pradesh,397,Burhanpur,0,0,0,0,0
+cng,10,Bihar,194,Buxar,0,0,0,0,0
+cng,18,Assam,282,Cachar,0,0,0,0,0
+cng,7,Delhi,77,Central,0,0,0,0,0
+cng,7,Delhi,796,Central North,0,0,0,0,0
+cng,29,Karnataka,531,Chamarajanagar,0,0,0,0,0
+cng,2,Himachal Pradesh,16,Chamba,0,0,0,0,0
+cng,5,Uttarakhand,47,Chamoli,0,0,0,0,0
+cng,5,Uttarakhand,48,Champawat,0,0,0,0,0
+cng,15,Mizoram,262,Champhai,0,0,0,0,0
+cng,9,Uttar Pradesh,135,Chandauli,0,0,0,0,0
+cng,14,Manipur,253,Chandel,0,0,0,0,0
+cng,4,Chandigarh,44,Chandigarh,0,0,0,0,0
+cng,27,Maharashtra,473,Chandrapur,0,0,0,0,0
+cng,12,Arunachal Pradesh,229,Changlang,0,0,0,0,0
+cng,18,Assam,708,Charaideo,0,0,0,0,0
+cng,6,Haryana,701,Charkhi Dadri,0,0,0,0,0
+cng,20,Jharkhand,323,Chatra,0,0,0,0,0
+cng,33,Tamil Nadu,730,Chengalpattu,0,0,0,0,0
+cng,33,Tamil Nadu,568,Chennai,0,0,0,0,0
+cng,23,Madhya Pradesh,398,Chhatarpur,0,0,0,0,0
+cng,27,Maharashtra,469,Chhatrapati Sambhajinagar,0,0,0,0,0
+cng,23,Madhya Pradesh,399,Chhindwara,0,0,0,0,0
+cng,24,Gujarat,668,Chhotaudepur,0,0,0,0,0
+cng,29,Karnataka,630,Chikkaballapura,0,0,0,0,0
+cng,29,Karnataka,532,Chikkamagaluru,0,0,0,0,0
+cng,18,Assam,612,Chirang,0,0,0,0,0
+cng,29,Karnataka,533,Chitradurga,0,0,0,0,0
+cng,9,Uttar Pradesh,136,Chitrakoot,0,0,0,0,0
+cng,28,Andhra Pradesh,503,Chittoor,0,0,0,0,0
+cng,8,Rajasthan,95,Chittorgarh,0,0,0,0,0
+cng,13,Nagaland,758,Chumoukedima,0,0,0,0,0
+cng,14,Manipur,254,Churachandpur,0,0,0,0,0
+cng,8,Rajasthan,96,Churu,0,0,0,0,0
+cng,33,Tamil Nadu,569,Coimbatore,0,0,0,0,0
+cng,19,West Bengal,308,Cooch Behar,0,0,0,0,0
+cng,33,Tamil Nadu,570,Cuddalore,0,0,0,0,0
+cng,38,The Dadra And Nagar Haveli And Daman And Diu,465,Dadra And Nagar Haveli,0,0,0,0,0
+cng,24,Gujarat,445,Dahod,0,0,0,0,0
+cng,22,Chhattisgarh,376,Dakshin Bastar Dantewada,0,0,0,0,0
+cng,19,West Bengal,310,Dakshin Dinajpur,0,0,0,0,0
+cng,29,Karnataka,534,Dakshina Kannada,0,0,0,0,0
+cng,38,The Dadra And Nagar Haveli And Daman And Diu,463,Daman,0,0,0,0,0
+cng,23,Madhya Pradesh,400,Damoh,0,0,0,0,0
+cng,24,Gujarat,444,Dangs,0,0,0,0,0
+cng,10,Bihar,195,Darbhanga,0,0,0,0,0
+cng,19,West Bengal,309,Darjeeling,0,0,0,0,0
+cng,18,Assam,283,Darrang,0,0,0,0,0
+cng,23,Madhya Pradesh,401,Datia,0,0,0,0,0
+cng,8,Rajasthan,97,Dausa,0,0,0,0,0
+cng,29,Karnataka,535,Davanagere,0,0,0,0,0
+cng,21,Odisha,351,Debagada,0,0,0,0,0
+cng,8,Rajasthan,767,Deeg,0,0,0,0,0
+cng,5,Uttarakhand,49,Dehradun,0,0,0,0,0
+cng,20,Jharkhand,324,Deoghar,0,0,0,0,0
+cng,9,Uttar Pradesh,137,Deoria,0,0,0,0,0
+cng,24,Gujarat,674,Devbhumi Dwarka,0,0,0,0,0
+cng,23,Madhya Pradesh,402,Dewas,0,0,0,0,0
+cng,16,Tripura,269,Dhalai,0,0,0,0,0
+cng,22,Chhattisgarh,377,Dhamtari,0,0,0,0,0
+cng,20,Jharkhand,325,Dhanbad,0,0,0,0,0
+cng,23,Madhya Pradesh,403,Dhar,0,0,0,0,0
+cng,27,Maharashtra,488,Dharashiv,0,0,0,0,0
+cng,33,Tamil Nadu,571,Dharmapuri,0,0,0,0,0
+cng,29,Karnataka,536,Dharwad,0,0,0,0,0
+cng,18,Assam,284,Dhemaji,0,0,0,0,0
+cng,21,Odisha,352,Dhenkanal,0,0,0,0,0
+cng,8,Rajasthan,98,Dholpur,0,0,0,0,0
+cng,18,Assam,285,Dhubri,0,0,0,0,0
+cng,27,Maharashtra,474,Dhule,0,0,0,0,0
+cng,12,Arunachal Pradesh,230,Dibang Valley,0,0,0,0,0
+cng,18,Assam,286,Dibrugarh,0,0,0,0,0
+cng,8,Rajasthan,768,Didwana-Kuchaman,0,0,0,0,0
+cng,18,Assam,299,Dima Hasao,0,0,0,0,0
+cng,13,Nagaland,244,Dimapur,0,0,0,0,0
+cng,33,Tamil Nadu,572,Dindigul,0,0,0,0,0
+cng,23,Madhya Pradesh,404,Dindori,0,0,0,0,0
+cng,38,The Dadra And Nagar Haveli And Daman And Diu,464,Diu,0,0,0,0,0
+cng,1,Jammu And Kashmir,4,Doda,0,0,0,0,0
+cng,28,Andhra Pradesh,747,Dr. B.R. Ambedkar Konaseema,0,0,0,0,0
+cng,20,Jharkhand,326,Dumka,0,0,0,0,0
+cng,8,Rajasthan,99,Dungarpur,0,0,0,0,0
+cng,22,Chhattisgarh,378,Durg,0,0,0,0,0
+cng,7,Delhi,78,East,0,0,0,0,0
+cng,17,Meghalaya,273,East Garo Hills,0,0,0,0,0
+cng,28,Andhra Pradesh,505,East Godavari,0,0,0,0,0
+cng,17,Meghalaya,657,East Jaintia Hills,0,0,0,0,0
+cng,12,Arunachal Pradesh,231,East Kameng,0,0,0,0,0
+cng,17,Meghalaya,274,East Khasi Hills,0,0,0,0,0
+cng,12,Arunachal Pradesh,232,East Siang,0,0,0,0,0
+cng,20,Jharkhand,327,East Singhbum,0,0,0,0,0
+cng,17,Meghalaya,740,Eastern West Khasi Hills,0,0,0,0,0
+cng,28,Andhra Pradesh,748,Eluru,0,0,0,0,0
+cng,32,Kerala,555,Ernakulam,0,0,0,0,0
+cng,33,Tamil Nadu,573,Erode,0,0,0,0,0
+cng,9,Uttar Pradesh,138,Etah,0,0,0,0,0
+cng,9,Uttar Pradesh,139,Etawah,0,0,0,0,0
+cng,6,Haryana,60,Faridabad,0,0,0,0,0
+cng,3,Punjab,29,Faridkot,0,0,0,0,0
+cng,9,Uttar Pradesh,141,Farrukhabad,0,0,0,0,0
+cng,6,Haryana,61,Fatehabad,0,0,0,0,0
+cng,3,Punjab,30,Fatehgarh Sahib,0,0,0,0,0
+cng,9,Uttar Pradesh,142,Fatehpur,0,0,0,0,0
+cng,3,Punjab,651,Fazilka,0,0,0,0,0
+cng,3,Punjab,31,Ferozepur,0,0,0,0,0
+cng,9,Uttar Pradesh,143,Firozabad,0,0,0,0,0
+cng,29,Karnataka,537,Gadag,0,0,0,0,0
+cng,27,Maharashtra,475,Gadchiroli,0,0,0,0,0
+cng,21,Odisha,353,Gajapati,0,0,0,0,0
+cng,1,Jammu And Kashmir,626,Ganderbal,0,0,0,0,0
+cng,24,Gujarat,446,Gandhinagar,0,0,0,0,0
+cng,8,Rajasthan,100,Ganganagar,0,0,0,0,0
+cng,11,Sikkim,225,Gangtok,0,0,0,0,0
+cng,21,Odisha,354,Ganjam,0,0,0,0,0
+cng,20,Jharkhand,328,Garhwa,0,0,0,0,0
+cng,22,Chhattisgarh,645,Gariyaband,0,0,0,0,0
+cng,22,Chhattisgarh,734,Gaurela-Pendra-Marwahi,0,0,0,0,0
+cng,9,Uttar Pradesh,144,Gautam Buddha Nagar,0,0,0,0,0
+cng,10,Bihar,196,Gaya,0,0,0,0,0
+cng,9,Uttar Pradesh,145,Ghaziabad,0,0,0,0,0
+cng,9,Uttar Pradesh,146,Ghazipur,0,0,0,0,0
+cng,24,Gujarat,675,Gir Somnath,0,0,0,0,0
+cng,20,Jharkhand,329,Giridih,0,0,0,0,0
+cng,18,Assam,287,Goalpara,0,0,0,0,0
+cng,20,Jharkhand,330,Godda,0,0,0,0,0
+cng,18,Assam,288,Golaghat,0,0,0,0,0
+cng,16,Tripura,654,Gomati,0,0,0,0,0
+cng,9,Uttar Pradesh,147,Gonda,0,0,0,0,0
+cng,27,Maharashtra,476,Gondia,0,0,0,0,0
+cng,10,Bihar,197,Gopalganj,0,0,0,0,0
+cng,9,Uttar Pradesh,148,Gorakhpur,0,0,0,0,0
+cng,20,Jharkhand,331,Gumla,0,0,0,0,0
+cng,23,Madhya Pradesh,406,Guna,0,0,0,0,0
+cng,28,Andhra Pradesh,506,Guntur,0,0,0,0,0
+cng,3,Punjab,32,Gurdaspur,0,0,0,0,0
+cng,6,Haryana,62,Gurugram,0,0,0,0,0
+cng,23,Madhya Pradesh,407,Gwalior,0,0,0,0,0
+cng,11,Sikkim,228,Gyalshing,0,0,0,0,0
+cng,18,Assam,289,Hailakandi,0,0,0,0,0
+cng,2,Himachal Pradesh,17,Hamirpur,0,0,0,0,0
+cng,9,Uttar Pradesh,149,Hamirpur,0,0,0,0,0
+cng,6,Haryana,792,Hansi,0,0,0,0,0
+cng,36,Telangana,686,Hanumakonda,0,0,0,0,0
+cng,8,Rajasthan,101,Hanumangarh,0,0,0,0,0
+cng,9,Uttar Pradesh,661,Hapur,0,0,0,0,0
+cng,23,Madhya Pradesh,408,Harda,0,0,0,0,0
+cng,9,Uttar Pradesh,150,Hardoi,0,0,0,0,0
+cng,5,Uttarakhand,50,Haridwar,0,0,0,0,0
+cng,29,Karnataka,539,Hassan,0,0,0,0,0
+cng,9,Uttar Pradesh,163,Hathras,0,0,0,0,0
+cng,29,Karnataka,540,Haveri,0,0,0,0,0
+cng,20,Jharkhand,332,Hazaribagh,0,0,0,0,0
+cng,27,Maharashtra,477,Hingoli,0,0,0,0,0
+cng,6,Haryana,63,Hisar,0,0,0,0,0
+cng,15,Mizoram,726,Hnahthial,0,0,0,0,0
+cng,18,Assam,709,Hojai,0,0,0,0,0
+cng,19,West Bengal,312,Hooghly,0,0,0,0,0
+cng,3,Punjab,33,Hoshiarpur,0,0,0,0,0
+cng,19,West Bengal,313,Howrah,0,0,0,0,0
+cng,36,Telangana,507,Hyderabad,0,0,0,0,0
+cng,32,Kerala,556,Idukki,0,0,0,0,0
+cng,14,Manipur,255,Imphal East,0,0,0,0,0
+cng,14,Manipur,256,Imphal West,0,0,0,0,0
+cng,23,Madhya Pradesh,410,Indore,0,0,0,0,0
+cng,23,Madhya Pradesh,411,Jabalpur,0,0,0,0,0
+cng,21,Odisha,355,Jagatsinghapur,0,0,0,0,0
+cng,36,Telangana,681,Jagitial,0,0,0,0,0
+cng,8,Rajasthan,102,Jaipur,0,0,0,0,0
+cng,8,Rajasthan,103,Jaisalmer,0,0,0,0,0
+cng,21,Odisha,356,Jajpur,0,0,0,0,0
+cng,3,Punjab,34,Jalandhar,0,0,0,0,0
+cng,9,Uttar Pradesh,151,Jalaun,0,0,0,0,0
+cng,27,Maharashtra,478,Jalgaon,0,0,0,0,0
+cng,27,Maharashtra,479,Jalna,0,0,0,0,0
+cng,8,Rajasthan,104,Jalore,0,0,0,0,0
+cng,19,West Bengal,314,Jalpaiguri,0,0,0,0,0
+cng,1,Jammu And Kashmir,5,Jammu,0,0,0,0,0
+cng,24,Gujarat,447,Jamnagar,0,0,0,0,0
+cng,20,Jharkhand,333,Jamtara,0,0,0,0,0
+cng,10,Bihar,198,Jamui,0,0,0,0,0
+cng,36,Telangana,689,Jangoan,0,0,0,0,0
+cng,22,Chhattisgarh,379,Janjgir-Champa,0,0,0,0,0
+cng,22,Chhattisgarh,380,Jashpur,0,0,0,0,0
+cng,9,Uttar Pradesh,152,Jaunpur,0,0,0,0,0
+cng,36,Telangana,687,Jayashankar Bhupalapally,0,0,0,0,0
+cng,10,Bihar,199,Jehanabad,0,0,0,0,0
+cng,23,Madhya Pradesh,412,Jhabua,0,0,0,0,0
+cng,6,Haryana,64,Jhajjar,0,0,0,0,0
+cng,8,Rajasthan,105,Jhalawar,0,0,0,0,0
+cng,9,Uttar Pradesh,153,Jhansi,0,0,0,0,0
+cng,19,West Bengal,703,Jhargram,0,0,0,0,0
+cng,21,Odisha,357,Jharsuguda,0,0,0,0,0
+cng,8,Rajasthan,106,Jhunjhunu,0,0,0,0,0
+cng,6,Haryana,65,Jind,0,0,0,0,0
+cng,14,Manipur,713,Jiribam,0,0,0,0,0
+cng,8,Rajasthan,107,Jodhpur,0,0,0,0,0
+cng,36,Telangana,695,Jogulamba Gadwal,0,0,0,0,0
+cng,18,Assam,290,Jorhat,0,0,0,0,0
+cng,24,Gujarat,448,Junagadh,0,0,0,0,0
+cng,22,Chhattisgarh,382,Kabeerdham,0,0,0,0,0
+cng,24,Gujarat,449,Kachchh,0,0,0,0,0
+cng,10,Bihar,200,Kaimur (Bhabua),0,0,0,0,0
+cng,6,Haryana,66,Kaithal,0,0,0,0,0
+cng,14,Manipur,711,Kakching,0,0,0,0,0
+cng,28,Andhra Pradesh,746,Kakinada,0,0,0,0,0
+cng,29,Karnataka,538,Kalaburagi,0,0,0,0,0
+cng,21,Odisha,358,Kalahandi,0,0,0,0,0
+cng,19,West Bengal,702,Kalimpong,0,0,0,0,0
+cng,33,Tamil Nadu,729,Kallakurichi,0,0,0,0,0
+cng,36,Telangana,685,Kamareddy,0,0,0,0,0
+cng,14,Manipur,717,Kamjong,0,0,0,0,0
+cng,12,Arunachal Pradesh,718,Kamle,0,0,0,0,0
+cng,18,Assam,291,Kamrup,0,0,0,0,0
+cng,18,Assam,618,Kamrup Metro,0,0,0,0,0
+cng,33,Tamil Nadu,574,Kancheepuram,0,0,0,0,0
+cng,21,Odisha,359,Kandhamala,0,0,0,0,0
+cng,14,Manipur,712,Kangpokpi,0,0,0,0,0
+cng,2,Himachal Pradesh,18,Kangra,0,0,0,0,0
+cng,9,Uttar Pradesh,155,Kannauj,0,0,0,0,0
+cng,33,Tamil Nadu,575,Kanniyakumari,0,0,0,0,0
+cng,32,Kerala,557,Kannur,0,0,0,0,0
+cng,9,Uttar Pradesh,156,Kanpur Dehat,0,0,0,0,0
+cng,9,Uttar Pradesh,157,Kanpur Nagar,0,0,0,0,0
+cng,3,Punjab,35,Kapurthala,0,0,0,0,0
+cng,34,Puducherry,598,Karaikal,0,0,0,0,0
+cng,8,Rajasthan,108,Karauli,0,0,0,0,0
+cng,18,Assam,292,Karbi Anglong,0,0,0,0,0
+cng,37,Ladakh,6,Kargil,0,0,0,0,0
+cng,36,Telangana,508,Karimnagar,0,0,0,0,0
+cng,6,Haryana,67,Karnal,0,0,0,0,0
+cng,33,Tamil Nadu,576,Karur,0,0,0,0,0
+cng,32,Kerala,558,Kasaragod,0,0,0,0,0
+cng,9,Uttar Pradesh,633,Kasganj,0,0,0,0,0
+cng,21,Odisha,350,Kataka,0,0,0,0,0
+cng,1,Jammu And Kashmir,7,Kathua,0,0,0,0,0
+cng,10,Bihar,201,Katihar,0,0,0,0,0
+cng,23,Madhya Pradesh,413,Katni,0,0,0,0,0
+cng,9,Uttar Pradesh,158,Kaushambi,0,0,0,0,0
+cng,21,Odisha,360,Kendrapada,0,0,0,0,0
+cng,21,Odisha,361,Kendujhar,0,0,0,0,0
+cng,12,Arunachal Pradesh,786,Keyi Panyor,0,0,0,0,0
+cng,10,Bihar,202,Khagaria,0,0,0,0,0
+cng,22,Chhattisgarh,759,Khairagarh-Chhuikhadan-Gandai,0,0,0,0,0
+cng,8,Rajasthan,770,Khairthal-Tijara,0,0,0,0,0
+cng,36,Telangana,509,Khammam,0,0,0,0,0
+cng,23,Madhya Pradesh,405,Khandwa (East Nimar),0,0,0,0,0
+cng,23,Madhya Pradesh,414,Khargone (West Nimar),0,0,0,0,0
+cng,15,Mizoram,728,Khawzawl,0,0,0,0,0
+cng,24,Gujarat,450,Kheda,0,0,0,0,0
+cng,9,Uttar Pradesh,159,Kheri,0,0,0,0,0
+cng,21,Odisha,362,Khordha,0,0,0,0,0
+cng,16,Tripura,652,Khowai,0,0,0,0,0
+cng,20,Jharkhand,606,Khunti,0,0,0,0,0
+cng,2,Himachal Pradesh,19,Kinnaur,0,0,0,0,0
+cng,13,Nagaland,614,Kiphire,0,0,0,0,0
+cng,10,Bihar,203,Kishanganj,0,0,0,0,0
+cng,1,Jammu And Kashmir,620,Kishtwar,0,0,0,0,0
+cng,29,Karnataka,541,Kodagu,0,0,0,0,0
+cng,20,Jharkhand,334,Koderma,0,0,0,0,0
+cng,13,Nagaland,245,Kohima,0,0,0,0,0
+cng,18,Assam,294,Kokrajhar,0,0,0,0,0
+cng,29,Karnataka,542,Kolar,0,0,0,0,0
+cng,15,Mizoram,263,Kolasib,0,0,0,0,0
+cng,27,Maharashtra,480,Kolhapur,0,0,0,0,0
+cng,19,West Bengal,315,Kolkata,0,0,0,0,0
+cng,32,Kerala,559,Kollam,0,0,0,0,0
+cng,22,Chhattisgarh,643,Kondagaon,0,0,0,0,0
+cng,29,Karnataka,543,Koppal,0,0,0,0,0
+cng,21,Odisha,363,Koraput,0,0,0,0,0
+cng,22,Chhattisgarh,383,Korba,0,0,0,0,0
+cng,22,Chhattisgarh,384,Korea,0,0,0,0,0
+cng,8,Rajasthan,109,Kota,0,0,0,0,0
+cng,8,Rajasthan,782,Kotputli-Behror,0,0,0,0,0
+cng,32,Kerala,560,Kottayam,0,0,0,0,0
+cng,32,Kerala,561,Kozhikode,0,0,0,0,0
+cng,12,Arunachal Pradesh,677,Kra Daadi,0,0,0,0,0
+cng,28,Andhra Pradesh,510,Krishna,0,0,0,0,0
+cng,33,Tamil Nadu,577,Krishnagiri,0,0,0,0,0
+cng,1,Jammu And Kashmir,622,Kulgam,0,0,0,0,0
+cng,2,Himachal Pradesh,20,Kullu,0,0,0,0,0
+cng,36,Telangana,699,Kumuram Bheem Asifabad,0,0,0,0,0
+cng,1,Jammu And Kashmir,8,Kupwara,0,0,0,0,0
+cng,28,Andhra Pradesh,511,Kurnool,0,0,0,0,0
+cng,6,Haryana,68,Kurukshetra,0,0,0,0,0
+cng,12,Arunachal Pradesh,233,Kurung Kumey,0,0,0,0,0
+cng,30,Goa,793,Kushavati,0,0,0,0,0
+cng,9,Uttar Pradesh,160,Kushinagar,0,0,0,0,0
+cng,2,Himachal Pradesh,21,Lahaul And Spiti,0,0,0,0,0
+cng,18,Assam,295,Lakhimpur,0,0,0,0,0
+cng,10,Bihar,204,Lakhisarai,0,0,0,0,0
+cng,31,Lakshadweep,553,Lakshadweep District,0,0,0,0,0
+cng,9,Uttar Pradesh,161,Lalitpur,0,0,0,0,0
+cng,20,Jharkhand,335,Latehar,0,0,0,0,0
+cng,27,Maharashtra,481,Latur,0,0,0,0,0
+cng,15,Mizoram,264,Lawngtlai,0,0,0,0,0
+cng,37,Ladakh,9,Leh Ladakh,0,0,0,0,0
+cng,12,Arunachal Pradesh,724,Leparada,0,0,0,0,0
+cng,20,Jharkhand,336,Lohardaga,0,0,0,0,0
+cng,12,Arunachal Pradesh,234,Lohit,0,0,0,0,0
+cng,12,Arunachal Pradesh,666,Longding,0,0,0,0,0
+cng,13,Nagaland,615,Longleng,0,0,0,0,0
+cng,12,Arunachal Pradesh,235,Lower Dibang Valley,0,0,0,0,0
+cng,12,Arunachal Pradesh,719,Lower Siang,0,0,0,0,0
+cng,12,Arunachal Pradesh,236,Lower Subansiri,0,0,0,0,0
+cng,9,Uttar Pradesh,162,Lucknow,0,0,0,0,0
+cng,3,Punjab,36,Ludhiana,0,0,0,0,0
+cng,15,Mizoram,265,Lunglei,0,0,0,0,0
+cng,10,Bihar,205,Madhepura,0,0,0,0,0
+cng,10,Bihar,206,Madhubani,0,0,0,0,0
+cng,33,Tamil Nadu,578,Madurai,0,0,0,0,0
+cng,36,Telangana,688,Mahabubabad,0,0,0,0,0
+cng,36,Telangana,512,Mahabubnagar,0,0,0,0,0
+cng,22,Chhattisgarh,385,Mahasamund,0,0,0,0,0
+cng,6,Haryana,69,Mahendragarh,0,0,0,0,0
+cng,24,Gujarat,451,Mahesana,0,0,0,0,0
+cng,24,Gujarat,669,Mahisagar,0,0,0,0,0
+cng,9,Uttar Pradesh,165,Mahoba,0,0,0,0,0
+cng,9,Uttar Pradesh,164,Mahrajganj,0,0,0,0,0
+cng,23,Madhya Pradesh,784,Maihar,0,0,0,0,0
+cng,9,Uttar Pradesh,166,Mainpuri,0,0,0,0,0
+cng,18,Assam,706,Majuli,0,0,0,0,0
+cng,32,Kerala,562,Malappuram,0,0,0,0,0
+cng,19,West Bengal,316,Malda,0,0,0,0,0
+cng,3,Punjab,737,Malerkotla,0,0,0,0,0
+cng,21,Odisha,364,Malkangiri,0,0,0,0,0
+cng,15,Mizoram,266,Mamit,0,0,0,0,0
+cng,36,Telangana,684,Mancherial,0,0,0,0,0
+cng,2,Himachal Pradesh,22,Mandi,0,0,0,0,0
+cng,23,Madhya Pradesh,415,Mandla,0,0,0,0,0
+cng,23,Madhya Pradesh,416,Mandsaur,0,0,0,0,0
+cng,29,Karnataka,544,Mandya,0,0,0,0,0
+cng,22,Chhattisgarh,760,Manendragarh-Chirmiri-Bharatpur(M C B),0,0,0,0,0
+cng,11,Sikkim,226,Mangan,0,0,0,0,0
+cng,3,Punjab,37,Mansa,0,0,0,0,0
+cng,18,Assam,296,Marigaon,0,0,0,0,0
+cng,28,Andhra Pradesh,790,Markapuram,0,0,0,0,0
+cng,9,Uttar Pradesh,167,Mathura,0,0,0,0,0
+cng,9,Uttar Pradesh,168,Mau,0,0,0,0,0
+cng,23,Madhya Pradesh,766,MAUGANJ,0,0,0,0,0
+cng,33,Tamil Nadu,735,Mayiladuthurai,0,0,0,0,0
+cng,21,Odisha,365,Mayurbhanj,0,0,0,0,0
+cng,36,Telangana,513,Medak,0,0,0,0,0
+cng,36,Telangana,700,Medchal Malkajgiri,0,0,0,0,0
+cng,9,Uttar Pradesh,169,Meerut,0,0,0,0,0
+cng,13,Nagaland,788,Meluri,0,0,0,0,0
+cng,9,Uttar Pradesh,170,Mirzapur,0,0,0,0,0
+cng,3,Punjab,38,Moga,0,0,0,0,0
+cng,22,Chhattisgarh,761,Mohla-Manpur-Ambagarh Chouki,0,0,0,0,0
+cng,13,Nagaland,246,Mokokchung,0,0,0,0,0
+cng,13,Nagaland,247,Mon,0,0,0,0,0
+cng,9,Uttar Pradesh,171,Moradabad,0,0,0,0,0
+cng,24,Gujarat,673,Morbi,0,0,0,0,0
+cng,23,Madhya Pradesh,417,Morena,0,0,0,0,0
+cng,36,Telangana,720,Mulugu,0,0,0,0,0
+cng,27,Maharashtra,482,Mumbai,0,0,0,0,0
+cng,27,Maharashtra,483,Mumbai Suburban,0,0,0,0,0
+cng,22,Chhattisgarh,647,Mungeli,0,0,0,0,0
+cng,10,Bihar,207,Munger,0,0,0,0,0
+cng,19,West Bengal,319,Murshidabad,0,0,0,0,0
+cng,9,Uttar Pradesh,172,Muzaffarnagar,0,0,0,0,0
+cng,10,Bihar,208,Muzaffarpur,0,0,0,0,0
+cng,29,Karnataka,545,Mysuru,0,0,0,0,0
+cng,21,Odisha,366,Nabarangpur,0,0,0,0,0
+cng,19,West Bengal,320,Nadia,0,0,0,0,0
+cng,18,Assam,297,Nagaon,0,0,0,0,0
+cng,33,Tamil Nadu,579,Nagapattinam,0,0,0,0,0
+cng,36,Telangana,694,Nagarkurnool,0,0,0,0,0
+cng,8,Rajasthan,110,Nagaur,0,0,0,0,0
+cng,27,Maharashtra,484,Nagpur,0,0,0,0,0
+cng,5,Uttarakhand,51,Nainital,0,0,0,0,0
+cng,10,Bihar,209,Nalanda,0,0,0,0,0
+cng,18,Assam,298,Nalbari,0,0,0,0,0
+cng,36,Telangana,514,Nalgonda,0,0,0,0,0
+cng,33,Tamil Nadu,580,Namakkal,0,0,0,0,0
+cng,11,Sikkim,227,Namchi,0,0,0,0,0
+cng,12,Arunachal Pradesh,678,Namsai,0,0,0,0,0
+cng,27,Maharashtra,485,Nanded,0,0,0,0,0
+cng,27,Maharashtra,486,Nandurbar,0,0,0,0,0
+cng,28,Andhra Pradesh,755,Nandyal,0,0,0,0,0
+cng,36,Telangana,721,Narayanpet,0,0,0,0,0
+cng,22,Chhattisgarh,637,Narayanpur,0,0,0,0,0
+cng,24,Gujarat,452,Narmada,0,0,0,0,0
+cng,23,Madhya Pradesh,409,Narmadapuram,0,0,0,0,0
+cng,23,Madhya Pradesh,418,Narsimhapur,0,0,0,0,0
+cng,27,Maharashtra,487,Nashik,0,0,0,0,0
+cng,24,Gujarat,453,Navsari,0,0,0,0,0
+cng,10,Bihar,210,Nawada,0,0,0,0,0
+cng,21,Odisha,367,Nayagada,0,0,0,0,0
+cng,23,Madhya Pradesh,419,Neemuch,0,0,0,0,0
+cng,7,Delhi,79,New Delhi,0,0,0,0,0
+cng,35,Andaman And Nicobar Islands,603,Nicobars,0,0,0,0,0
+cng,36,Telangana,680,Nirmal,0,0,0,0,0
+cng,13,Nagaland,764,Niuland,0,0,0,0,0
+cng,23,Madhya Pradesh,722,Niwari,0,0,0,0,0
+cng,36,Telangana,516,Nizamabad,0,0,0,0,0
+cng,13,Nagaland,736,Noklak,0,0,0,0,0
+cng,14,Manipur,714,Noney,0,0,0,0,0
+cng,7,Delhi,80,North,0,0,0,0,0
+cng,19,West Bengal,303,North 24 Parganas,0,0,0,0,0
+cng,35,Andaman And Nicobar Islands,632,North And Middle Andaman,0,0,0,0,0
+cng,7,Delhi,81,North East,0,0,0,0,0
+cng,17,Meghalaya,656,North Garo Hills,0,0,0,0,0
+cng,30,Goa,551,North Goa,0,0,0,0,0
+cng,16,Tripura,270,North Tripura,0,0,0,0,0
+cng,7,Delhi,82,North West,0,0,0,0,0
+cng,28,Andhra Pradesh,749,Ntr,0,0,0,0,0
+cng,21,Odisha,368,Nuapada,0,0,0,0,0
+cng,6,Haryana,604,Nuh,0,0,0,0,0
+cng,7,Delhi,795,Old Delhi,0,0,0,0,0
+cng,7,Delhi,794,Outer North,0,0,0,0,0
+cng,12,Arunachal Pradesh,723,Pakke Kessang,0,0,0,0,0
+cng,20,Jharkhand,337,Pakur,0,0,0,0,0
+cng,11,Sikkim,741,Pakyong,0,0,0,0,0
+cng,32,Kerala,563,Palakkad,0,0,0,0,0
+cng,20,Jharkhand,338,Palamu,0,0,0,0,0
+cng,27,Maharashtra,665,Palghar,0,0,0,0,0
+cng,8,Rajasthan,111,Pali,0,0,0,0,0
+cng,28,Andhra Pradesh,751,Palnadu,0,0,0,0,0
+cng,6,Haryana,619,Palwal,0,0,0,0,0
+cng,24,Gujarat,454,Panch Mahals,0,0,0,0,0
+cng,6,Haryana,70,Panchkula,0,0,0,0,0
+cng,23,Madhya Pradesh,785,Pandhurna,0,0,0,0,0
+cng,6,Haryana,71,Panipat,0,0,0,0,0
+cng,23,Madhya Pradesh,420,Panna,0,0,0,0,0
+cng,12,Arunachal Pradesh,237,Papum Pare,0,0,0,0,0
+cng,27,Maharashtra,489,Parbhani,0,0,0,0,0
+cng,28,Andhra Pradesh,743,Parvathipuram Manyam,0,0,0,0,0
+cng,19,West Bengal,704,Paschim Bardhaman,0,0,0,0,0
+cng,19,West Bengal,318,Paschim Medinipur,0,0,0,0,0
+cng,10,Bihar,211,Pashchim Champaran,0,0,0,0,0
+cng,24,Gujarat,455,Patan,0,0,0,0,0
+cng,32,Kerala,564,Pathanamthitta,0,0,0,0,0
+cng,3,Punjab,662,Pathankot,0,0,0,0,0
+cng,3,Punjab,41,Patiala,0,0,0,0,0
+cng,10,Bihar,212,Patna,0,0,0,0,0
+cng,5,Uttarakhand,52,Pauri Garhwal,0,0,0,0,0
+cng,36,Telangana,682,Peddapalli,0,0,0,0,0
+cng,33,Tamil Nadu,581,Perambalur,0,0,0,0,0
+cng,13,Nagaland,613,Peren,0,0,0,0,0
+cng,8,Rajasthan,772,Phalodi,0,0,0,0,0
+cng,13,Nagaland,248,Phek,0,0,0,0,0
+cng,14,Manipur,715,Pherzawl,0,0,0,0,0
+cng,9,Uttar Pradesh,173,Pilibhit,0,0,0,0,0
+cng,5,Uttarakhand,53,Pithoragarh,0,0,0,0,0
+cng,28,Andhra Pradesh,791,Polavaram,0,0,0,0,0
+cng,1,Jammu And Kashmir,10,Poonch,0,0,0,0,0
+cng,24,Gujarat,456,Porbandar,0,0,0,0,0
+cng,28,Andhra Pradesh,517,Prakasam,0,0,0,0,0
+cng,8,Rajasthan,629,Pratapgarh,0,0,0,0,0
+cng,9,Uttar Pradesh,174,Pratapgarh,0,0,0,0,0
+cng,9,Uttar Pradesh,120,Prayagraj,0,0,0,0,0
+cng,34,Puducherry,600,Puducherry,0,0,0,0,0
+cng,33,Tamil Nadu,582,Pudukkottai,0,0,0,0,0
+cng,1,Jammu And Kashmir,11,Pulwama,0,0,0,0,0
+cng,27,Maharashtra,490,Pune,0,0,0,0,0
+cng,19,West Bengal,306,Purba Bardhaman,0,0,0,0,0
+cng,19,West Bengal,317,Purba Medinipur,0,0,0,0,0
+cng,10,Bihar,213,Purbi Champaran,0,0,0,0,0
+cng,21,Odisha,369,Puri,0,0,0,0,0
+cng,10,Bihar,214,Purnia,0,0,0,0,0
+cng,19,West Bengal,321,Purulia,0,0,0,0,0
+cng,9,Uttar Pradesh,175,Rae Bareli,0,0,0,0,0
+cng,29,Karnataka,546,Raichur,0,0,0,0,0
+cng,27,Maharashtra,491,Raigad,0,0,0,0,0
+cng,22,Chhattisgarh,386,Raigarh,0,0,0,0,0
+cng,22,Chhattisgarh,387,Raipur,0,0,0,0,0
+cng,23,Madhya Pradesh,421,Raisen,0,0,0,0,0
+cng,36,Telangana,683,Rajanna Sircilla,0,0,0,0,0
+cng,23,Madhya Pradesh,422,Rajgarh,0,0,0,0,0
+cng,24,Gujarat,457,Rajkot,0,0,0,0,0
+cng,22,Chhattisgarh,388,Rajnandgaon,0,0,0,0,0
+cng,1,Jammu And Kashmir,12,Rajouri,0,0,0,0,0
+cng,8,Rajasthan,112,Rajsamand,0,0,0,0,0
+cng,33,Tamil Nadu,583,Ramanathapuram,0,0,0,0,0
+cng,1,Jammu And Kashmir,621,Ramban,0,0,0,0,0
+cng,20,Jharkhand,607,Ramgarh,0,0,0,0,0
+cng,9,Uttar Pradesh,176,Rampur,0,0,0,0,0
+cng,20,Jharkhand,339,Ranchi,0,0,0,0,0
+cng,36,Telangana,518,Ranga Reddy,0,0,0,0,0
+cng,33,Tamil Nadu,731,Ranipet,0,0,0,0,0
+cng,23,Madhya Pradesh,423,Ratlam,0,0,0,0,0
+cng,27,Maharashtra,492,Ratnagiri,0,0,0,0,0
+cng,21,Odisha,370,Rayagada,0,0,0,0,0
+cng,1,Jammu And Kashmir,627,Reasi,0,0,0,0,0
+cng,23,Madhya Pradesh,424,Rewa,0,0,0,0,0
+cng,6,Haryana,72,Rewari,0,0,0,0,0
+cng,17,Meghalaya,276,Ri Bhoi,0,0,0,0,0
+cng,6,Haryana,73,Rohtak,0,0,0,0,0
+cng,10,Bihar,215,Rohtas,0,0,0,0,0
+cng,5,Uttarakhand,54,Rudraprayag,0,0,0,0,0
+cng,3,Punjab,42,Rupnagar,0,0,0,0,0
+cng,3,Punjab,608,S.A.S Nagar,0,0,0,0,0
+cng,24,Gujarat,458,Sabar Kantha,0,0,0,0,0
+cng,23,Madhya Pradesh,425,Sagar,0,0,0,0,0
+cng,9,Uttar Pradesh,177,Saharanpur,0,0,0,0,0
+cng,10,Bihar,216,Saharsa,0,0,0,0,0
+cng,20,Jharkhand,340,Sahebganj,0,0,0,0,0
+cng,15,Mizoram,727,Saitual,0,0,0,0,0
+cng,22,Chhattisgarh,762,Sakti,0,0,0,0,0
+cng,33,Tamil Nadu,584,Salem,0,0,0,0,0
+cng,8,Rajasthan,777,Salumbar,0,0,0,0,0
+cng,10,Bihar,217,Samastipur,0,0,0,0,0
+cng,1,Jammu And Kashmir,624,Samba,0,0,0,0,0
+cng,21,Odisha,371,Sambalpur,0,0,0,0,0
+cng,9,Uttar Pradesh,659,Sambhal,0,0,0,0,0
+cng,36,Telangana,691,Sangareddy,0,0,0,0,0
+cng,27,Maharashtra,493,Sangli,2,2,2,0,0
+cng,3,Punjab,43,Sangrur,0,0,0,0,0
+cng,9,Uttar Pradesh,178,Sant Kabir Nagar,0,0,0,0,0
+cng,20,Jharkhand,341,Saraikela Kharsawan,0,0,0,0,0
+cng,10,Bihar,218,Saran,0,0,0,0,0
+cng,22,Chhattisgarh,763,Sarangarh-Bilaigarh,0,0,0,0,0
+cng,27,Maharashtra,494,Satara,0,0,0,0,0
+cng,23,Madhya Pradesh,426,Satna,0,0,0,0,0
+cng,8,Rajasthan,113,Sawai Madhopur,0,0,0,0,0
+cng,23,Madhya Pradesh,427,Sehore,0,0,0,0,0
+cng,14,Manipur,257,Senapati,0,0,0,0,0
+cng,23,Madhya Pradesh,428,Seoni,0,0,0,0,0
+cng,16,Tripura,653,Sepahijala,0,0,0,0,0
+cng,15,Mizoram,268,Serchhip,0,0,0,0,0
+cng,23,Madhya Pradesh,429,Shahdol,0,0,0,0,0
+cng,3,Punjab,40,Shahid Bhagat Singh Nagar,0,0,0,0,0
+cng,9,Uttar Pradesh,180,Shahjahanpur,0,0,0,0,0
+cng,23,Madhya Pradesh,430,Shajapur,0,0,0,0,0
+cng,13,Nagaland,765,Shamator,0,0,0,0,0
+cng,9,Uttar Pradesh,660,Shamli,0,0,0,0,0
+cng,10,Bihar,219,Sheikhpura,0,0,0,0,0
+cng,10,Bihar,220,Sheohar,0,0,0,0,0
+cng,23,Madhya Pradesh,431,Sheopur,0,0,0,0,0
+cng,12,Arunachal Pradesh,725,Shi Yomi,0,0,0,0,0
+cng,2,Himachal Pradesh,23,Shimla,0,0,0,0,0
+cng,29,Karnataka,547,Shivamogga,0,0,0,0,0
+cng,23,Madhya Pradesh,432,Shivpuri,0,0,0,0,0
+cng,1,Jammu And Kashmir,625,Shopian,0,0,0,0,0
+cng,9,Uttar Pradesh,181,Shrawasti,0,0,0,0,0
+cng,15,Mizoram,267,Siaha,0,0,0,0,0
+cng,12,Arunachal Pradesh,679,Siang,0,0,0,0,0
+cng,9,Uttar Pradesh,182,Siddharthnagar,0,0,0,0,0
+cng,36,Telangana,692,Siddipet,0,0,0,0,0
+cng,23,Madhya Pradesh,433,Sidhi,0,0,0,0,0
+cng,8,Rajasthan,114,Sikar,0,0,0,0,0
+cng,20,Jharkhand,342,Simdega,0,0,0,0,0
+cng,27,Maharashtra,495,Sindhudurg,0,0,0,0,0
+cng,23,Madhya Pradesh,638,Singrauli,0,0,0,0,0
+cng,2,Himachal Pradesh,24,Sirmaur,0,0,0,0,0
+cng,8,Rajasthan,115,Sirohi,0,0,0,0,0
+cng,6,Haryana,74,Sirsa,0,0,0,0,0
+cng,10,Bihar,221,Sitamarhi,0,0,0,0,0
+cng,9,Uttar Pradesh,183,Sitapur,0,0,0,0,0
+cng,33,Tamil Nadu,585,Sivaganga,0,0,0,0,0
+cng,18,Assam,300,Sivasagar,0,0,0,0,0
+cng,10,Bihar,222,Siwan,0,0,0,0,0
+cng,2,Himachal Pradesh,25,Solan,0,0,0,0,0
+cng,27,Maharashtra,496,Solapur,0,0,0,0,0
+cng,9,Uttar Pradesh,184,Sonbhadra,0,0,0,0,0
+cng,6,Haryana,75,Sonipat,0,0,0,0,0
+cng,18,Assam,301,Sonitpur,0,0,0,0,0
+cng,11,Sikkim,742,Soreng,0,0,0,0,0
+cng,7,Delhi,83,South,0,0,0,0,0
+cng,19,West Bengal,304,South 24 Parganas,0,0,0,0,0
+cng,35,Andaman And Nicobar Islands,602,South Andamans,0,0,0,0,0
+cng,7,Delhi,670,South East,0,0,0,0,0
+cng,17,Meghalaya,277,South Garo Hills,0,0,0,0,0
+cng,30,Goa,552,South Goa,0,0,0,0,0
+cng,18,Assam,707,South Salmara Mancachar,0,0,0,0,0
+cng,16,Tripura,271,South Tripura,0,0,0,0,0
+cng,7,Delhi,84,South West,0,0,0,0,0
+cng,17,Meghalaya,663,South West Garo Hills,0,0,0,0,0
+cng,17,Meghalaya,658,South West Khasi Hills,0,0,0,0,0
+cng,3,Punjab,39,Sri Muktsar Sahib,0,0,0,0,0
+cng,28,Andhra Pradesh,515,Sri Potti Sriramulu Nellore,0,0,0,0,0
+cng,28,Andhra Pradesh,754,Sri Sathya Sai,0,0,0,0,0
+cng,18,Assam,293,Sribhumi,0,0,0,0,0
+cng,28,Andhra Pradesh,519,Srikakulam,0,0,0,0,0
+cng,1,Jammu And Kashmir,13,Srinagar,0,0,0,0,0
+cng,21,Odisha,372,Subarnapur,0,0,0,0,0
+cng,22,Chhattisgarh,642,Sukma,0,0,0,0,0
+cng,9,Uttar Pradesh,185,Sultanpur,0,0,0,0,0
+cng,21,Odisha,373,Sundaragada,0,0,0,0,0
+cng,10,Bihar,223,Supaul,0,0,0,0,0
+cng,22,Chhattisgarh,648,Surajpur,0,0,0,0,0
+cng,24,Gujarat,459,Surat,0,0,0,0,0
+cng,24,Gujarat,460,Surendranagar,0,0,0,0,0
+cng,22,Chhattisgarh,389,Surguja,0,0,0,0,0
+cng,36,Telangana,696,Suryapet,0,0,0,0,0
+cng,14,Manipur,258,Tamenglong,0,0,0,0,0
+cng,18,Assam,756,Tamulpur,0,0,0,0,0
+cng,24,Gujarat,641,Tapi,0,0,0,0,0
+cng,3,Punjab,609,Tarn Taran,0,0,0,0,0
+cng,12,Arunachal Pradesh,238,Tawang,0,0,0,0,0
+cng,5,Uttarakhand,55,Tehri Garhwal,0,0,0,0,0
+cng,14,Manipur,716,Tengnoupal,0,0,0,0,0
+cng,33,Tamil Nadu,733,Tenkasi,0,0,0,0,0
+cng,27,Maharashtra,497,Thane,0,0,0,0,0
+cng,33,Tamil Nadu,586,Thanjavur,0,0,0,0,0
+cng,33,Tamil Nadu,587,The Nilgiris,0,0,0,0,0
+cng,33,Tamil Nadu,588,Theni,0,0,0,0,0
+cng,33,Tamil Nadu,589,Thiruvallur,0,0,0,0,0
+cng,32,Kerala,565,Thiruvananthapuram,0,0,0,0,0
+cng,33,Tamil Nadu,590,Thiruvarur,0,0,0,0,0
+cng,33,Tamil Nadu,594,Thoothukkudi,0,0,0,0,0
+cng,14,Manipur,259,Thoubal,0,0,0,0,0
+cng,32,Kerala,566,Thrissur,0,0,0,0,0
+cng,23,Madhya Pradesh,434,Tikamgarh,0,0,0,0,0
+cng,18,Assam,302,Tinsukia,0,0,0,0,0
+cng,12,Arunachal Pradesh,239,Tirap,0,0,0,0,0
+cng,33,Tamil Nadu,591,Tiruchirappalli,0,0,0,0,0
+cng,33,Tamil Nadu,592,Tirunelveli,0,0,0,0,0
+cng,33,Tamil Nadu,732,Tirupathur,0,0,0,0,0
+cng,28,Andhra Pradesh,752,Tirupati,0,0,0,0,0
+cng,33,Tamil Nadu,634,Tiruppur,0,0,0,0,0
+cng,33,Tamil Nadu,593,Tiruvannamalai,0,0,0,0,0
+cng,8,Rajasthan,116,Tonk,0,0,0,0,0
+cng,13,Nagaland,757,Tseminyu,0,0,0,0,0
+cng,13,Nagaland,249,Tuensang,0,0,0,0,0
+cng,29,Karnataka,548,Tumakuru,0,0,0,0,0
+cng,8,Rajasthan,117,Udaipur,0,0,0,0,0
+cng,18,Assam,617,Udalguri,0,0,0,0,0
+cng,5,Uttarakhand,56,Udham Singh Nagar,0,0,0,0,0
+cng,1,Jammu And Kashmir,14,Udhampur,0,0,0,0,0
+cng,29,Karnataka,549,Udupi,0,0,0,0,0
+cng,23,Madhya Pradesh,435,Ujjain,0,0,0,0,0
+cng,14,Manipur,260,Ukhrul,0,0,0,0,0
+cng,23,Madhya Pradesh,436,Umaria,0,0,0,0,0
+cng,2,Himachal Pradesh,26,Una,0,0,0,0,0
+cng,16,Tripura,655,Unakoti,0,0,0,0,0
+cng,9,Uttar Pradesh,186,Unnao,0,0,0,0,0
+cng,12,Arunachal Pradesh,240,Upper Siang,0,0,0,0,0
+cng,12,Arunachal Pradesh,241,Upper Subansiri,0,0,0,0,0
+cng,22,Chhattisgarh,381,Uttar Bastar Kanker,0,0,0,0,0
+cng,19,West Bengal,311,Uttar Dinajpur,0,0,0,0,0
+cng,29,Karnataka,550,Uttara Kannada,0,0,0,0,0
+cng,5,Uttarakhand,57,Uttarkashi,0,0,0,0,0
+cng,24,Gujarat,461,Vadodara,0,0,0,0,0
+cng,10,Bihar,224,Vaishali,0,0,0,0,0
+cng,24,Gujarat,462,Valsad,0,0,0,0,0
+cng,9,Uttar Pradesh,187,Varanasi,0,0,0,0,0
+cng,24,Gujarat,789,Vav-Tharad,0,0,0,0,0
+cng,33,Tamil Nadu,595,Vellore,0,0,0,0,0
+cng,23,Madhya Pradesh,437,Vidisha,0,0,0,0,0
+cng,29,Karnataka,738,Vijayanagara,0,0,0,0,0
+cng,29,Karnataka,530,Vijayapura,0,0,0,0,0
+cng,36,Telangana,698,Vikarabad,0,0,0,0,0
+cng,33,Tamil Nadu,596,Viluppuram,0,0,0,0,0
+cng,33,Tamil Nadu,597,Virudhunagar,0,0,0,0,0
+cng,28,Andhra Pradesh,520,Visakhapatnam,0,0,0,0,0
+cng,28,Andhra Pradesh,521,Vizianagaram,0,0,0,0,0
+cng,36,Telangana,693,Wanaparthy,0,0,0,0,0
+cng,36,Telangana,522,Warangal,0,0,0,0,0
+cng,27,Maharashtra,498,Wardha,0,0,0,0,0
+cng,27,Maharashtra,499,Washim,0,0,0,0,0
+cng,32,Kerala,567,Wayanad,0,0,0,0,0
+cng,7,Delhi,85,West,0,0,0,0,0
+cng,17,Meghalaya,278,West Garo Hills,0,0,0,0,0
+cng,28,Andhra Pradesh,523,West Godavari,0,0,0,0,0
+cng,17,Meghalaya,275,West Jaintia Hills,0,0,0,0,0
+cng,12,Arunachal Pradesh,242,West Kameng,0,0,0,0,0
+cng,18,Assam,710,West Karbi Anglong,0,0,0,0,0
+cng,17,Meghalaya,279,West Khasi Hills,0,0,0,0,0
+cng,12,Arunachal Pradesh,243,West Siang,0,0,0,0,0
+cng,20,Jharkhand,343,West Singhbhum,0,0,0,0,0
+cng,16,Tripura,272,West Tripura,0,0,0,0,0
+cng,13,Nagaland,250,Wokha,0,0,0,0,0
+cng,28,Andhra Pradesh,504,Y.S.R. Kadapa,0,0,0,0,0
+cng,36,Telangana,697,Yadadri Bhuvanagiri,0,0,0,0,0
+cng,29,Karnataka,635,Yadgir,0,0,0,0,0
+cng,6,Haryana,76,Yamunanagar,0,0,0,0,0
+cng,27,Maharashtra,500,Yavatmal,0,0,0,0,0
+cng,13,Nagaland,251,Zunheboto,0,0,0,0,0
+ev,36,Telangana,501,Adilabad,16,16,10,6,0
+ev,23,Madhya Pradesh,667,Agar-Malwa,0,0,0,0,0
+ev,9,Uttar Pradesh,118,Agra,102,102,67,32,0
+ev,27,Maharashtra,466,Ahilyanagar,0,0,0,0,0
+ev,24,Gujarat,438,Ahmedabad,0,0,0,0,0
+ev,15,Mizoram,261,Aizawl,22,22,10,11,0
+ev,8,Rajasthan,86,Ajmer,105,105,74,26,0
+ev,27,Maharashtra,467,Akola,22,22,16,5,0
+ev,32,Kerala,554,Alappuzha,148,148,105,26,0
+ev,9,Uttar Pradesh,119,Aligarh,36,36,22,13,0
+ev,19,West Bengal,664,Alipurduar,11,11,10,0,0
+ev,23,Madhya Pradesh,639,Alirajpur,1,1,0,1,0
+ev,28,Andhra Pradesh,745,Alluri Sitharama Raju,0,0,0,0,0
+ev,5,Uttarakhand,45,Almora,4,4,1,2,0
+ev,8,Rajasthan,87,Alwar,87,87,58,18,0
+ev,6,Haryana,58,Ambala,55,55,33,16,0
+ev,9,Uttar Pradesh,121,Ambedkar Nagar,13,13,2,1,0
+ev,9,Uttar Pradesh,640,Amethi,16,16,10,4,0
+ev,27,Maharashtra,468,Amravati,30,30,23,7,0
+ev,24,Gujarat,439,Amreli,21,21,13,5,0
+ev,3,Punjab,27,Amritsar,78,78,47,24,0
+ev,9,Uttar Pradesh,154,Amroha,0,0,0,0,0
+ev,28,Andhra Pradesh,744,Anakapalli,0,0,0,0,0
+ev,24,Gujarat,440,Anand,44,44,25,9,0
+ev,28,Andhra Pradesh,502,Ananthapuramu,0,0,0,0,0
+ev,1,Jammu And Kashmir,1,Anantnag,3,3,2,1,0
+ev,12,Arunachal Pradesh,628,Anjaw,0,0,0,0,0
+ev,28,Andhra Pradesh,753,Annamayya,0,0,0,0,0
+ev,21,Odisha,344,Anugola,0,0,0,0,0
+ev,23,Madhya Pradesh,390,Anuppur,9,9,4,3,0
+ev,10,Bihar,188,Araria,15,15,9,5,0
+ev,33,Tamil Nadu,610,Ariyalur,9,9,2,5,0
+ev,24,Gujarat,672,Arvalli,0,0,0,0,0
+ev,10,Bihar,611,Arwal,2,2,1,1,0
+ev,23,Madhya Pradesh,391,Ashoknagar,8,8,7,1,0
+ev,9,Uttar Pradesh,122,Auraiya,16,16,12,2,0
+ev,10,Bihar,189,Aurangabad,0,0,0,0,0
+ev,9,Uttar Pradesh,140,Ayodhya,0,0,0,0,0
+ev,9,Uttar Pradesh,123,Azamgarh,23,23,18,5,0
+ev,29,Karnataka,524,Bagalkote,0,0,0,0,0
+ev,5,Uttarakhand,46,Bageshwar,1,1,1,0,0
+ev,9,Uttar Pradesh,124,Baghpat,15,15,11,3,0
+ev,9,Uttar Pradesh,125,Bahraich,13,13,8,5,0
+ev,18,Assam,739,Bajali,0,0,0,0,0
+ev,18,Assam,616,Baksa,7,7,1,1,0
+ev,23,Madhya Pradesh,392,Balaghat,11,11,6,5,0
+ev,21,Odisha,345,Balangir,9,9,5,3,0
+ev,21,Odisha,346,Baleshwar,37,37,14,11,0
+ev,29,Karnataka,528,Ballari,0,0,0,0,0
+ev,9,Uttar Pradesh,126,Ballia,16,16,15,1,0
+ev,22,Chhattisgarh,646,Balod,7,7,3,4,0
+ev,22,Chhattisgarh,644,Balodabazar-Bhatapara,0,0,0,0,0
+ev,8,Rajasthan,775,Balotra,0,0,0,0,0
+ev,9,Uttar Pradesh,127,Balrampur,0,0,0,0,0
+ev,22,Chhattisgarh,649,Balrampur-Ramanujganj,0,0,0,0,0
+ev,24,Gujarat,441,Banas Kantha,72,72,19,7,0
+ev,9,Uttar Pradesh,128,Banda,11,11,5,3,0
+ev,1,Jammu And Kashmir,623,Bandipora,0,0,0,0,0
+ev,10,Bihar,190,Banka,3,3,2,1,0
+ev,19,West Bengal,305,Bankura,21,21,15,3,0
+ev,8,Rajasthan,88,Banswara,17,17,12,4,0
+ev,28,Andhra Pradesh,750,Bapatla,0,0,0,0,0
+ev,9,Uttar Pradesh,129,Bara Banki,31,31,11,10,0
+ev,21,Odisha,347,Baragada,0,0,0,0,0
+ev,1,Jammu And Kashmir,3,Baramulla,0,0,0,0,0
+ev,8,Rajasthan,89,Baran,18,18,13,3,0
+ev,9,Uttar Pradesh,130,Bareilly,44,44,29,13,0
+ev,8,Rajasthan,90,Barmer,36,36,18,6,0
+ev,3,Punjab,605,Barnala,17,17,9,7,0
+ev,18,Assam,280,Barpeta,14,14,9,3,0
+ev,23,Madhya Pradesh,393,Barwani,20,20,10,2,0
+ev,22,Chhattisgarh,374,Bastar,11,11,5,6,0
+ev,9,Uttar Pradesh,131,Basti,26,26,23,2,0
+ev,3,Punjab,28,Bathinda,47,47,21,15,0
+ev,8,Rajasthan,774,Beawar,0,0,0,0,0
+ev,27,Maharashtra,470,Beed,0,0,0,0,0
+ev,10,Bihar,191,Begusarai,12,12,8,3,0
+ev,29,Karnataka,527,Belagavi,0,0,0,0,0
+ev,22,Chhattisgarh,650,Bemetara,0,0,0,0,0
+ev,29,Karnataka,526,Bengaluru Rural,0,0,0,0,0
+ev,29,Karnataka,631,Bengaluru South,0,0,0,0,0
+ev,29,Karnataka,525,Bengaluru Urban,0,0,0,0,0
+ev,23,Madhya Pradesh,394,Betul,12,12,10,2,0
+ev,9,Uttar Pradesh,179,Bhadohi,0,0,0,0,0
+ev,36,Telangana,690,Bhadradri Kothagudem,0,0,0,0,0
+ev,21,Odisha,348,Bhadrak,18,18,9,9,0
+ev,10,Bihar,192,Bhagalpur,10,10,6,3,0
+ev,27,Maharashtra,471,Bhandara,22,22,11,9,0
+ev,8,Rajasthan,91,Bharatpur,29,29,21,5,0
+ev,24,Gujarat,442,Bharuch,42,42,29,10,0
+ev,24,Gujarat,443,Bhavnagar,31,31,16,9,0
+ev,8,Rajasthan,92,Bhilwara,81,81,63,16,0
+ev,23,Madhya Pradesh,395,Bhind,12,12,6,6,0
+ev,6,Haryana,59,Bhiwani,36,36,19,4,0
+ev,10,Bihar,193,Bhojpur,7,7,1,4,0
+ev,23,Madhya Pradesh,396,Bhopal,102,102,72,29,0
+ev,12,Arunachal Pradesh,787,Bichom,0,0,0,0,0
+ev,29,Karnataka,529,Bidar,36,36,26,7,0
+ev,22,Chhattisgarh,636,Bijapur,0,0,0,0,0
+ev,9,Uttar Pradesh,132,Bijnor,28,28,23,4,0
+ev,8,Rajasthan,93,Bikaner,70,70,43,24,0
+ev,22,Chhattisgarh,375,Bilaspur,0,0,0,0,0
+ev,2,Himachal Pradesh,15,Bilaspur,0,0,0,0,0
+ev,19,West Bengal,307,Birbhum,23,23,3,6,0
+ev,14,Manipur,252,Bishnupur,3,3,2,0,0
+ev,18,Assam,705,Biswanath,4,4,3,1,0
+ev,20,Jharkhand,322,Bokaro,7,7,2,1,0
+ev,18,Assam,281,Bongaigaon,10,10,7,2,0
+ev,24,Gujarat,676,Botad,0,0,0,0,0
+ev,21,Odisha,349,Boudh,0,0,0,0,0
+ev,9,Uttar Pradesh,133,Budaun,21,21,7,6,0
+ev,1,Jammu And Kashmir,2,Budgam,0,0,0,0,0
+ev,9,Uttar Pradesh,134,Bulandshahr,34,34,25,6,0
+ev,27,Maharashtra,472,Buldhana,0,0,0,0,0
+ev,8,Rajasthan,94,Bundi,15,15,10,3,0
+ev,23,Madhya Pradesh,397,Burhanpur,7,7,6,0,0
+ev,10,Bihar,194,Buxar,4,4,3,0,0
+ev,18,Assam,282,Cachar,18,18,8,8,0
+ev,7,Delhi,77,Central,63,63,0,25,0
+ev,7,Delhi,796,Central North,0,0,0,0,0
+ev,29,Karnataka,531,Chamarajanagar,26,26,7,7,0
+ev,2,Himachal Pradesh,16,Chamba,3,3,3,0,0
+ev,5,Uttarakhand,47,Chamoli,0,0,0,0,0
+ev,5,Uttarakhand,48,Champawat,0,0,0,0,0
+ev,15,Mizoram,262,Champhai,3,3,3,0,0
+ev,9,Uttar Pradesh,135,Chandauli,19,19,14,3,0
+ev,14,Manipur,253,Chandel,1,1,1,0,0
+ev,4,Chandigarh,44,Chandigarh,63,63,44,13,0
+ev,27,Maharashtra,473,Chandrapur,28,28,14,14,0
+ev,12,Arunachal Pradesh,229,Changlang,0,0,0,0,0
+ev,18,Assam,708,Charaideo,1,1,0,1,0
+ev,6,Haryana,701,Charkhi Dadri,0,0,0,0,0
+ev,20,Jharkhand,323,Chatra,4,4,4,0,0
+ev,33,Tamil Nadu,730,Chengalpattu,0,0,0,0,0
+ev,33,Tamil Nadu,568,Chennai,215,215,5,86,0
+ev,23,Madhya Pradesh,398,Chhatarpur,26,26,16,8,0
+ev,27,Maharashtra,469,Chhatrapati Sambhajinagar,0,0,0,0,0
+ev,23,Madhya Pradesh,399,Chhindwara,39,39,22,16,0
+ev,24,Gujarat,668,Chhotaudepur,0,0,0,0,0
+ev,29,Karnataka,630,Chikkaballapura,49,49,16,15,0
+ev,29,Karnataka,532,Chikkamagaluru,0,0,0,0,0
+ev,18,Assam,612,Chirang,7,7,2,2,0
+ev,29,Karnataka,533,Chitradurga,49,49,38,9,0
+ev,9,Uttar Pradesh,136,Chitrakoot,6,6,1,1,0
+ev,28,Andhra Pradesh,503,Chittoor,116,116,55,46,0
+ev,8,Rajasthan,95,Chittorgarh,0,0,0,0,0
+ev,13,Nagaland,758,Chumoukedima,0,0,0,0,0
+ev,14,Manipur,254,Churachandpur,2,2,2,0,0
+ev,8,Rajasthan,96,Churu,44,44,30,11,0
+ev,33,Tamil Nadu,569,Coimbatore,223,223,130,78,0
+ev,19,West Bengal,308,Cooch Behar,0,0,0,0,0
+ev,33,Tamil Nadu,570,Cuddalore,47,47,19,12,0
+ev,38,The Dadra And Nagar Haveli And Daman And Diu,465,Dadra And Nagar Haveli,0,0,0,0,0
+ev,24,Gujarat,445,Dahod,0,0,0,0,0
+ev,22,Chhattisgarh,376,Dakshin Bastar Dantewada,0,0,0,0,0
+ev,19,West Bengal,310,Dakshin Dinajpur,2,2,1,1,0
+ev,29,Karnataka,534,Dakshina Kannada,101,101,33,35,0
+ev,38,The Dadra And Nagar Haveli And Daman And Diu,463,Daman,0,0,0,0,0
+ev,23,Madhya Pradesh,400,Damoh,4,4,2,2,0
+ev,24,Gujarat,444,Dangs,0,0,0,0,0
+ev,10,Bihar,195,Darbhanga,10,10,9,1,0
+ev,19,West Bengal,309,Darjeeling,0,0,0,0,0
+ev,18,Assam,283,Darrang,9,9,3,1,0
+ev,23,Madhya Pradesh,401,Datia,2,2,0,2,0
+ev,8,Rajasthan,97,Dausa,35,35,31,3,0
+ev,29,Karnataka,535,Davanagere,44,44,25,18,0
+ev,21,Odisha,351,Debagada,0,0,0,0,0
+ev,8,Rajasthan,767,Deeg,0,0,0,0,0
+ev,5,Uttarakhand,49,Dehradun,97,97,66,27,0
+ev,20,Jharkhand,324,Deoghar,8,8,3,3,0
+ev,9,Uttar Pradesh,137,Deoria,26,26,20,6,0
+ev,24,Gujarat,674,Devbhumi Dwarka,18,18,11,2,0
+ev,23,Madhya Pradesh,402,Dewas,41,41,25,15,0
+ev,16,Tripura,269,Dhalai,5,5,1,1,0
+ev,22,Chhattisgarh,377,Dhamtari,11,11,7,4,0
+ev,20,Jharkhand,325,Dhanbad,30,30,15,11,0
+ev,23,Madhya Pradesh,403,Dhar,63,63,45,16,0
+ev,27,Maharashtra,488,Dharashiv,0,0,0,0,0
+ev,33,Tamil Nadu,571,Dharmapuri,39,39,19,11,0
+ev,29,Karnataka,536,Dharwad,65,65,23,34,0
+ev,18,Assam,284,Dhemaji,11,11,9,1,0
+ev,21,Odisha,352,Dhenkanal,9,9,7,2,0
+ev,8,Rajasthan,98,Dholpur,0,0,0,0,0
+ev,18,Assam,285,Dhubri,7,7,6,1,0
+ev,27,Maharashtra,474,Dhule,42,42,30,11,0
+ev,12,Arunachal Pradesh,230,Dibang Valley,0,0,0,0,0
+ev,18,Assam,286,Dibrugarh,17,17,12,4,0
+ev,8,Rajasthan,768,Didwana-Kuchaman,0,0,0,0,0
+ev,18,Assam,299,Dima Hasao,2,2,1,0,0
+ev,13,Nagaland,244,Dimapur,7,7,0,2,0
+ev,33,Tamil Nadu,572,Dindigul,68,68,42,18,0
+ev,23,Madhya Pradesh,404,Dindori,8,8,4,4,0
+ev,38,The Dadra And Nagar Haveli And Daman And Diu,464,Diu,0,0,0,0,0
+ev,1,Jammu And Kashmir,4,Doda,2,2,1,0,0
+ev,28,Andhra Pradesh,747,Dr. B.R. Ambedkar Konaseema,0,0,0,0,0
+ev,20,Jharkhand,326,Dumka,8,8,7,1,0
+ev,8,Rajasthan,99,Dungarpur,16,16,14,1,0
+ev,22,Chhattisgarh,378,Durg,32,32,12,19,0
+ev,7,Delhi,78,East,114,114,0,43,0
+ev,17,Meghalaya,273,East Garo Hills,0,0,0,0,0
+ev,28,Andhra Pradesh,505,East Godavari,111,111,30,33,0
+ev,17,Meghalaya,657,East Jaintia Hills,3,3,0,1,0
+ev,12,Arunachal Pradesh,231,East Kameng,0,0,0,0,0
+ev,17,Meghalaya,274,East Khasi Hills,25,25,4,8,0
+ev,12,Arunachal Pradesh,232,East Siang,0,0,0,0,0
+ev,20,Jharkhand,327,East Singhbum,0,0,0,0,0
+ev,17,Meghalaya,740,Eastern West Khasi Hills,0,0,0,0,0
+ev,28,Andhra Pradesh,748,Eluru,0,0,0,0,0
+ev,32,Kerala,555,Ernakulam,542,542,345,110,0
+ev,33,Tamil Nadu,573,Erode,81,81,49,24,0
+ev,9,Uttar Pradesh,138,Etah,12,12,10,1,0
+ev,9,Uttar Pradesh,139,Etawah,26,26,18,8,0
+ev,6,Haryana,60,Faridabad,85,85,37,44,0
+ev,3,Punjab,29,Faridkot,12,12,6,3,0
+ev,9,Uttar Pradesh,141,Farrukhabad,6,6,2,2,0
+ev,6,Haryana,61,Fatehabad,23,23,15,5,0
+ev,3,Punjab,30,Fatehgarh Sahib,22,22,14,6,0
+ev,9,Uttar Pradesh,142,Fatehpur,27,27,20,4,0
+ev,3,Punjab,651,Fazilka,19,19,9,10,0
+ev,3,Punjab,31,Ferozepur,0,0,0,0,0
+ev,9,Uttar Pradesh,143,Firozabad,28,28,18,7,0
+ev,29,Karnataka,537,Gadag,9,9,4,5,0
+ev,27,Maharashtra,475,Gadchiroli,10,10,5,3,0
+ev,21,Odisha,353,Gajapati,1,1,1,0,0
+ev,1,Jammu And Kashmir,626,Ganderbal,3,3,1,0,0
+ev,24,Gujarat,446,Gandhinagar,92,92,45,26,0
+ev,8,Rajasthan,100,Ganganagar,20,20,14,4,0
+ev,11,Sikkim,225,Gangtok,0,0,0,0,0
+ev,21,Odisha,354,Ganjam,54,54,12,40,0
+ev,20,Jharkhand,328,Garhwa,2,2,2,0,0
+ev,22,Chhattisgarh,645,Gariyaband,0,0,0,0,0
+ev,22,Chhattisgarh,734,Gaurela-Pendra-Marwahi,0,0,0,0,0
+ev,9,Uttar Pradesh,144,Gautam Buddha Nagar,276,276,161,68,0
+ev,10,Bihar,196,Gaya,27,27,19,7,0
+ev,9,Uttar Pradesh,145,Ghaziabad,150,150,68,69,0
+ev,9,Uttar Pradesh,146,Ghazipur,19,19,16,2,0
+ev,24,Gujarat,675,Gir Somnath,46,46,17,17,0
+ev,20,Jharkhand,329,Giridih,14,14,11,1,0
+ev,18,Assam,287,Goalpara,12,12,7,5,0
+ev,20,Jharkhand,330,Godda,2,2,0,2,0
+ev,18,Assam,288,Golaghat,11,11,8,0,0
+ev,16,Tripura,654,Gomati,7,7,0,1,0
+ev,9,Uttar Pradesh,147,Gonda,34,34,28,4,0
+ev,27,Maharashtra,476,Gondia,0,0,0,0,0
+ev,10,Bihar,197,Gopalganj,13,13,7,6,0
+ev,9,Uttar Pradesh,148,Gorakhpur,46,46,27,18,0
+ev,20,Jharkhand,331,Gumla,5,5,4,1,0
+ev,23,Madhya Pradesh,406,Guna,25,25,16,9,0
+ev,28,Andhra Pradesh,506,Guntur,130,130,74,28,0
+ev,3,Punjab,32,Gurdaspur,33,33,20,6,0
+ev,6,Haryana,62,Gurugram,0,0,0,0,0
+ev,23,Madhya Pradesh,407,Gwalior,49,49,26,23,0
+ev,11,Sikkim,228,Gyalshing,0,0,0,0,0
+ev,18,Assam,289,Hailakandi,5,5,1,4,0
+ev,2,Himachal Pradesh,17,Hamirpur,0,0,0,0,0
+ev,9,Uttar Pradesh,149,Hamirpur,0,0,0,0,0
+ev,6,Haryana,792,Hansi,0,0,0,0,0
+ev,36,Telangana,686,Hanumakonda,0,0,0,0,0
+ev,8,Rajasthan,101,Hanumangarh,22,22,18,1,0
+ev,9,Uttar Pradesh,661,Hapur,33,33,29,3,0
+ev,23,Madhya Pradesh,408,Harda,12,12,4,7,0
+ev,9,Uttar Pradesh,150,Hardoi,27,27,20,7,0
+ev,5,Uttarakhand,50,Haridwar,0,0,0,0,0
+ev,29,Karnataka,539,Hassan,62,62,31,24,0
+ev,9,Uttar Pradesh,163,Hathras,0,0,0,0,0
+ev,29,Karnataka,540,Haveri,27,27,16,10,0
+ev,20,Jharkhand,332,Hazaribagh,18,18,11,4,0
+ev,27,Maharashtra,477,Hingoli,9,9,5,2,0
+ev,6,Haryana,63,Hisar,49,49,34,7,0
+ev,15,Mizoram,726,Hnahthial,0,0,0,0,0
+ev,18,Assam,709,Hojai,2,2,1,1,0
+ev,19,West Bengal,312,Hooghly,0,0,0,0,0
+ev,3,Punjab,33,Hoshiarpur,39,39,29,8,0
+ev,19,West Bengal,313,Howrah,0,0,0,0,0
+ev,36,Telangana,507,Hyderabad,0,0,0,0,0
+ev,32,Kerala,556,Idukki,114,114,96,7,0
+ev,14,Manipur,255,Imphal East,10,10,5,2,0
+ev,14,Manipur,256,Imphal West,11,11,8,0,0
+ev,23,Madhya Pradesh,410,Indore,205,205,135,67,0
+ev,23,Madhya Pradesh,411,Jabalpur,60,60,33,26,0
+ev,21,Odisha,355,Jagatsinghapur,8,8,4,4,0
+ev,36,Telangana,681,Jagitial,0,0,0,0,0
+ev,8,Rajasthan,102,Jaipur,374,374,278,84,0
+ev,8,Rajasthan,103,Jaisalmer,17,17,11,6,0
+ev,21,Odisha,356,Jajpur,0,0,0,0,0
+ev,3,Punjab,34,Jalandhar,55,55,39,13,0
+ev,9,Uttar Pradesh,151,Jalaun,39,39,31,8,0
+ev,27,Maharashtra,478,Jalgaon,53,53,32,19,0
+ev,27,Maharashtra,479,Jalna,35,35,22,5,0
+ev,8,Rajasthan,104,Jalore,0,0,0,0,0
+ev,19,West Bengal,314,Jalpaiguri,45,45,28,13,0
+ev,1,Jammu And Kashmir,5,Jammu,34,34,12,17,0
+ev,24,Gujarat,447,Jamnagar,52,52,28,24,0
+ev,20,Jharkhand,333,Jamtara,4,4,2,2,0
+ev,10,Bihar,198,Jamui,2,2,2,0,0
+ev,36,Telangana,689,Jangoan,0,0,0,0,0
+ev,22,Chhattisgarh,379,Janjgir-Champa,17,17,9,8,0
+ev,22,Chhattisgarh,380,Jashpur,7,7,5,2,0
+ev,9,Uttar Pradesh,152,Jaunpur,35,35,26,8,0
+ev,36,Telangana,687,Jayashankar Bhupalapally,0,0,0,0,0
+ev,10,Bihar,199,Jehanabad,4,4,4,0,0
+ev,23,Madhya Pradesh,412,Jhabua,13,13,6,1,0
+ev,6,Haryana,64,Jhajjar,40,40,25,4,0
+ev,8,Rajasthan,105,Jhalawar,18,18,14,4,0
+ev,9,Uttar Pradesh,153,Jhansi,31,31,21,9,0
+ev,19,West Bengal,703,Jhargram,12,12,7,5,0
+ev,21,Odisha,357,Jharsuguda,12,12,10,2,0
+ev,8,Rajasthan,106,Jhunjhunu,0,0,0,0,0
+ev,6,Haryana,65,Jind,43,43,25,11,0
+ev,14,Manipur,713,Jiribam,0,0,0,0,0
+ev,8,Rajasthan,107,Jodhpur,111,111,77,29,0
+ev,36,Telangana,695,Jogulamba Gadwal,0,0,0,0,0
+ev,18,Assam,290,Jorhat,15,15,9,4,0
+ev,24,Gujarat,448,Junagadh,32,32,21,10,0
+ev,22,Chhattisgarh,382,Kabeerdham,6,6,2,3,0
+ev,24,Gujarat,449,Kachchh,93,93,33,23,0
+ev,10,Bihar,200,Kaimur (Bhabua),6,6,3,1,0
+ev,6,Haryana,66,Kaithal,28,28,22,2,0
+ev,14,Manipur,711,Kakching,1,1,1,0,0
+ev,28,Andhra Pradesh,746,Kakinada,0,0,0,0,0
+ev,29,Karnataka,538,Kalaburagi,0,0,0,0,0
+ev,21,Odisha,358,Kalahandi,13,13,10,1,0
+ev,19,West Bengal,702,Kalimpong,1,1,0,0,0
+ev,33,Tamil Nadu,729,Kallakurichi,28,28,18,3,0
+ev,36,Telangana,685,Kamareddy,21,21,15,5,0
+ev,14,Manipur,717,Kamjong,1,1,0,0,0
+ev,12,Arunachal Pradesh,718,Kamle,0,0,0,0,0
+ev,18,Assam,291,Kamrup,26,26,7,11,0
+ev,18,Assam,618,Kamrup Metro,0,0,0,0,0
+ev,33,Tamil Nadu,574,Kancheepuram,302,302,21,148,0
+ev,21,Odisha,359,Kandhamala,0,0,0,0,0
+ev,14,Manipur,712,Kangpokpi,1,1,0,0,0
+ev,2,Himachal Pradesh,18,Kangra,33,33,21,9,0
+ev,9,Uttar Pradesh,155,Kannauj,7,7,7,0,0
+ev,33,Tamil Nadu,575,Kanniyakumari,46,46,11,24,0
+ev,32,Kerala,557,Kannur,178,178,135,27,0
+ev,9,Uttar Pradesh,156,Kanpur Dehat,29,29,18,2,0
+ev,9,Uttar Pradesh,157,Kanpur Nagar,72,72,34,23,0
+ev,3,Punjab,35,Kapurthala,26,26,17,5,0
+ev,34,Puducherry,598,Karaikal,5,5,4,1,0
+ev,8,Rajasthan,108,Karauli,8,8,7,1,0
+ev,18,Assam,292,Karbi Anglong,0,0,0,0,0
+ev,37,Ladakh,6,Kargil,0,0,0,0,0
+ev,36,Telangana,508,Karimnagar,31,31,15,16,0
+ev,6,Haryana,67,Karnal,73,73,50,19,0
+ev,33,Tamil Nadu,576,Karur,32,32,19,8,0
+ev,32,Kerala,558,Kasaragod,84,84,14,24,0
+ev,9,Uttar Pradesh,633,Kasganj,0,0,0,0,0
+ev,21,Odisha,350,Kataka,0,0,0,0,0
+ev,1,Jammu And Kashmir,7,Kathua,6,6,3,2,0
+ev,10,Bihar,201,Katihar,11,11,5,6,0
+ev,23,Madhya Pradesh,413,Katni,19,19,5,6,0
+ev,9,Uttar Pradesh,158,Kaushambi,8,8,2,2,0
+ev,21,Odisha,360,Kendrapada,0,0,0,0,0
+ev,21,Odisha,361,Kendujhar,41,41,29,11,0
+ev,12,Arunachal Pradesh,786,Keyi Panyor,0,0,0,0,0
+ev,10,Bihar,202,Khagaria,4,4,2,1,0
+ev,22,Chhattisgarh,759,Khairagarh-Chhuikhadan-Gandai,0,0,0,0,0
+ev,8,Rajasthan,770,Khairthal-Tijara,0,0,0,0,0
+ev,36,Telangana,509,Khammam,31,31,22,9,0
+ev,23,Madhya Pradesh,405,Khandwa (East Nimar),13,13,9,4,0
+ev,23,Madhya Pradesh,414,Khargone (West Nimar),34,34,31,3,0
+ev,15,Mizoram,728,Khawzawl,2,2,2,0,0
+ev,24,Gujarat,450,Kheda,30,30,21,9,0
+ev,9,Uttar Pradesh,159,Kheri,38,38,29,7,0
+ev,21,Odisha,362,Khordha,143,143,61,56,0
+ev,16,Tripura,652,Khowai,1,1,0,1,0
+ev,20,Jharkhand,606,Khunti,9,9,5,2,0
+ev,2,Himachal Pradesh,19,Kinnaur,1,1,0,0,0
+ev,13,Nagaland,614,Kiphire,0,0,0,0,0
+ev,10,Bihar,203,Kishanganj,5,5,5,0,0
+ev,1,Jammu And Kashmir,620,Kishtwar,0,0,0,0,0
+ev,29,Karnataka,541,Kodagu,41,41,11,14,0
+ev,20,Jharkhand,334,Koderma,0,0,0,0,0
+ev,13,Nagaland,245,Kohima,5,5,0,0,0
+ev,18,Assam,294,Kokrajhar,7,7,5,0,0
+ev,29,Karnataka,542,Kolar,60,60,28,18,0
+ev,15,Mizoram,263,Kolasib,3,3,1,1,0
+ev,27,Maharashtra,480,Kolhapur,106,106,67,29,0
+ev,19,West Bengal,315,Kolkata,58,58,38,19,0
+ev,32,Kerala,559,Kollam,204,204,148,28,0
+ev,22,Chhattisgarh,643,Kondagaon,3,3,2,1,0
+ev,29,Karnataka,543,Koppal,19,19,10,4,0
+ev,21,Odisha,363,Koraput,19,19,14,4,0
+ev,22,Chhattisgarh,383,Korba,10,10,4,6,0
+ev,22,Chhattisgarh,384,Korea,0,0,0,0,0
+ev,8,Rajasthan,109,Kota,72,72,42,27,0
+ev,8,Rajasthan,782,Kotputli-Behror,0,0,0,0,0
+ev,32,Kerala,560,Kottayam,181,181,123,31,0
+ev,32,Kerala,561,Kozhikode,380,380,243,86,0
+ev,12,Arunachal Pradesh,677,Kra Daadi,0,0,0,0,0
+ev,28,Andhra Pradesh,510,Krishna,148,148,8,50,0
+ev,33,Tamil Nadu,577,Krishnagiri,80,80,49,22,0
+ev,1,Jammu And Kashmir,622,Kulgam,4,4,0,1,0
+ev,2,Himachal Pradesh,20,Kullu,19,19,13,3,0
+ev,36,Telangana,699,Kumuram Bheem Asifabad,0,0,0,0,0
+ev,1,Jammu And Kashmir,8,Kupwara,0,0,0,0,0
+ev,28,Andhra Pradesh,511,Kurnool,73,73,43,19,0
+ev,6,Haryana,68,Kurukshetra,41,41,6,8,0
+ev,12,Arunachal Pradesh,233,Kurung Kumey,0,0,0,0,0
+ev,30,Goa,793,Kushavati,0,0,0,0,0
+ev,9,Uttar Pradesh,160,Kushinagar,13,13,8,3,0
+ev,2,Himachal Pradesh,21,Lahaul And Spiti,0,0,0,0,0
+ev,18,Assam,295,Lakhimpur,12,12,3,4,0
+ev,10,Bihar,204,Lakhisarai,4,4,2,1,0
+ev,31,Lakshadweep,553,Lakshadweep District,0,0,0,0,0
+ev,9,Uttar Pradesh,161,Lalitpur,22,22,19,1,0
+ev,20,Jharkhand,335,Latehar,1,1,1,0,0
+ev,27,Maharashtra,481,Latur,34,34,21,11,0
+ev,15,Mizoram,264,Lawngtlai,3,3,3,0,0
+ev,37,Ladakh,9,Leh Ladakh,0,0,0,0,0
+ev,12,Arunachal Pradesh,724,Leparada,0,0,0,0,0
+ev,20,Jharkhand,336,Lohardaga,8,8,4,3,0
+ev,12,Arunachal Pradesh,234,Lohit,0,0,0,0,0
+ev,12,Arunachal Pradesh,666,Longding,0,0,0,0,0
+ev,13,Nagaland,615,Longleng,1,1,1,0,0
+ev,12,Arunachal Pradesh,235,Lower Dibang Valley,0,0,0,0,0
+ev,12,Arunachal Pradesh,719,Lower Siang,0,0,0,0,0
+ev,12,Arunachal Pradesh,236,Lower Subansiri,0,0,0,0,0
+ev,9,Uttar Pradesh,162,Lucknow,149,149,109,39,0
+ev,3,Punjab,36,Ludhiana,109,109,68,36,0
+ev,15,Mizoram,265,Lunglei,4,4,3,1,0
+ev,10,Bihar,205,Madhepura,10,10,6,4,0
+ev,10,Bihar,206,Madhubani,15,15,10,4,0
+ev,33,Tamil Nadu,578,Madurai,102,102,67,29,0
+ev,36,Telangana,688,Mahabubabad,11,11,8,3,0
+ev,36,Telangana,512,Mahabubnagar,35,35,19,6,0
+ev,22,Chhattisgarh,385,Mahasamund,12,12,8,3,0
+ev,6,Haryana,69,Mahendragarh,34,34,17,3,0
+ev,24,Gujarat,451,Mahesana,49,49,17,14,0
+ev,24,Gujarat,669,Mahisagar,3,3,3,0,0
+ev,9,Uttar Pradesh,165,Mahoba,17,17,15,2,0
+ev,9,Uttar Pradesh,164,Mahrajganj,17,17,9,7,0
+ev,23,Madhya Pradesh,784,Maihar,0,0,0,0,0
+ev,9,Uttar Pradesh,166,Mainpuri,23,23,14,7,0
+ev,18,Assam,706,Majuli,0,0,0,0,0
+ev,32,Kerala,562,Malappuram,353,353,237,89,0
+ev,19,West Bengal,316,Malda,0,0,0,0,0
+ev,3,Punjab,737,Malerkotla,0,0,0,0,0
+ev,21,Odisha,364,Malkangiri,4,4,1,2,0
+ev,15,Mizoram,266,Mamit,3,3,2,1,0
+ev,36,Telangana,684,Mancherial,12,12,10,2,0
+ev,2,Himachal Pradesh,22,Mandi,20,20,12,4,0
+ev,23,Madhya Pradesh,415,Mandla,15,15,5,8,0
+ev,23,Madhya Pradesh,416,Mandsaur,20,20,18,2,0
+ev,29,Karnataka,544,Mandya,49,49,17,19,0
+ev,22,Chhattisgarh,760,Manendragarh-Chirmiri-Bharatpur(M C B),0,0,0,0,0
+ev,11,Sikkim,226,Mangan,0,0,0,0,0
+ev,3,Punjab,37,Mansa,8,8,6,1,0
+ev,18,Assam,296,Marigaon,0,0,0,0,0
+ev,28,Andhra Pradesh,790,Markapuram,0,0,0,0,0
+ev,9,Uttar Pradesh,167,Mathura,61,61,39,17,0
+ev,9,Uttar Pradesh,168,Mau,11,11,8,2,0
+ev,23,Madhya Pradesh,766,MAUGANJ,0,0,0,0,0
+ev,33,Tamil Nadu,735,Mayiladuthurai,13,13,5,6,0
+ev,21,Odisha,365,Mayurbhanj,17,17,4,6,0
+ev,36,Telangana,513,Medak,31,31,15,8,0
+ev,36,Telangana,700,Medchal Malkajgiri,0,0,0,0,0
+ev,9,Uttar Pradesh,169,Meerut,57,57,42,12,0
+ev,13,Nagaland,788,Meluri,0,0,0,0,0
+ev,9,Uttar Pradesh,170,Mirzapur,20,20,15,2,0
+ev,3,Punjab,38,Moga,15,15,8,4,0
+ev,22,Chhattisgarh,761,Mohla-Manpur-Ambagarh Chouki,0,0,0,0,0
+ev,13,Nagaland,246,Mokokchung,6,6,0,0,0
+ev,13,Nagaland,247,Mon,3,3,0,0,0
+ev,9,Uttar Pradesh,171,Moradabad,30,30,24,4,0
+ev,24,Gujarat,673,Morbi,38,38,22,15,0
+ev,23,Madhya Pradesh,417,Morena,11,11,5,6,0
+ev,36,Telangana,720,Mulugu,7,7,7,0,0
+ev,27,Maharashtra,482,Mumbai,159,159,0,27,0
+ev,27,Maharashtra,483,Mumbai Suburban,439,439,16,91,0
+ev,22,Chhattisgarh,647,Mungeli,7,7,6,1,0
+ev,10,Bihar,207,Munger,1,1,1,0,0
+ev,19,West Bengal,319,Murshidabad,26,26,17,6,0
+ev,9,Uttar Pradesh,172,Muzaffarnagar,53,53,41,11,0
+ev,10,Bihar,208,Muzaffarpur,23,23,11,10,0
+ev,29,Karnataka,545,Mysuru,0,0,0,0,0
+ev,21,Odisha,366,Nabarangpur,0,0,0,0,0
+ev,19,West Bengal,320,Nadia,34,34,10,8,0
+ev,18,Assam,297,Nagaon,29,29,17,7,0
+ev,33,Tamil Nadu,579,Nagapattinam,7,7,4,3,0
+ev,36,Telangana,694,Nagarkurnool,27,27,7,6,0
+ev,8,Rajasthan,110,Nagaur,65,65,48,14,0
+ev,27,Maharashtra,484,Nagpur,152,152,93,56,0
+ev,5,Uttarakhand,51,Nainital,64,64,34,29,0
+ev,10,Bihar,209,Nalanda,11,11,9,2,0
+ev,18,Assam,298,Nalbari,9,9,7,1,0
+ev,36,Telangana,514,Nalgonda,62,62,31,16,0
+ev,33,Tamil Nadu,580,Namakkal,60,60,37,20,0
+ev,11,Sikkim,227,Namchi,0,0,0,0,0
+ev,12,Arunachal Pradesh,678,Namsai,0,0,0,0,0
+ev,27,Maharashtra,485,Nanded,41,41,24,14,0
+ev,27,Maharashtra,486,Nandurbar,20,20,12,7,0
+ev,28,Andhra Pradesh,755,Nandyal,0,0,0,0,0
+ev,36,Telangana,721,Narayanpet,12,12,2,1,0
+ev,22,Chhattisgarh,637,Narayanpur,1,1,0,1,0
+ev,24,Gujarat,452,Narmada,17,17,5,3,0
+ev,23,Madhya Pradesh,409,Narmadapuram,0,0,0,0,0
+ev,23,Madhya Pradesh,418,Narsimhapur,29,29,14,8,0
+ev,27,Maharashtra,487,Nashik,270,270,167,94,0
+ev,24,Gujarat,453,Navsari,42,42,26,16,0
+ev,10,Bihar,210,Nawada,8,8,8,0,0
+ev,21,Odisha,367,Nayagada,0,0,0,0,0
+ev,23,Madhya Pradesh,419,Neemuch,12,12,5,5,0
+ev,7,Delhi,79,New Delhi,179,179,40,71,0
+ev,35,Andaman And Nicobar Islands,603,Nicobars,0,0,0,0,0
+ev,36,Telangana,680,Nirmal,13,13,10,3,0
+ev,13,Nagaland,764,Niuland,0,0,0,0,0
+ev,23,Madhya Pradesh,722,Niwari,1,1,1,0,0
+ev,36,Telangana,516,Nizamabad,55,55,39,15,0
+ev,13,Nagaland,736,Noklak,0,0,0,0,0
+ev,14,Manipur,714,Noney,0,0,0,0,0
+ev,7,Delhi,80,North,75,75,0,23,0
+ev,19,West Bengal,303,North 24 Parganas,0,0,0,0,0
+ev,35,Andaman And Nicobar Islands,632,North And Middle Andaman,0,0,0,0,0
+ev,7,Delhi,81,North East,12,12,0,4,0
+ev,17,Meghalaya,656,North Garo Hills,3,3,0,0,0
+ev,30,Goa,551,North Goa,134,134,24,52,0
+ev,16,Tripura,270,North Tripura,6,6,0,0,0
+ev,7,Delhi,82,North West,120,120,1,33,0
+ev,28,Andhra Pradesh,749,Ntr,0,0,0,0,0
+ev,21,Odisha,368,Nuapada,11,11,8,3,0
+ev,6,Haryana,604,Nuh,0,0,0,0,0
+ev,7,Delhi,795,Old Delhi,0,0,0,0,0
+ev,7,Delhi,794,Outer North,0,0,0,0,0
+ev,12,Arunachal Pradesh,723,Pakke Kessang,0,0,0,0,0
+ev,20,Jharkhand,337,Pakur,5,5,4,0,0
+ev,11,Sikkim,741,Pakyong,0,0,0,0,0
+ev,32,Kerala,563,Palakkad,222,222,130,44,0
+ev,20,Jharkhand,338,Palamu,9,9,6,0,0
+ev,27,Maharashtra,665,Palghar,70,70,38,22,0
+ev,8,Rajasthan,111,Pali,53,53,34,14,0
+ev,28,Andhra Pradesh,751,Palnadu,0,0,0,0,0
+ev,6,Haryana,619,Palwal,30,30,19,6,0
+ev,24,Gujarat,454,Panch Mahals,23,23,13,4,0
+ev,6,Haryana,70,Panchkula,23,23,14,3,0
+ev,23,Madhya Pradesh,785,Pandhurna,0,0,0,0,0
+ev,6,Haryana,71,Panipat,40,40,29,9,0
+ev,23,Madhya Pradesh,420,Panna,12,12,8,3,0
+ev,12,Arunachal Pradesh,237,Papum Pare,0,0,0,0,0
+ev,27,Maharashtra,489,Parbhani,11,11,8,3,0
+ev,28,Andhra Pradesh,743,Parvathipuram Manyam,0,0,0,0,0
+ev,19,West Bengal,704,Paschim Bardhaman,0,0,0,0,0
+ev,19,West Bengal,318,Paschim Medinipur,54,54,16,24,0
+ev,10,Bihar,211,Pashchim Champaran,14,14,5,1,0
+ev,24,Gujarat,455,Patan,18,18,9,8,0
+ev,32,Kerala,564,Pathanamthitta,95,95,73,16,0
+ev,3,Punjab,662,Pathankot,22,22,12,7,0
+ev,3,Punjab,41,Patiala,56,56,29,18,0
+ev,10,Bihar,212,Patna,64,64,32,30,0
+ev,5,Uttarakhand,52,Pauri Garhwal,0,0,0,0,0
+ev,36,Telangana,682,Peddapalli,14,14,12,2,0
+ev,33,Tamil Nadu,581,Perambalur,19,19,13,2,0
+ev,13,Nagaland,613,Peren,2,2,1,0,0
+ev,8,Rajasthan,772,Phalodi,0,0,0,0,0
+ev,13,Nagaland,248,Phek,3,3,0,0,0
+ev,14,Manipur,715,Pherzawl,0,0,0,0,0
+ev,9,Uttar Pradesh,173,Pilibhit,19,19,18,1,0
+ev,5,Uttarakhand,53,Pithoragarh,2,2,0,0,0
+ev,28,Andhra Pradesh,791,Polavaram,0,0,0,0,0
+ev,1,Jammu And Kashmir,10,Poonch,0,0,0,0,0
+ev,24,Gujarat,456,Porbandar,16,16,10,2,0
+ev,28,Andhra Pradesh,517,Prakasam,60,60,13,6,0
+ev,8,Rajasthan,629,Pratapgarh,0,0,0,0,0
+ev,9,Uttar Pradesh,174,Pratapgarh,0,0,0,0,0
+ev,9,Uttar Pradesh,120,Prayagraj,0,0,0,0,0
+ev,34,Puducherry,600,Puducherry,37,37,17,11,0
+ev,33,Tamil Nadu,582,Pudukkottai,21,21,9,7,0
+ev,1,Jammu And Kashmir,11,Pulwama,1,1,0,1,0
+ev,27,Maharashtra,490,Pune,1108,1108,508,566,0
+ev,19,West Bengal,306,Purba Bardhaman,0,0,0,0,0
+ev,19,West Bengal,317,Purba Medinipur,42,42,20,14,0
+ev,10,Bihar,213,Purbi Champaran,0,0,0,0,0
+ev,21,Odisha,369,Puri,38,38,12,24,0
+ev,10,Bihar,214,Purnia,21,21,3,7,0
+ev,19,West Bengal,321,Purulia,0,0,0,0,0
+ev,9,Uttar Pradesh,175,Rae Bareli,21,21,15,4,0
+ev,29,Karnataka,546,Raichur,29,29,17,8,0
+ev,27,Maharashtra,491,Raigad,0,0,0,0,0
+ev,22,Chhattisgarh,386,Raigarh,0,0,0,0,0
+ev,22,Chhattisgarh,387,Raipur,97,97,61,34,0
+ev,23,Madhya Pradesh,421,Raisen,34,34,25,8,0
+ev,36,Telangana,683,Rajanna Sircilla,7,7,2,2,0
+ev,23,Madhya Pradesh,422,Rajgarh,21,21,12,7,0
+ev,24,Gujarat,457,Rajkot,119,119,60,54,0
+ev,22,Chhattisgarh,388,Rajnandgaon,32,32,16,14,0
+ev,1,Jammu And Kashmir,12,Rajouri,5,5,3,2,0
+ev,8,Rajasthan,112,Rajsamand,52,52,42,6,0
+ev,33,Tamil Nadu,583,Ramanathapuram,32,32,21,6,0
+ev,1,Jammu And Kashmir,621,Ramban,2,2,0,2,0
+ev,20,Jharkhand,607,Ramgarh,5,5,3,1,0
+ev,9,Uttar Pradesh,176,Rampur,33,33,26,4,0
+ev,20,Jharkhand,339,Ranchi,41,41,24,16,0
+ev,36,Telangana,518,Ranga Reddy,392,392,161,120,0
+ev,33,Tamil Nadu,731,Ranipet,29,29,16,10,0
+ev,23,Madhya Pradesh,423,Ratlam,36,36,27,7,0
+ev,27,Maharashtra,492,Ratnagiri,43,43,28,11,0
+ev,21,Odisha,370,Rayagada,15,15,11,3,0
+ev,1,Jammu And Kashmir,627,Reasi,13,13,5,3,0
+ev,23,Madhya Pradesh,424,Rewa,25,25,16,9,0
+ev,6,Haryana,72,Rewari,73,73,39,15,0
+ev,17,Meghalaya,276,Ri Bhoi,9,9,2,5,0
+ev,6,Haryana,73,Rohtak,64,64,38,16,0
+ev,10,Bihar,215,Rohtas,12,12,5,7,0
+ev,5,Uttarakhand,54,Rudraprayag,0,0,0,0,0
+ev,3,Punjab,42,Rupnagar,31,31,18,6,0
+ev,3,Punjab,608,S.A.S Nagar,0,0,0,0,0
+ev,24,Gujarat,458,Sabar Kantha,36,36,13,6,0
+ev,23,Madhya Pradesh,425,Sagar,53,53,29,23,0
+ev,9,Uttar Pradesh,177,Saharanpur,26,26,18,7,0
+ev,10,Bihar,216,Saharsa,3,3,3,0,0
+ev,20,Jharkhand,340,Sahebganj,0,0,0,0,0
+ev,15,Mizoram,727,Saitual,1,1,1,0,0
+ev,22,Chhattisgarh,762,Sakti,0,0,0,0,0
+ev,33,Tamil Nadu,584,Salem,122,122,71,35,0
+ev,8,Rajasthan,777,Salumbar,0,0,0,0,0
+ev,10,Bihar,217,Samastipur,16,16,13,3,0
+ev,1,Jammu And Kashmir,624,Samba,10,10,4,4,0
+ev,21,Odisha,371,Sambalpur,27,27,17,9,0
+ev,9,Uttar Pradesh,659,Sambhal,9,9,9,0,0
+ev,36,Telangana,691,Sangareddy,81,81,49,24,0
+ev,27,Maharashtra,493,Sangli,67,67,38,20,0
+ev,3,Punjab,43,Sangrur,29,29,20,9,0
+ev,9,Uttar Pradesh,178,Sant Kabir Nagar,8,8,5,2,0
+ev,20,Jharkhand,341,Saraikela Kharsawan,14,14,5,5,0
+ev,10,Bihar,218,Saran,10,10,6,4,0
+ev,22,Chhattisgarh,763,Sarangarh-Bilaigarh,0,0,0,0,0
+ev,27,Maharashtra,494,Satara,122,122,82,29,0
+ev,23,Madhya Pradesh,426,Satna,35,35,22,12,0
+ev,8,Rajasthan,113,Sawai Madhopur,42,42,35,5,0
+ev,23,Madhya Pradesh,427,Sehore,41,41,29,11,0
+ev,14,Manipur,257,Senapati,1,1,0,0,0
+ev,23,Madhya Pradesh,428,Seoni,29,29,23,4,0
+ev,16,Tripura,653,Sepahijala,0,0,0,0,0
+ev,15,Mizoram,268,Serchhip,1,1,1,0,0
+ev,23,Madhya Pradesh,429,Shahdol,7,7,4,3,0
+ev,3,Punjab,40,Shahid Bhagat Singh Nagar,17,17,5,4,0
+ev,9,Uttar Pradesh,180,Shahjahanpur,23,23,16,6,0
+ev,23,Madhya Pradesh,430,Shajapur,12,12,7,4,0
+ev,13,Nagaland,765,Shamator,0,0,0,0,0
+ev,9,Uttar Pradesh,660,Shamli,0,0,0,0,0
+ev,10,Bihar,219,Sheikhpura,1,1,0,0,0
+ev,10,Bihar,220,Sheohar,2,2,1,1,0
+ev,23,Madhya Pradesh,431,Sheopur,4,4,1,3,0
+ev,12,Arunachal Pradesh,725,Shi Yomi,0,0,0,0,0
+ev,2,Himachal Pradesh,23,Shimla,20,20,13,5,0
+ev,29,Karnataka,547,Shivamogga,0,0,0,0,0
+ev,23,Madhya Pradesh,432,Shivpuri,18,18,14,4,0
+ev,1,Jammu And Kashmir,625,Shopian,0,0,0,0,0
+ev,9,Uttar Pradesh,181,Shrawasti,4,4,3,0,0
+ev,15,Mizoram,267,Siaha,0,0,0,0,0
+ev,12,Arunachal Pradesh,679,Siang,0,0,0,0,0
+ev,9,Uttar Pradesh,182,Siddharthnagar,16,16,5,1,0
+ev,36,Telangana,692,Siddipet,42,42,20,5,0
+ev,23,Madhya Pradesh,433,Sidhi,5,5,4,1,0
+ev,8,Rajasthan,114,Sikar,95,95,69,20,0
+ev,20,Jharkhand,342,Simdega,5,5,3,1,0
+ev,27,Maharashtra,495,Sindhudurg,23,23,8,8,0
+ev,23,Madhya Pradesh,638,Singrauli,12,12,8,4,0
+ev,2,Himachal Pradesh,24,Sirmaur,6,6,0,1,0
+ev,8,Rajasthan,115,Sirohi,47,47,32,13,0
+ev,6,Haryana,74,Sirsa,32,32,19,8,0
+ev,10,Bihar,221,Sitamarhi,10,10,6,4,0
+ev,9,Uttar Pradesh,183,Sitapur,24,24,22,1,0
+ev,33,Tamil Nadu,585,Sivaganga,26,26,15,6,0
+ev,18,Assam,300,Sivasagar,11,11,7,3,0
+ev,10,Bihar,222,Siwan,8,8,4,1,0
+ev,2,Himachal Pradesh,25,Solan,30,30,20,4,0
+ev,27,Maharashtra,496,Solapur,114,114,72,36,0
+ev,9,Uttar Pradesh,184,Sonbhadra,15,15,1,4,0
+ev,6,Haryana,75,Sonipat,89,89,52,17,0
+ev,18,Assam,301,Sonitpur,9,9,2,3,0
+ev,11,Sikkim,742,Soreng,0,0,0,0,0
+ev,7,Delhi,83,South,78,78,1,28,0
+ev,19,West Bengal,304,South 24 Parganas,0,0,0,0,0
+ev,35,Andaman And Nicobar Islands,602,South Andamans,0,0,0,0,0
+ev,7,Delhi,670,South East,161,161,3,57,0
+ev,17,Meghalaya,277,South Garo Hills,0,0,0,0,0
+ev,30,Goa,552,South Goa,80,80,11,32,0
+ev,18,Assam,707,South Salmara Mancachar,0,0,0,0,0
+ev,16,Tripura,271,South Tripura,3,3,0,0,0
+ev,7,Delhi,84,South West,131,131,3,42,0
+ev,17,Meghalaya,663,South West Garo Hills,2,2,0,0,0
+ev,17,Meghalaya,658,South West Khasi Hills,2,2,0,0,0
+ev,3,Punjab,39,Sri Muktsar Sahib,0,0,0,0,0
+ev,28,Andhra Pradesh,515,Sri Potti Sriramulu Nellore,77,77,15,24,0
+ev,28,Andhra Pradesh,754,Sri Sathya Sai,0,0,0,0,0
+ev,18,Assam,293,Sribhumi,0,0,0,0,0
+ev,28,Andhra Pradesh,519,Srikakulam,47,47,25,19,0
+ev,1,Jammu And Kashmir,13,Srinagar,17,17,0,9,0
+ev,21,Odisha,372,Subarnapur,12,12,5,5,0
+ev,22,Chhattisgarh,642,Sukma,2,2,1,1,0
+ev,9,Uttar Pradesh,185,Sultanpur,23,23,18,3,0
+ev,21,Odisha,373,Sundaragada,0,0,0,0,0
+ev,10,Bihar,223,Supaul,12,12,8,2,0
+ev,22,Chhattisgarh,648,Surajpur,9,9,4,3,0
+ev,24,Gujarat,459,Surat,197,197,131,62,0
+ev,24,Gujarat,460,Surendranagar,57,57,47,5,0
+ev,22,Chhattisgarh,389,Surguja,14,14,7,4,0
+ev,36,Telangana,696,Suryapet,49,49,18,14,0
+ev,14,Manipur,258,Tamenglong,4,4,2,0,0
+ev,18,Assam,756,Tamulpur,0,0,0,0,0
+ev,24,Gujarat,641,Tapi,13,13,4,4,0
+ev,3,Punjab,609,Tarn Taran,22,22,17,3,0
+ev,12,Arunachal Pradesh,238,Tawang,0,0,0,0,0
+ev,5,Uttarakhand,55,Tehri Garhwal,16,16,6,2,0
+ev,14,Manipur,716,Tengnoupal,1,1,1,0,0
+ev,33,Tamil Nadu,733,Tenkasi,25,25,16,8,0
+ev,27,Maharashtra,497,Thane,313,313,110,90,0
+ev,33,Tamil Nadu,586,Thanjavur,40,40,27,9,0
+ev,33,Tamil Nadu,587,The Nilgiris,40,40,8,7,0
+ev,33,Tamil Nadu,588,Theni,31,31,21,5,0
+ev,33,Tamil Nadu,589,Thiruvallur,206,206,39,71,0
+ev,32,Kerala,565,Thiruvananthapuram,366,366,252,79,0
+ev,33,Tamil Nadu,590,Thiruvarur,17,17,7,8,0
+ev,33,Tamil Nadu,594,Thoothukkudi,57,57,24,18,0
+ev,14,Manipur,259,Thoubal,5,5,4,1,0
+ev,32,Kerala,566,Thrissur,284,284,185,49,0
+ev,23,Madhya Pradesh,434,Tikamgarh,18,18,11,7,0
+ev,18,Assam,302,Tinsukia,11,11,8,3,0
+ev,12,Arunachal Pradesh,239,Tirap,0,0,0,0,0
+ev,33,Tamil Nadu,591,Tiruchirappalli,87,87,34,35,0
+ev,33,Tamil Nadu,592,Tirunelveli,46,46,15,22,0
+ev,33,Tamil Nadu,732,Tirupathur,31,31,16,8,0
+ev,28,Andhra Pradesh,752,Tirupati,0,0,0,0,0
+ev,33,Tamil Nadu,634,Tiruppur,104,104,56,28,0
+ev,33,Tamil Nadu,593,Tiruvannamalai,51,51,21,21,0
+ev,8,Rajasthan,116,Tonk,26,26,20,5,0
+ev,13,Nagaland,757,Tseminyu,0,0,0,0,0
+ev,13,Nagaland,249,Tuensang,2,2,0,0,0
+ev,29,Karnataka,548,Tumakuru,0,0,0,0,0
+ev,8,Rajasthan,117,Udaipur,153,153,115,32,0
+ev,18,Assam,617,Udalguri,9,9,4,3,0
+ev,5,Uttarakhand,56,Udham Singh Nagar,52,52,31,10,0
+ev,1,Jammu And Kashmir,14,Udhampur,12,12,5,1,0
+ev,29,Karnataka,549,Udupi,55,55,27,23,0
+ev,23,Madhya Pradesh,435,Ujjain,57,57,39,18,0
+ev,14,Manipur,260,Ukhrul,0,0,0,0,0
+ev,23,Madhya Pradesh,436,Umaria,6,6,5,1,0
+ev,2,Himachal Pradesh,26,Una,14,14,14,0,0
+ev,16,Tripura,655,Unakoti,0,0,0,0,0
+ev,9,Uttar Pradesh,186,Unnao,23,23,19,4,0
+ev,12,Arunachal Pradesh,240,Upper Siang,0,0,0,0,0
+ev,12,Arunachal Pradesh,241,Upper Subansiri,0,0,0,0,0
+ev,22,Chhattisgarh,381,Uttar Bastar Kanker,7,7,4,2,0
+ev,19,West Bengal,311,Uttar Dinajpur,25,25,11,5,0
+ev,29,Karnataka,550,Uttara Kannada,50,50,12,24,0
+ev,5,Uttarakhand,57,Uttarkashi,1,1,0,0,0
+ev,24,Gujarat,461,Vadodara,158,158,93,62,0
+ev,10,Bihar,224,Vaishali,17,17,12,5,0
+ev,24,Gujarat,462,Valsad,62,62,42,12,0
+ev,9,Uttar Pradesh,187,Varanasi,59,59,37,20,0
+ev,24,Gujarat,789,Vav-Tharad,0,0,0,0,0
+ev,33,Tamil Nadu,595,Vellore,65,65,29,31,0
+ev,23,Madhya Pradesh,437,Vidisha,16,16,13,3,0
+ev,29,Karnataka,738,Vijayanagara,0,0,0,0,0
+ev,29,Karnataka,530,Vijayapura,0,0,0,0,0
+ev,36,Telangana,698,Vikarabad,10,10,3,4,0
+ev,33,Tamil Nadu,596,Viluppuram,52,52,22,22,0
+ev,33,Tamil Nadu,597,Virudhunagar,36,36,26,5,0
+ev,28,Andhra Pradesh,520,Visakhapatnam,160,160,50,79,0
+ev,28,Andhra Pradesh,521,Vizianagaram,50,50,12,19,0
+ev,36,Telangana,693,Wanaparthy,18,18,8,1,0
+ev,36,Telangana,522,Warangal,0,0,0,0,0
+ev,27,Maharashtra,498,Wardha,39,39,25,13,0
+ev,27,Maharashtra,499,Washim,11,11,8,3,0
+ev,32,Kerala,567,Wayanad,78,78,11,11,0
+ev,7,Delhi,85,West,96,96,2,30,0
+ev,17,Meghalaya,278,West Garo Hills,9,9,0,0,0
+ev,28,Andhra Pradesh,523,West Godavari,95,95,25,32,0
+ev,17,Meghalaya,275,West Jaintia Hills,4,4,0,1,0
+ev,12,Arunachal Pradesh,242,West Kameng,0,0,0,0,0
+ev,18,Assam,710,West Karbi Anglong,0,0,0,0,0
+ev,17,Meghalaya,279,West Khasi Hills,4,4,0,1,0
+ev,12,Arunachal Pradesh,243,West Siang,0,0,0,0,0
+ev,20,Jharkhand,343,West Singhbhum,0,0,0,0,0
+ev,16,Tripura,272,West Tripura,18,18,0,1,0
+ev,13,Nagaland,250,Wokha,0,0,0,0,0
+ev,28,Andhra Pradesh,504,Y.S.R. Kadapa,0,0,0,0,0
+ev,36,Telangana,697,Yadadri Bhuvanagiri,0,0,0,0,0
+ev,29,Karnataka,635,Yadgir,10,10,4,3,0
+ev,6,Haryana,76,Yamunanagar,34,34,23,4,0
+ev,27,Maharashtra,500,Yavatmal,38,38,29,8,0
+ev,13,Nagaland,251,Zunheboto,1,1,0,0,0
+petrol,36,Telangana,501,Adilabad,191,191,0,191,0
+petrol,23,Madhya Pradesh,667,Agar-Malwa,16,16,0,16,1
+petrol,9,Uttar Pradesh,118,Agra,276,276,0,276,4
+petrol,27,Maharashtra,466,Ahilyanagar,0,0,0,0,0
+petrol,24,Gujarat,438,Ahmedabad,389,389,0,389,6
+petrol,15,Mizoram,261,Aizawl,43,43,0,43,0
+petrol,8,Rajasthan,86,Ajmer,222,222,0,222,2
+petrol,27,Maharashtra,467,Akola,127,127,0,127,4
+petrol,32,Kerala,554,Alappuzha,131,131,0,131,0
+petrol,9,Uttar Pradesh,119,Aligarh,164,164,0,164,5
+petrol,19,West Bengal,664,Alipurduar,18,18,0,18,4
+petrol,23,Madhya Pradesh,639,Alirajpur,12,12,0,12,2
+petrol,28,Andhra Pradesh,745,Alluri Sitharama Raju,0,0,0,0,0
+petrol,5,Uttarakhand,45,Almora,23,23,0,23,1
+petrol,8,Rajasthan,87,Alwar,162,162,0,162,1
+petrol,6,Haryana,58,Ambala,163,163,0,163,0
+petrol,9,Uttar Pradesh,121,Ambedkar Nagar,158,158,0,158,0
+petrol,9,Uttar Pradesh,640,Amethi,57,57,0,57,2
+petrol,27,Maharashtra,468,Amravati,173,173,0,173,3
+petrol,24,Gujarat,439,Amreli,134,134,0,134,2
+petrol,3,Punjab,27,Amritsar,344,344,0,344,2
+petrol,9,Uttar Pradesh,154,Amroha,59,59,0,59,2
+petrol,28,Andhra Pradesh,744,Anakapalli,44,44,0,44,3
+petrol,24,Gujarat,440,Anand,154,154,0,154,2
+petrol,28,Andhra Pradesh,502,Ananthapuramu,0,0,0,0,0
+petrol,1,Jammu And Kashmir,1,Anantnag,80,80,0,80,1
+petrol,12,Arunachal Pradesh,628,Anjaw,0,0,0,0,0
+petrol,28,Andhra Pradesh,753,Annamayya,37,37,0,37,3
+petrol,21,Odisha,344,Anugola,0,0,0,0,0
+petrol,23,Madhya Pradesh,390,Anuppur,31,31,0,31,0
+petrol,10,Bihar,188,Araria,77,77,0,77,1
+petrol,33,Tamil Nadu,610,Ariyalur,67,67,0,67,0
+petrol,24,Gujarat,672,Arvalli,37,37,0,37,0
+petrol,10,Bihar,611,Arwal,12,12,0,12,1
+petrol,23,Madhya Pradesh,391,Ashoknagar,86,86,0,86,0
+petrol,9,Uttar Pradesh,122,Auraiya,79,79,0,79,2
+petrol,10,Bihar,189,Aurangabad,98,98,0,98,1
+petrol,9,Uttar Pradesh,140,Ayodhya,0,0,0,0,0
+petrol,9,Uttar Pradesh,123,Azamgarh,250,250,0,250,2
+petrol,29,Karnataka,524,Bagalkote,0,0,0,0,0
+petrol,5,Uttarakhand,46,Bageshwar,11,11,0,11,0
+petrol,9,Uttar Pradesh,124,Baghpat,47,47,0,47,0
+petrol,9,Uttar Pradesh,125,Bahraich,111,111,0,111,3
+petrol,18,Assam,739,Bajali,0,0,0,0,0
+petrol,18,Assam,616,Baksa,0,0,0,0,0
+petrol,23,Madhya Pradesh,392,Balaghat,99,99,0,99,1
+petrol,21,Odisha,345,Balangir,76,76,0,76,0
+petrol,21,Odisha,346,Baleshwar,0,0,0,0,0
+petrol,29,Karnataka,528,Ballari,0,0,0,0,0
+petrol,9,Uttar Pradesh,126,Ballia,143,143,0,143,2
+petrol,22,Chhattisgarh,646,Balod,23,23,0,23,0
+petrol,22,Chhattisgarh,644,Balodabazar-Bhatapara,0,0,0,0,0
+petrol,8,Rajasthan,775,Balotra,21,21,0,21,0
+petrol,9,Uttar Pradesh,127,Balrampur,90,90,0,90,2
+petrol,22,Chhattisgarh,649,Balrampur-Ramanujganj,0,0,0,0,0
+petrol,24,Gujarat,441,Banas Kantha,198,198,0,198,4
+petrol,9,Uttar Pradesh,128,Banda,123,123,0,123,1
+petrol,1,Jammu And Kashmir,623,Bandipora,4,4,0,4,0
+petrol,10,Bihar,190,Banka,50,50,0,50,2
+petrol,19,West Bengal,305,Bankura,151,151,0,151,4
+petrol,8,Rajasthan,88,Banswara,106,106,0,106,1
+petrol,28,Andhra Pradesh,750,Bapatla,34,34,0,34,4
+petrol,9,Uttar Pradesh,129,Bara Banki,219,219,0,219,5
+petrol,21,Odisha,347,Baragada,0,0,0,0,0
+petrol,1,Jammu And Kashmir,3,Baramulla,49,49,0,49,0
+petrol,8,Rajasthan,89,Baran,116,116,0,116,2
+petrol,9,Uttar Pradesh,130,Bareilly,217,217,0,217,6
+petrol,8,Rajasthan,90,Barmer,192,192,0,192,0
+petrol,3,Punjab,605,Barnala,43,43,0,43,1
+petrol,18,Assam,280,Barpeta,54,54,0,54,0
+petrol,23,Madhya Pradesh,393,Barwani,70,70,0,70,0
+petrol,22,Chhattisgarh,374,Bastar,47,47,0,47,1
+petrol,9,Uttar Pradesh,131,Basti,178,178,0,178,1
+petrol,3,Punjab,28,Bathinda,255,255,0,255,4
+petrol,8,Rajasthan,774,Beawar,39,39,0,39,1
+petrol,27,Maharashtra,470,Beed,210,210,0,210,5
+petrol,10,Bihar,191,Begusarai,133,133,0,133,3
+petrol,29,Karnataka,527,Belagavi,8,8,0,8,0
+petrol,22,Chhattisgarh,650,Bemetara,42,42,0,42,1
+petrol,29,Karnataka,526,Bengaluru Rural,0,0,0,0,0
+petrol,29,Karnataka,631,Bengaluru South,0,0,0,0,0
+petrol,29,Karnataka,525,Bengaluru Urban,0,0,0,0,0
+petrol,23,Madhya Pradesh,394,Betul,139,139,0,139,2
+petrol,9,Uttar Pradesh,179,Bhadohi,26,26,0,26,0
+petrol,36,Telangana,690,Bhadradri Kothagudem,26,26,0,26,2
+petrol,21,Odisha,348,Bhadrak,58,58,0,58,1
+petrol,10,Bihar,192,Bhagalpur,97,97,0,97,1
+petrol,27,Maharashtra,471,Bhandara,70,70,0,70,0
+petrol,8,Rajasthan,91,Bharatpur,162,162,0,162,1
+petrol,24,Gujarat,442,Bharuch,125,125,0,125,1
+petrol,24,Gujarat,443,Bhavnagar,168,168,0,168,3
+petrol,8,Rajasthan,92,Bhilwara,231,231,0,231,3
+petrol,23,Madhya Pradesh,395,Bhind,138,138,0,138,6
+petrol,6,Haryana,59,Bhiwani,238,238,0,238,4
+petrol,10,Bihar,193,Bhojpur,83,83,0,83,1
+petrol,23,Madhya Pradesh,396,Bhopal,212,212,0,212,3
+petrol,12,Arunachal Pradesh,787,Bichom,0,0,0,0,0
+petrol,29,Karnataka,529,Bidar,169,169,0,169,1
+petrol,22,Chhattisgarh,636,Bijapur,8,8,0,8,0
+petrol,9,Uttar Pradesh,132,Bijnor,175,175,0,175,2
+petrol,8,Rajasthan,93,Bikaner,245,245,0,245,2
+petrol,22,Chhattisgarh,375,Bilaspur,172,172,0,172,6
+petrol,2,Himachal Pradesh,15,Bilaspur,59,59,0,59,1
+petrol,19,West Bengal,307,Birbhum,139,139,0,139,4
+petrol,14,Manipur,252,Bishnupur,20,20,0,20,0
+petrol,18,Assam,705,Biswanath,6,6,0,6,1
+petrol,20,Jharkhand,322,Bokaro,117,117,0,117,1
+petrol,18,Assam,281,Bongaigaon,65,65,0,65,0
+petrol,24,Gujarat,676,Botad,30,30,0,30,1
+petrol,21,Odisha,349,Boudh,33,33,0,33,0
+petrol,9,Uttar Pradesh,133,Budaun,185,185,0,185,6
+petrol,1,Jammu And Kashmir,2,Budgam,31,31,0,31,1
+petrol,9,Uttar Pradesh,134,Bulandshahr,139,139,0,139,1
+petrol,27,Maharashtra,472,Buldhana,116,116,0,116,0
+petrol,8,Rajasthan,94,Bundi,134,134,0,134,2
+petrol,23,Madhya Pradesh,397,Burhanpur,36,36,0,36,0
+petrol,10,Bihar,194,Buxar,64,64,0,64,1
+petrol,18,Assam,282,Cachar,54,54,0,54,0
+petrol,7,Delhi,77,Central,0,0,0,0,0
+petrol,7,Delhi,796,Central North,0,0,0,0,0
+petrol,29,Karnataka,531,Chamarajanagar,21,21,0,21,1
+petrol,2,Himachal Pradesh,16,Chamba,24,24,0,24,0
+petrol,5,Uttarakhand,47,Chamoli,23,23,0,23,1
+petrol,5,Uttarakhand,48,Champawat,9,9,0,9,0
+petrol,15,Mizoram,262,Champhai,13,13,0,13,0
+petrol,9,Uttar Pradesh,135,Chandauli,109,109,0,109,2
+petrol,14,Manipur,253,Chandel,5,5,0,5,0
+petrol,4,Chandigarh,44,Chandigarh,43,43,0,43,0
+petrol,27,Maharashtra,473,Chandrapur,150,150,0,150,2
+petrol,12,Arunachal Pradesh,229,Changlang,12,12,0,12,0
+petrol,18,Assam,708,Charaideo,3,3,0,3,0
+petrol,6,Haryana,701,Charkhi Dadri,41,41,0,41,0
+petrol,20,Jharkhand,323,Chatra,68,68,0,68,1
+petrol,33,Tamil Nadu,730,Chengalpattu,54,54,0,54,1
+petrol,33,Tamil Nadu,568,Chennai,332,332,0,332,18
+petrol,23,Madhya Pradesh,398,Chhatarpur,106,106,0,106,2
+petrol,27,Maharashtra,469,Chhatrapati Sambhajinagar,0,0,0,0,0
+petrol,23,Madhya Pradesh,399,Chhindwara,111,111,0,111,0
+petrol,24,Gujarat,668,Chhotaudepur,24,24,0,24,1
+petrol,29,Karnataka,630,Chikkaballapura,0,0,0,0,0
+petrol,29,Karnataka,532,Chikkamagaluru,0,0,0,0,0
+petrol,18,Assam,612,Chirang,5,5,0,5,0
+petrol,29,Karnataka,533,Chitradurga,163,163,0,163,6
+petrol,9,Uttar Pradesh,136,Chitrakoot,12,12,0,12,0
+petrol,28,Andhra Pradesh,503,Chittoor,241,241,0,241,9
+petrol,8,Rajasthan,95,Chittorgarh,134,134,0,134,0
+petrol,13,Nagaland,758,Chumoukedima,0,0,0,0,0
+petrol,14,Manipur,254,Churachandpur,10,10,0,10,0
+petrol,8,Rajasthan,96,Churu,122,122,0,122,1
+petrol,33,Tamil Nadu,569,Coimbatore,503,503,0,503,18
+petrol,19,West Bengal,308,Cooch Behar,117,117,0,117,1
+petrol,33,Tamil Nadu,570,Cuddalore,189,189,0,189,2
+petrol,38,The Dadra And Nagar Haveli And Daman And Diu,465,Dadra And Nagar Haveli,0,0,0,0,0
+petrol,24,Gujarat,445,Dahod,85,85,0,85,0
+petrol,22,Chhattisgarh,376,Dakshin Bastar Dantewada,0,0,0,0,0
+petrol,19,West Bengal,310,Dakshin Dinajpur,13,13,0,13,1
+petrol,29,Karnataka,534,Dakshina Kannada,128,128,0,128,0
+petrol,38,The Dadra And Nagar Haveli And Daman And Diu,463,Daman,27,27,0,27,0
+petrol,23,Madhya Pradesh,400,Damoh,92,92,0,92,1
+petrol,24,Gujarat,444,Dangs,0,0,0,0,0
+petrol,10,Bihar,195,Darbhanga,127,127,0,127,1
+petrol,19,West Bengal,309,Darjeeling,69,69,0,69,2
+petrol,18,Assam,283,Darrang,48,48,0,48,0
+petrol,23,Madhya Pradesh,401,Datia,55,55,0,55,1
+petrol,8,Rajasthan,97,Dausa,126,126,0,126,2
+petrol,29,Karnataka,535,Davanagere,163,163,0,163,0
+petrol,21,Odisha,351,Debagada,0,0,0,0,0
+petrol,8,Rajasthan,767,Deeg,10,10,0,10,0
+petrol,5,Uttarakhand,49,Dehradun,110,110,0,110,2
+petrol,20,Jharkhand,324,Deoghar,65,65,0,65,0
+petrol,9,Uttar Pradesh,137,Deoria,177,177,0,177,1
+petrol,24,Gujarat,674,Devbhumi Dwarka,41,41,0,41,0
+petrol,23,Madhya Pradesh,402,Dewas,144,144,0,144,5
+petrol,16,Tripura,269,Dhalai,8,8,0,8,0
+petrol,22,Chhattisgarh,377,Dhamtari,63,63,0,63,0
+petrol,20,Jharkhand,325,Dhanbad,176,176,0,176,4
+petrol,23,Madhya Pradesh,403,Dhar,209,209,0,209,3
+petrol,27,Maharashtra,488,Dharashiv,0,0,0,0,0
+petrol,33,Tamil Nadu,571,Dharmapuri,197,197,0,197,4
+petrol,29,Karnataka,536,Dharwad,69,69,0,69,4
+petrol,18,Assam,284,Dhemaji,32,32,0,32,1
+petrol,21,Odisha,352,Dhenkanal,77,77,0,77,0
+petrol,8,Rajasthan,98,Dholpur,76,76,0,76,1
+petrol,18,Assam,285,Dhubri,43,43,0,43,1
+petrol,27,Maharashtra,474,Dhule,202,202,0,202,8
+petrol,12,Arunachal Pradesh,230,Dibang Valley,2,2,0,2,0
+petrol,18,Assam,286,Dibrugarh,74,74,0,74,0
+petrol,8,Rajasthan,768,Didwana-Kuchaman,41,41,0,41,1
+petrol,18,Assam,299,Dima Hasao,7,7,0,7,0
+petrol,13,Nagaland,244,Dimapur,64,64,0,64,0
+petrol,33,Tamil Nadu,572,Dindigul,204,204,0,204,8
+petrol,23,Madhya Pradesh,404,Dindori,31,31,0,31,0
+petrol,38,The Dadra And Nagar Haveli And Daman And Diu,464,Diu,4,4,0,4,1
+petrol,1,Jammu And Kashmir,4,Doda,27,27,0,27,1
+petrol,28,Andhra Pradesh,747,Dr. B.R. Ambedkar Konaseema,0,0,0,0,0
+petrol,20,Jharkhand,326,Dumka,53,53,0,53,0
+petrol,8,Rajasthan,99,Dungarpur,92,92,0,92,1
+petrol,22,Chhattisgarh,378,Durg,209,209,0,209,5
+petrol,7,Delhi,78,East,0,0,0,0,0
+petrol,17,Meghalaya,273,East Garo Hills,13,13,0,13,0
+petrol,28,Andhra Pradesh,505,East Godavari,273,273,0,273,1
+petrol,17,Meghalaya,657,East Jaintia Hills,17,17,0,17,0
+petrol,12,Arunachal Pradesh,231,East Kameng,5,5,0,5,0
+petrol,17,Meghalaya,274,East Khasi Hills,58,58,0,58,0
+petrol,12,Arunachal Pradesh,232,East Siang,15,15,0,15,0
+petrol,20,Jharkhand,327,East Singhbum,0,0,0,0,0
+petrol,17,Meghalaya,740,Eastern West Khasi Hills,0,0,0,0,0
+petrol,28,Andhra Pradesh,748,Eluru,62,62,0,62,5
+petrol,32,Kerala,555,Ernakulam,211,211,0,211,0
+petrol,33,Tamil Nadu,573,Erode,367,367,0,367,5
+petrol,9,Uttar Pradesh,138,Etah,153,153,0,153,0
+petrol,9,Uttar Pradesh,139,Etawah,96,96,0,96,0
+petrol,6,Haryana,60,Faridabad,122,122,0,122,0
+petrol,3,Punjab,29,Faridkot,120,120,0,120,2
+petrol,9,Uttar Pradesh,141,Farrukhabad,99,99,0,99,2
+petrol,6,Haryana,61,Fatehabad,153,153,0,153,1
+petrol,3,Punjab,30,Fatehgarh Sahib,88,88,0,88,6
+petrol,9,Uttar Pradesh,142,Fatehpur,115,115,0,115,0
+petrol,3,Punjab,651,Fazilka,71,71,0,71,3
+petrol,3,Punjab,31,Ferozepur,0,0,0,0,0
+petrol,9,Uttar Pradesh,143,Firozabad,101,101,0,101,0
+petrol,29,Karnataka,537,Gadag,120,120,0,120,3
+petrol,27,Maharashtra,475,Gadchiroli,32,32,0,32,0
+petrol,21,Odisha,353,Gajapati,17,17,0,17,0
+petrol,1,Jammu And Kashmir,626,Ganderbal,5,5,0,5,0
+petrol,24,Gujarat,446,Gandhinagar,114,114,0,114,3
+petrol,8,Rajasthan,100,Ganganagar,0,0,0,0,0
+petrol,11,Sikkim,225,Gangtok,13,13,0,13,0
+petrol,21,Odisha,354,Ganjam,118,118,0,118,0
+petrol,20,Jharkhand,328,Garhwa,60,60,0,60,0
+petrol,22,Chhattisgarh,645,Gariyaband,11,11,0,11,0
+petrol,22,Chhattisgarh,734,Gaurela-Pendra-Marwahi,3,3,0,3,0
+petrol,9,Uttar Pradesh,144,Gautam Buddha Nagar,19,19,0,19,0
+petrol,10,Bihar,196,Gaya,142,142,0,142,2
+petrol,9,Uttar Pradesh,145,Ghaziabad,144,144,0,144,2
+petrol,9,Uttar Pradesh,146,Ghazipur,83,83,0,83,0
+petrol,24,Gujarat,675,Gir Somnath,28,28,0,28,0
+petrol,20,Jharkhand,329,Giridih,119,119,0,119,1
+petrol,18,Assam,287,Goalpara,39,39,0,39,0
+petrol,20,Jharkhand,330,Godda,27,27,0,27,0
+petrol,18,Assam,288,Golaghat,61,61,0,61,2
+petrol,16,Tripura,654,Gomati,1,1,0,1,0
+petrol,9,Uttar Pradesh,147,Gonda,181,181,0,181,1
+petrol,27,Maharashtra,476,Gondia,84,84,0,84,1
+petrol,10,Bihar,197,Gopalganj,106,106,0,106,1
+petrol,9,Uttar Pradesh,148,Gorakhpur,237,237,0,237,2
+petrol,20,Jharkhand,331,Gumla,54,54,0,54,1
+petrol,23,Madhya Pradesh,406,Guna,90,90,0,90,0
+petrol,28,Andhra Pradesh,506,Guntur,341,341,0,341,3
+petrol,3,Punjab,32,Gurdaspur,225,225,0,225,4
+petrol,6,Haryana,62,Gurugram,202,202,0,202,0
+petrol,23,Madhya Pradesh,407,Gwalior,226,226,0,226,4
+petrol,11,Sikkim,228,Gyalshing,4,4,0,4,0
+petrol,18,Assam,289,Hailakandi,19,19,0,19,0
+petrol,2,Himachal Pradesh,17,Hamirpur,45,45,0,45,0
+petrol,9,Uttar Pradesh,149,Hamirpur,95,95,0,95,0
+petrol,6,Haryana,792,Hansi,0,0,0,0,0
+petrol,36,Telangana,686,Hanumakonda,0,0,0,0,0
+petrol,8,Rajasthan,101,Hanumangarh,78,78,0,78,0
+petrol,9,Uttar Pradesh,661,Hapur,38,38,0,38,2
+petrol,23,Madhya Pradesh,408,Harda,68,68,0,68,4
+petrol,9,Uttar Pradesh,150,Hardoi,205,205,0,205,0
+petrol,5,Uttarakhand,50,Haridwar,129,129,0,129,2
+petrol,29,Karnataka,539,Hassan,208,208,0,208,4
+petrol,9,Uttar Pradesh,163,Hathras,87,87,0,87,2
+petrol,29,Karnataka,540,Haveri,161,161,0,161,1
+petrol,20,Jharkhand,332,Hazaribagh,125,125,0,125,0
+petrol,27,Maharashtra,477,Hingoli,76,76,0,76,1
+petrol,6,Haryana,63,Hisar,223,223,0,223,1
+petrol,15,Mizoram,726,Hnahthial,1,1,0,1,0
+petrol,18,Assam,709,Hojai,15,15,0,15,0
+petrol,19,West Bengal,312,Hooghly,179,179,0,179,4
+petrol,3,Punjab,33,Hoshiarpur,199,199,0,199,1
+petrol,19,West Bengal,313,Howrah,133,133,0,133,12
+petrol,36,Telangana,507,Hyderabad,428,428,0,428,8
+petrol,32,Kerala,556,Idukki,85,85,0,85,1
+petrol,14,Manipur,255,Imphal East,35,35,0,35,0
+petrol,14,Manipur,256,Imphal West,13,13,0,13,0
+petrol,23,Madhya Pradesh,410,Indore,284,284,0,284,7
+petrol,23,Madhya Pradesh,411,Jabalpur,183,183,0,183,1
+petrol,21,Odisha,355,Jagatsinghapur,43,43,0,43,0
+petrol,36,Telangana,681,Jagitial,28,28,0,28,0
+petrol,8,Rajasthan,102,Jaipur,429,429,0,429,3
+petrol,8,Rajasthan,103,Jaisalmer,78,78,0,78,0
+petrol,21,Odisha,356,Jajpur,119,119,0,119,4
+petrol,3,Punjab,34,Jalandhar,244,244,0,244,6
+petrol,9,Uttar Pradesh,151,Jalaun,151,151,0,151,5
+petrol,27,Maharashtra,478,Jalgaon,293,293,0,293,6
+petrol,27,Maharashtra,479,Jalna,141,141,0,141,3
+petrol,8,Rajasthan,104,Jalore,160,160,0,160,2
+petrol,19,West Bengal,314,Jalpaiguri,129,129,0,129,2
+petrol,1,Jammu And Kashmir,5,Jammu,155,155,0,155,5
+petrol,24,Gujarat,447,Jamnagar,144,144,0,144,1
+petrol,20,Jharkhand,333,Jamtara,22,22,0,22,0
+petrol,10,Bihar,198,Jamui,38,38,0,38,3
+petrol,36,Telangana,689,Jangoan,21,21,0,21,1
+petrol,22,Chhattisgarh,379,Janjgir-Champa,118,118,0,118,1
+petrol,22,Chhattisgarh,380,Jashpur,72,72,0,72,1
+petrol,9,Uttar Pradesh,152,Jaunpur,242,242,0,242,5
+petrol,36,Telangana,687,Jayashankar Bhupalapally,0,0,0,0,0
+petrol,10,Bihar,199,Jehanabad,45,45,0,45,0
+petrol,23,Madhya Pradesh,412,Jhabua,80,80,0,80,0
+petrol,6,Haryana,64,Jhajjar,141,141,0,141,3
+petrol,8,Rajasthan,105,Jhalawar,114,114,0,114,1
+petrol,9,Uttar Pradesh,153,Jhansi,175,175,0,175,4
+petrol,19,West Bengal,703,Jhargram,10,10,0,10,1
+petrol,21,Odisha,357,Jharsuguda,72,72,0,72,3
+petrol,8,Rajasthan,106,Jhunjhunu,98,98,0,98,0
+petrol,6,Haryana,65,Jind,126,126,0,126,0
+petrol,14,Manipur,713,Jiribam,4,4,0,4,0
+petrol,8,Rajasthan,107,Jodhpur,341,341,0,341,2
+petrol,36,Telangana,695,Jogulamba Gadwal,20,20,0,20,3
+petrol,18,Assam,290,Jorhat,59,59,0,59,0
+petrol,24,Gujarat,448,Junagadh,163,163,0,163,1
+petrol,22,Chhattisgarh,382,Kabeerdham,0,0,0,0,0
+petrol,24,Gujarat,449,Kachchh,131,131,0,131,0
+petrol,10,Bihar,200,Kaimur (Bhabua),0,0,0,0,0
+petrol,6,Haryana,66,Kaithal,156,156,0,156,0
+petrol,14,Manipur,711,Kakching,5,5,0,5,0
+petrol,28,Andhra Pradesh,746,Kakinada,66,66,0,66,1
+petrol,29,Karnataka,538,Kalaburagi,41,41,0,41,0
+petrol,21,Odisha,358,Kalahandi,89,89,0,89,1
+petrol,19,West Bengal,702,Kalimpong,5,5,0,5,0
+petrol,33,Tamil Nadu,729,Kallakurichi,45,45,0,45,2
+petrol,36,Telangana,685,Kamareddy,42,42,0,42,4
+petrol,14,Manipur,717,Kamjong,0,0,0,0,0
+petrol,12,Arunachal Pradesh,718,Kamle,2,2,0,2,0
+petrol,18,Assam,291,Kamrup,130,130,0,130,2
+petrol,18,Assam,618,Kamrup Metro,0,0,0,0,0
+petrol,33,Tamil Nadu,574,Kancheepuram,44,44,0,44,1
+petrol,21,Odisha,359,Kandhamala,0,0,0,0,0
+petrol,14,Manipur,712,Kangpokpi,0,0,0,0,0
+petrol,2,Himachal Pradesh,18,Kangra,114,114,0,114,0
+petrol,9,Uttar Pradesh,155,Kannauj,54,54,0,54,0
+petrol,33,Tamil Nadu,575,Kanniyakumari,0,0,0,0,0
+petrol,32,Kerala,557,Kannur,206,206,0,206,1
+petrol,9,Uttar Pradesh,156,Kanpur Dehat,175,175,0,175,4
+petrol,9,Uttar Pradesh,157,Kanpur Nagar,190,190,0,190,4
+petrol,3,Punjab,35,Kapurthala,105,105,0,105,0
+petrol,34,Puducherry,598,Karaikal,26,26,0,26,0
+petrol,8,Rajasthan,108,Karauli,93,93,0,93,0
+petrol,18,Assam,292,Karbi Anglong,41,41,0,41,0
+petrol,37,Ladakh,6,Kargil,4,4,0,4,0
+petrol,36,Telangana,508,Karimnagar,373,373,0,373,3
+petrol,6,Haryana,67,Karnal,214,214,0,214,5
+petrol,33,Tamil Nadu,576,Karur,135,135,0,135,2
+petrol,32,Kerala,558,Kasaragod,90,90,0,90,3
+petrol,9,Uttar Pradesh,633,Kasganj,15,15,0,15,0
+petrol,21,Odisha,350,Kataka,0,0,0,0,0
+petrol,1,Jammu And Kashmir,7,Kathua,55,55,0,55,1
+petrol,10,Bihar,201,Katihar,82,82,0,82,0
+petrol,23,Madhya Pradesh,413,Katni,103,103,0,103,2
+petrol,9,Uttar Pradesh,158,Kaushambi,77,77,0,77,1
+petrol,21,Odisha,360,Kendrapada,0,0,0,0,0
+petrol,21,Odisha,361,Kendujhar,109,109,0,109,0
+petrol,12,Arunachal Pradesh,786,Keyi Panyor,0,0,0,0,0
+petrol,10,Bihar,202,Khagaria,55,55,0,55,2
+petrol,22,Chhattisgarh,759,Khairagarh-Chhuikhadan-Gandai,0,0,0,0,0
+petrol,8,Rajasthan,770,Khairthal-Tijara,6,6,0,6,1
+petrol,36,Telangana,509,Khammam,244,244,0,244,5
+petrol,23,Madhya Pradesh,405,Khandwa (East Nimar),0,0,0,0,0
+petrol,23,Madhya Pradesh,414,Khargone (West Nimar),0,0,0,0,0
+petrol,15,Mizoram,728,Khawzawl,0,0,0,0,0
+petrol,24,Gujarat,450,Kheda,131,131,0,131,3
+petrol,9,Uttar Pradesh,159,Kheri,0,0,0,0,0
+petrol,21,Odisha,362,Khordha,0,0,0,0,0
+petrol,16,Tripura,652,Khowai,1,1,0,1,0
+petrol,20,Jharkhand,606,Khunti,6,6,0,6,0
+petrol,2,Himachal Pradesh,19,Kinnaur,9,9,0,9,0
+petrol,13,Nagaland,614,Kiphire,2,2,0,2,0
+petrol,10,Bihar,203,Kishanganj,42,42,0,42,0
+petrol,1,Jammu And Kashmir,620,Kishtwar,2,2,0,2,0
+petrol,29,Karnataka,541,Kodagu,52,52,0,52,1
+petrol,20,Jharkhand,334,Koderma,44,44,0,44,2
+petrol,13,Nagaland,245,Kohima,28,28,0,28,0
+petrol,18,Assam,294,Kokrajhar,45,45,0,45,1
+petrol,29,Karnataka,542,Kolar,233,233,0,233,3
+petrol,15,Mizoram,263,Kolasib,14,14,0,14,0
+petrol,27,Maharashtra,480,Kolhapur,287,287,0,287,7
+petrol,19,West Bengal,315,Kolkata,243,243,0,243,4
+petrol,32,Kerala,559,Kollam,199,199,0,199,0
+petrol,22,Chhattisgarh,643,Kondagaon,18,18,0,18,0
+petrol,29,Karnataka,543,Koppal,150,150,0,150,3
+petrol,21,Odisha,363,Koraput,59,59,0,59,2
+petrol,22,Chhattisgarh,383,Korba,95,95,0,95,0
+petrol,22,Chhattisgarh,384,Korea,8,8,0,8,0
+petrol,8,Rajasthan,109,Kota,142,142,0,142,1
+petrol,8,Rajasthan,782,Kotputli-Behror,20,20,0,20,2
+petrol,32,Kerala,560,Kottayam,184,184,0,184,0
+petrol,32,Kerala,561,Kozhikode,187,187,0,187,2
+petrol,12,Arunachal Pradesh,677,Kra Daadi,0,0,0,0,0
+petrol,28,Andhra Pradesh,510,Krishna,308,308,0,308,5
+petrol,33,Tamil Nadu,577,Krishnagiri,204,204,0,204,11
+petrol,1,Jammu And Kashmir,622,Kulgam,6,6,0,6,0
+petrol,2,Himachal Pradesh,20,Kullu,22,22,0,22,0
+petrol,36,Telangana,699,Kumuram Bheem Asifabad,0,0,0,0,0
+petrol,1,Jammu And Kashmir,8,Kupwara,15,15,0,15,0
+petrol,28,Andhra Pradesh,511,Kurnool,266,266,0,266,5
+petrol,6,Haryana,68,Kurukshetra,148,148,0,148,0
+petrol,12,Arunachal Pradesh,233,Kurung Kumey,3,3,0,3,0
+petrol,30,Goa,793,Kushavati,0,0,0,0,0
+petrol,9,Uttar Pradesh,160,Kushinagar,142,142,0,142,0
+petrol,2,Himachal Pradesh,21,Lahaul And Spiti,0,0,0,0,0
+petrol,18,Assam,295,Lakhimpur,34,34,0,34,3
+petrol,10,Bihar,204,Lakhisarai,38,38,0,38,0
+petrol,31,Lakshadweep,553,Lakshadweep District,0,0,0,0,0
+petrol,9,Uttar Pradesh,161,Lalitpur,117,117,0,117,0
+petrol,20,Jharkhand,335,Latehar,42,42,0,42,2
+petrol,27,Maharashtra,481,Latur,167,167,0,167,2
+petrol,15,Mizoram,264,Lawngtlai,9,9,0,9,0
+petrol,37,Ladakh,9,Leh Ladakh,4,4,0,4,1
+petrol,12,Arunachal Pradesh,724,Leparada,1,1,0,1,1
+petrol,20,Jharkhand,336,Lohardaga,28,28,0,28,1
+petrol,12,Arunachal Pradesh,234,Lohit,7,7,0,7,0
+petrol,12,Arunachal Pradesh,666,Longding,2,2,0,2,0
+petrol,13,Nagaland,615,Longleng,3,3,0,3,0
+petrol,12,Arunachal Pradesh,235,Lower Dibang Valley,13,13,0,13,2
+petrol,12,Arunachal Pradesh,719,Lower Siang,1,1,0,1,0
+petrol,12,Arunachal Pradesh,236,Lower Subansiri,15,15,0,15,0
+petrol,9,Uttar Pradesh,162,Lucknow,287,287,0,287,3
+petrol,3,Punjab,36,Ludhiana,357,357,0,357,10
+petrol,15,Mizoram,265,Lunglei,10,10,0,10,0
+petrol,10,Bihar,205,Madhepura,83,83,0,83,1
+petrol,10,Bihar,206,Madhubani,121,121,0,121,2
+petrol,33,Tamil Nadu,578,Madurai,206,206,0,206,3
+petrol,36,Telangana,688,Mahabubabad,41,41,0,41,3
+petrol,36,Telangana,512,Mahabubnagar,284,284,0,284,1
+petrol,22,Chhattisgarh,385,Mahasamund,88,88,0,88,1
+petrol,6,Haryana,69,Mahendragarh,136,136,0,136,0
+petrol,24,Gujarat,451,Mahesana,0,0,0,0,0
+petrol,24,Gujarat,669,Mahisagar,16,16,0,16,0
+petrol,9,Uttar Pradesh,165,Mahoba,81,81,0,81,3
+petrol,9,Uttar Pradesh,164,Mahrajganj,0,0,0,0,0
+petrol,23,Madhya Pradesh,784,Maihar,0,0,0,0,0
+petrol,9,Uttar Pradesh,166,Mainpuri,103,103,0,103,2
+petrol,18,Assam,706,Majuli,2,2,0,2,0
+petrol,32,Kerala,562,Malappuram,247,247,0,247,4
+petrol,19,West Bengal,316,Malda,138,138,0,138,0
+petrol,3,Punjab,737,Malerkotla,49,49,0,49,3
+petrol,21,Odisha,364,Malkangiri,25,25,0,25,0
+petrol,15,Mizoram,266,Mamit,0,0,0,0,0
+petrol,36,Telangana,684,Mancherial,33,33,0,33,3
+petrol,2,Himachal Pradesh,22,Mandi,77,77,0,77,0
+petrol,23,Madhya Pradesh,415,Mandla,47,47,0,47,2
+petrol,23,Madhya Pradesh,416,Mandsaur,134,134,0,134,2
+petrol,29,Karnataka,544,Mandya,189,189,0,189,6
+petrol,22,Chhattisgarh,760,Manendragarh-Chirmiri-Bharatpur(M C B),0,0,0,0,0
+petrol,11,Sikkim,226,Mangan,1,1,0,1,0
+petrol,3,Punjab,37,Mansa,128,128,0,128,1
+petrol,18,Assam,296,Marigaon,8,8,0,8,0
+petrol,28,Andhra Pradesh,790,Markapuram,0,0,0,0,0
+petrol,9,Uttar Pradesh,167,Mathura,166,166,0,166,4
+petrol,9,Uttar Pradesh,168,Mau,75,75,0,75,0
+petrol,23,Madhya Pradesh,766,MAUGANJ,0,0,0,0,0
+petrol,33,Tamil Nadu,735,Mayiladuthurai,30,30,0,30,0
+petrol,21,Odisha,365,Mayurbhanj,91,91,0,91,3
+petrol,36,Telangana,513,Medak,268,268,0,268,0
+petrol,36,Telangana,700,Medchal Malkajgiri,73,73,0,73,9
+petrol,9,Uttar Pradesh,169,Meerut,191,191,0,191,3
+petrol,13,Nagaland,788,Meluri,0,0,0,0,0
+petrol,9,Uttar Pradesh,170,Mirzapur,201,201,0,201,1
+petrol,3,Punjab,38,Moga,124,124,0,124,3
+petrol,22,Chhattisgarh,761,Mohla-Manpur-Ambagarh Chouki,0,0,0,0,0
+petrol,13,Nagaland,246,Mokokchung,16,16,0,16,0
+petrol,13,Nagaland,247,Mon,12,12,0,12,0
+petrol,9,Uttar Pradesh,171,Moradabad,208,208,0,208,1
+petrol,24,Gujarat,673,Morbi,84,84,0,84,2
+petrol,23,Madhya Pradesh,417,Morena,117,117,0,117,3
+petrol,36,Telangana,720,Mulugu,10,10,0,10,2
+petrol,27,Maharashtra,482,Mumbai,140,140,0,140,0
+petrol,27,Maharashtra,483,Mumbai Suburban,39,39,0,39,2
+petrol,22,Chhattisgarh,647,Mungeli,25,25,0,25,0
+petrol,10,Bihar,207,Munger,23,23,0,23,0
+petrol,19,West Bengal,319,Murshidabad,176,176,0,176,0
+petrol,9,Uttar Pradesh,172,Muzaffarnagar,180,180,0,180,1
+petrol,10,Bihar,208,Muzaffarpur,154,154,0,154,0
+petrol,29,Karnataka,545,Mysuru,4,4,0,4,0
+petrol,21,Odisha,366,Nabarangpur,0,0,0,0,0
+petrol,19,West Bengal,320,Nadia,119,119,0,119,1
+petrol,18,Assam,297,Nagaon,67,67,0,67,0
+petrol,33,Tamil Nadu,579,Nagapattinam,89,89,0,89,0
+petrol,36,Telangana,694,Nagarkurnool,43,43,0,43,1
+petrol,8,Rajasthan,110,Nagaur,297,297,0,297,3
+petrol,27,Maharashtra,484,Nagpur,353,353,0,353,4
+petrol,5,Uttarakhand,51,Nainital,80,80,0,80,2
+petrol,10,Bihar,209,Nalanda,90,90,0,90,1
+petrol,18,Assam,298,Nalbari,46,46,0,46,0
+petrol,36,Telangana,514,Nalgonda,335,335,0,335,6
+petrol,33,Tamil Nadu,580,Namakkal,251,251,0,251,7
+petrol,11,Sikkim,227,Namchi,5,5,0,5,0
+petrol,12,Arunachal Pradesh,678,Namsai,7,7,0,7,0
+petrol,27,Maharashtra,485,Nanded,216,216,0,216,3
+petrol,27,Maharashtra,486,Nandurbar,75,75,0,75,4
+petrol,28,Andhra Pradesh,755,Nandyal,44,44,0,44,2
+petrol,36,Telangana,721,Narayanpet,22,22,0,22,3
+petrol,22,Chhattisgarh,637,Narayanpur,6,6,0,6,0
+petrol,24,Gujarat,452,Narmada,25,25,0,25,1
+petrol,23,Madhya Pradesh,409,Narmadapuram,49,49,0,49,0
+petrol,23,Madhya Pradesh,418,Narsimhapur,41,41,0,41,5
+petrol,27,Maharashtra,487,Nashik,339,339,0,339,0
+petrol,24,Gujarat,453,Navsari,115,115,0,115,2
+petrol,10,Bihar,210,Nawada,57,57,0,57,0
+petrol,21,Odisha,367,Nayagada,0,0,0,0,0
+petrol,23,Madhya Pradesh,419,Neemuch,41,41,0,41,0
+petrol,7,Delhi,79,New Delhi,288,288,0,288,0
+petrol,35,Andaman And Nicobar Islands,603,Nicobars,0,0,0,0,0
+petrol,36,Telangana,680,Nirmal,33,33,0,33,3
+petrol,13,Nagaland,764,Niuland,0,0,0,0,0
+petrol,23,Madhya Pradesh,722,Niwari,3,3,0,3,0
+petrol,36,Telangana,516,Nizamabad,267,267,0,267,4
+petrol,13,Nagaland,736,Noklak,1,1,0,1,0
+petrol,14,Manipur,714,Noney,2,2,0,2,0
+petrol,7,Delhi,80,North,0,0,0,0,0
+petrol,19,West Bengal,303,North 24 Parganas,182,182,0,182,5
+petrol,35,Andaman And Nicobar Islands,632,North And Middle Andaman,5,5,0,5,0
+petrol,7,Delhi,81,North East,0,0,0,0,0
+petrol,17,Meghalaya,656,North Garo Hills,4,4,0,4,0
+petrol,30,Goa,551,North Goa,67,67,0,67,0
+petrol,16,Tripura,270,North Tripura,25,25,0,25,0
+petrol,7,Delhi,82,North West,0,0,0,0,0
+petrol,28,Andhra Pradesh,749,Ntr,34,34,0,34,1
+petrol,21,Odisha,368,Nuapada,34,34,0,34,2
+petrol,6,Haryana,604,Nuh,37,37,0,37,0
+petrol,7,Delhi,795,Old Delhi,0,0,0,0,0
+petrol,7,Delhi,794,Outer North,0,0,0,0,0
+petrol,12,Arunachal Pradesh,723,Pakke Kessang,0,0,0,0,0
+petrol,20,Jharkhand,337,Pakur,22,22,0,22,0
+petrol,11,Sikkim,741,Pakyong,6,6,0,6,0
+petrol,32,Kerala,563,Palakkad,213,213,0,213,6
+petrol,20,Jharkhand,338,Palamu,18,18,0,18,2
+petrol,27,Maharashtra,665,Palghar,52,52,0,52,2
+petrol,8,Rajasthan,111,Pali,194,194,0,194,4
+petrol,28,Andhra Pradesh,751,Palnadu,63,63,0,63,3
+petrol,6,Haryana,619,Palwal,66,66,0,66,0
+petrol,24,Gujarat,454,Panch Mahals,89,89,0,89,2
+petrol,6,Haryana,70,Panchkula,50,50,0,50,0
+petrol,23,Madhya Pradesh,785,Pandhurna,0,0,0,0,0
+petrol,6,Haryana,71,Panipat,155,155,0,155,1
+petrol,23,Madhya Pradesh,420,Panna,71,71,0,71,0
+petrol,12,Arunachal Pradesh,237,Papum Pare,36,36,0,36,0
+petrol,27,Maharashtra,489,Parbhani,85,85,0,85,0
+petrol,28,Andhra Pradesh,743,Parvathipuram Manyam,9,9,0,9,0
+petrol,19,West Bengal,704,Paschim Bardhaman,45,45,0,45,10
+petrol,19,West Bengal,318,Paschim Medinipur,32,32,0,32,5
+petrol,10,Bihar,211,Pashchim Champaran,0,0,0,0,0
+petrol,24,Gujarat,455,Patan,95,95,0,95,4
+petrol,32,Kerala,564,Pathanamthitta,66,66,0,66,0
+petrol,3,Punjab,662,Pathankot,42,42,0,42,0
+petrol,3,Punjab,41,Patiala,255,255,0,255,5
+petrol,10,Bihar,212,Patna,204,204,0,204,8
+petrol,5,Uttarakhand,52,Pauri Garhwal,17,17,0,17,0
+petrol,36,Telangana,682,Peddapalli,30,30,0,30,1
+petrol,33,Tamil Nadu,581,Perambalur,74,74,0,74,1
+petrol,13,Nagaland,613,Peren,5,5,0,5,0
+petrol,8,Rajasthan,772,Phalodi,11,11,0,11,0
+petrol,13,Nagaland,248,Phek,15,15,0,15,0
+petrol,14,Manipur,715,Pherzawl,0,0,0,0,0
+petrol,9,Uttar Pradesh,173,Pilibhit,53,53,0,53,0
+petrol,5,Uttarakhand,53,Pithoragarh,20,20,0,20,0
+petrol,28,Andhra Pradesh,791,Polavaram,0,0,0,0,0
+petrol,1,Jammu And Kashmir,10,Poonch,26,26,0,26,0
+petrol,24,Gujarat,456,Porbandar,42,42,0,42,0
+petrol,28,Andhra Pradesh,517,Prakasam,309,309,0,309,2
+petrol,8,Rajasthan,629,Pratapgarh,21,21,0,21,1
+petrol,9,Uttar Pradesh,174,Pratapgarh,230,230,0,230,2
+petrol,9,Uttar Pradesh,120,Prayagraj,280,280,0,280,0
+petrol,34,Puducherry,600,Puducherry,111,111,0,111,3
+petrol,33,Tamil Nadu,582,Pudukkottai,168,168,0,168,2
+petrol,1,Jammu And Kashmir,11,Pulwama,41,41,0,41,0
+petrol,27,Maharashtra,490,Pune,855,855,0,855,18
+petrol,19,West Bengal,306,Purba Bardhaman,7,7,0,7,0
+petrol,19,West Bengal,317,Purba Medinipur,39,39,0,39,3
+petrol,10,Bihar,213,Purbi Champaran,0,0,0,0,0
+petrol,21,Odisha,369,Puri,66,66,0,66,1
+petrol,10,Bihar,214,Purnia,129,129,0,129,1
+petrol,19,West Bengal,321,Purulia,39,39,0,39,5
+petrol,9,Uttar Pradesh,175,Rae Bareli,130,130,0,130,0
+petrol,29,Karnataka,546,Raichur,154,154,0,154,2
+petrol,27,Maharashtra,491,Raigad,98,98,0,98,3
+petrol,22,Chhattisgarh,386,Raigarh,174,174,0,174,8
+petrol,22,Chhattisgarh,387,Raipur,356,356,0,356,6
+petrol,23,Madhya Pradesh,421,Raisen,133,133,0,133,1
+petrol,36,Telangana,683,Rajanna Sircilla,26,26,0,26,1
+petrol,23,Madhya Pradesh,422,Rajgarh,119,119,0,119,1
+petrol,24,Gujarat,457,Rajkot,242,242,0,242,1
+petrol,22,Chhattisgarh,388,Rajnandgaon,86,86,0,86,0
+petrol,1,Jammu And Kashmir,12,Rajouri,15,15,0,15,0
+petrol,8,Rajasthan,112,Rajsamand,105,105,0,105,1
+petrol,33,Tamil Nadu,583,Ramanathapuram,129,129,0,129,0
+petrol,1,Jammu And Kashmir,621,Ramban,2,2,0,2,0
+petrol,20,Jharkhand,607,Ramgarh,32,32,0,32,2
+petrol,9,Uttar Pradesh,176,Rampur,141,141,0,141,2
+petrol,20,Jharkhand,339,Ranchi,220,220,0,220,4
+petrol,36,Telangana,518,Ranga Reddy,265,265,0,265,10
+petrol,33,Tamil Nadu,731,Ranipet,28,28,0,28,2
+petrol,23,Madhya Pradesh,423,Ratlam,164,164,0,164,3
+petrol,27,Maharashtra,492,Ratnagiri,96,96,0,96,3
+petrol,21,Odisha,370,Rayagada,50,50,0,50,0
+petrol,1,Jammu And Kashmir,627,Reasi,7,7,0,7,0
+petrol,23,Madhya Pradesh,424,Rewa,135,135,0,135,5
+petrol,6,Haryana,72,Rewari,176,176,0,176,1
+petrol,17,Meghalaya,276,Ri Bhoi,47,47,0,47,0
+petrol,6,Haryana,73,Rohtak,150,150,0,150,2
+petrol,10,Bihar,215,Rohtas,110,110,0,110,2
+petrol,5,Uttarakhand,54,Rudraprayag,12,12,0,12,0
+petrol,3,Punjab,42,Rupnagar,49,49,0,49,0
+petrol,3,Punjab,608,S.A.S Nagar,22,22,0,22,1
+petrol,24,Gujarat,458,Sabar Kantha,139,139,0,139,1
+petrol,23,Madhya Pradesh,425,Sagar,174,174,0,174,5
+petrol,9,Uttar Pradesh,177,Saharanpur,165,165,0,165,4
+petrol,10,Bihar,216,Saharsa,64,64,0,64,2
+petrol,20,Jharkhand,340,Sahebganj,0,0,0,0,0
+petrol,15,Mizoram,727,Saitual,0,0,0,0,0
+petrol,22,Chhattisgarh,762,Sakti,9,9,0,9,0
+petrol,33,Tamil Nadu,584,Salem,370,370,0,370,8
+petrol,8,Rajasthan,777,Salumbar,0,0,0,0,0
+petrol,10,Bihar,217,Samastipur,147,147,0,147,4
+petrol,1,Jammu And Kashmir,624,Samba,20,20,0,20,0
+petrol,21,Odisha,371,Sambalpur,105,105,0,105,4
+petrol,9,Uttar Pradesh,659,Sambhal,60,60,0,60,0
+petrol,36,Telangana,691,Sangareddy,62,62,0,62,7
+petrol,27,Maharashtra,493,Sangli,239,239,0,239,7
+petrol,3,Punjab,43,Sangrur,294,294,0,294,7
+petrol,9,Uttar Pradesh,178,Sant Kabir Nagar,54,54,0,54,0
+petrol,20,Jharkhand,341,Saraikela Kharsawan,6,6,0,6,0
+petrol,10,Bihar,218,Saran,123,123,0,123,0
+petrol,22,Chhattisgarh,763,Sarangarh-Bilaigarh,7,7,0,7,1
+petrol,27,Maharashtra,494,Satara,251,251,0,251,5
+petrol,23,Madhya Pradesh,426,Satna,151,151,0,151,3
+petrol,8,Rajasthan,113,Sawai Madhopur,91,91,0,91,1
+petrol,23,Madhya Pradesh,427,Sehore,161,161,0,161,2
+petrol,14,Manipur,257,Senapati,7,7,0,7,0
+petrol,23,Madhya Pradesh,428,Seoni,125,125,0,125,3
+petrol,16,Tripura,653,Sepahijala,2,2,0,2,0
+petrol,15,Mizoram,268,Serchhip,8,8,0,8,0
+petrol,23,Madhya Pradesh,429,Shahdol,67,67,0,67,0
+petrol,3,Punjab,40,Shahid Bhagat Singh Nagar,0,0,0,0,0
+petrol,9,Uttar Pradesh,180,Shahjahanpur,187,187,0,187,2
+petrol,23,Madhya Pradesh,430,Shajapur,84,84,0,84,0
+petrol,13,Nagaland,765,Shamator,0,0,0,0,0
+petrol,9,Uttar Pradesh,660,Shamli,26,26,0,26,0
+petrol,10,Bihar,219,Sheikhpura,24,24,0,24,0
+petrol,10,Bihar,220,Sheohar,18,18,0,18,0
+petrol,23,Madhya Pradesh,431,Sheopur,51,51,0,51,0
+petrol,12,Arunachal Pradesh,725,Shi Yomi,0,0,0,0,0
+petrol,2,Himachal Pradesh,23,Shimla,62,62,0,62,0
+petrol,29,Karnataka,547,Shivamogga,0,0,0,0,0
+petrol,23,Madhya Pradesh,432,Shivpuri,132,132,0,132,2
+petrol,1,Jammu And Kashmir,625,Shopian,5,5,0,5,0
+petrol,9,Uttar Pradesh,181,Shrawasti,23,23,0,23,0
+petrol,15,Mizoram,267,Siaha,0,0,0,0,0
+petrol,12,Arunachal Pradesh,679,Siang,2,2,0,2,0
+petrol,9,Uttar Pradesh,182,Siddharthnagar,82,82,0,82,0
+petrol,36,Telangana,692,Siddipet,60,60,0,60,2
+petrol,23,Madhya Pradesh,433,Sidhi,99,99,0,99,1
+petrol,8,Rajasthan,114,Sikar,213,213,0,213,1
+petrol,20,Jharkhand,342,Simdega,31,31,0,31,0
+petrol,27,Maharashtra,495,Sindhudurg,59,59,0,59,0
+petrol,23,Madhya Pradesh,638,Singrauli,35,35,0,35,2
+petrol,2,Himachal Pradesh,24,Sirmaur,36,36,0,36,0
+petrol,8,Rajasthan,115,Sirohi,117,117,0,117,2
+petrol,6,Haryana,74,Sirsa,219,219,0,219,1
+petrol,10,Bihar,221,Sitamarhi,96,96,0,96,2
+petrol,9,Uttar Pradesh,183,Sitapur,204,204,0,204,3
+petrol,33,Tamil Nadu,585,Sivaganga,107,107,0,107,1
+petrol,18,Assam,300,Sivasagar,61,61,0,61,0
+petrol,10,Bihar,222,Siwan,102,102,0,102,2
+petrol,2,Himachal Pradesh,25,Solan,41,41,0,41,0
+petrol,27,Maharashtra,496,Solapur,265,265,0,265,0
+petrol,9,Uttar Pradesh,184,Sonbhadra,160,160,0,160,1
+petrol,6,Haryana,75,Sonipat,159,159,0,159,1
+petrol,18,Assam,301,Sonitpur,53,53,0,53,0
+petrol,11,Sikkim,742,Soreng,4,4,0,4,0
+petrol,7,Delhi,83,South,0,0,0,0,0
+petrol,19,West Bengal,304,South 24 Parganas,140,140,0,140,3
+petrol,35,Andaman And Nicobar Islands,602,South Andamans,0,0,0,0,0
+petrol,7,Delhi,670,South East,0,0,0,0,0
+petrol,17,Meghalaya,277,South Garo Hills,5,5,0,5,1
+petrol,30,Goa,552,South Goa,55,55,0,55,2
+petrol,18,Assam,707,South Salmara Mancachar,0,0,0,0,0
+petrol,16,Tripura,271,South Tripura,28,28,0,28,0
+petrol,7,Delhi,84,South West,0,0,0,0,0
+petrol,17,Meghalaya,663,South West Garo Hills,0,0,0,0,0
+petrol,17,Meghalaya,658,South West Khasi Hills,0,0,0,0,0
+petrol,3,Punjab,39,Sri Muktsar Sahib,0,0,0,0,0
+petrol,28,Andhra Pradesh,515,Sri Potti Sriramulu Nellore,0,0,0,0,0
+petrol,28,Andhra Pradesh,754,Sri Sathya Sai,22,22,0,22,1
+petrol,18,Assam,293,Sribhumi,0,0,0,0,0
+petrol,28,Andhra Pradesh,519,Srikakulam,145,145,0,145,1
+petrol,1,Jammu And Kashmir,13,Srinagar,62,62,0,62,1
+petrol,21,Odisha,372,Subarnapur,0,0,0,0,0
+petrol,22,Chhattisgarh,642,Sukma,3,3,0,3,1
+petrol,9,Uttar Pradesh,185,Sultanpur,183,183,0,183,1
+petrol,21,Odisha,373,Sundaragada,0,0,0,0,0
+petrol,10,Bihar,223,Supaul,65,65,0,65,0
+petrol,22,Chhattisgarh,648,Surajpur,11,11,0,11,1
+petrol,24,Gujarat,459,Surat,326,326,0,326,5
+petrol,24,Gujarat,460,Surendranagar,199,199,0,199,2
+petrol,22,Chhattisgarh,389,Surguja,103,103,0,103,0
+petrol,36,Telangana,696,Suryapet,91,91,0,91,6
+petrol,14,Manipur,258,Tamenglong,7,7,0,7,0
+petrol,18,Assam,756,Tamulpur,3,3,0,3,0
+petrol,24,Gujarat,641,Tapi,24,24,0,24,3
+petrol,3,Punjab,609,Tarn Taran,41,41,0,41,2
+petrol,12,Arunachal Pradesh,238,Tawang,8,8,0,8,0
+petrol,5,Uttarakhand,55,Tehri Garhwal,27,27,0,27,0
+petrol,14,Manipur,716,Tengnoupal,0,0,0,0,0
+petrol,33,Tamil Nadu,733,Tenkasi,33,33,0,33,1
+petrol,27,Maharashtra,497,Thane,184,184,0,184,0
+petrol,33,Tamil Nadu,586,Thanjavur,223,223,0,223,5
+petrol,33,Tamil Nadu,587,The Nilgiris,12,12,0,12,0
+petrol,33,Tamil Nadu,588,Theni,109,109,0,109,2
+petrol,33,Tamil Nadu,589,Thiruvallur,1,1,0,1,0
+petrol,32,Kerala,565,Thiruvananthapuram,210,210,0,210,2
+petrol,33,Tamil Nadu,590,Thiruvarur,48,48,0,48,0
+petrol,33,Tamil Nadu,594,Thoothukkudi,0,0,0,0,0
+petrol,14,Manipur,259,Thoubal,37,37,0,37,0
+petrol,32,Kerala,566,Thrissur,228,228,0,228,0
+petrol,23,Madhya Pradesh,434,Tikamgarh,54,54,0,54,3
+petrol,18,Assam,302,Tinsukia,62,62,0,62,2
+petrol,12,Arunachal Pradesh,239,Tirap,11,11,0,11,0
+petrol,33,Tamil Nadu,591,Tiruchirappalli,147,147,0,147,0
+petrol,33,Tamil Nadu,592,Tirunelveli,257,257,0,257,2
+petrol,33,Tamil Nadu,732,Tirupathur,40,40,0,40,1
+petrol,28,Andhra Pradesh,752,Tirupati,90,90,0,90,5
+petrol,33,Tamil Nadu,634,Tiruppur,173,173,0,173,6
+petrol,33,Tamil Nadu,593,Tiruvannamalai,194,194,0,194,4
+petrol,8,Rajasthan,116,Tonk,182,182,0,182,2
+petrol,13,Nagaland,757,Tseminyu,0,0,0,0,0
+petrol,13,Nagaland,249,Tuensang,6,6,0,6,0
+petrol,29,Karnataka,548,Tumakuru,0,0,0,0,0
+petrol,8,Rajasthan,117,Udaipur,227,227,0,227,4
+petrol,18,Assam,617,Udalguri,15,15,0,15,0
+petrol,5,Uttarakhand,56,Udham Singh Nagar,157,157,0,157,3
+petrol,1,Jammu And Kashmir,14,Udhampur,35,35,0,35,1
+petrol,29,Karnataka,549,Udupi,152,152,0,152,2
+petrol,23,Madhya Pradesh,435,Ujjain,224,224,0,224,5
+petrol,14,Manipur,260,Ukhrul,4,4,0,4,0
+petrol,23,Madhya Pradesh,436,Umaria,28,28,0,28,1
+petrol,2,Himachal Pradesh,26,Una,81,81,0,81,0
+petrol,16,Tripura,655,Unakoti,2,2,0,2,0
+petrol,9,Uttar Pradesh,186,Unnao,192,192,0,192,3
+petrol,12,Arunachal Pradesh,240,Upper Siang,6,6,0,6,0
+petrol,12,Arunachal Pradesh,241,Upper Subansiri,7,7,0,7,0
+petrol,22,Chhattisgarh,381,Uttar Bastar Kanker,0,0,0,0,0
+petrol,19,West Bengal,311,Uttar Dinajpur,57,57,0,57,1
+petrol,29,Karnataka,550,Uttara Kannada,63,63,0,63,0
+petrol,5,Uttarakhand,57,Uttarkashi,11,11,0,11,0
+petrol,24,Gujarat,461,Vadodara,257,257,0,257,4
+petrol,10,Bihar,224,Vaishali,81,81,0,81,1
+petrol,24,Gujarat,462,Valsad,109,109,0,109,2
+petrol,9,Uttar Pradesh,187,Varanasi,196,196,0,196,4
+petrol,24,Gujarat,789,Vav-Tharad,0,0,0,0,0
+petrol,33,Tamil Nadu,595,Vellore,220,220,0,220,1
+petrol,23,Madhya Pradesh,437,Vidisha,185,185,0,185,2
+petrol,29,Karnataka,738,Vijayanagara,35,35,0,35,2
+petrol,29,Karnataka,530,Vijayapura,2,2,0,2,0
+petrol,36,Telangana,698,Vikarabad,43,43,0,43,5
+petrol,33,Tamil Nadu,596,Viluppuram,30,30,0,30,0
+petrol,33,Tamil Nadu,597,Virudhunagar,132,132,0,132,0
+petrol,28,Andhra Pradesh,520,Visakhapatnam,230,230,0,230,2
+petrol,28,Andhra Pradesh,521,Vizianagaram,127,127,0,127,0
+petrol,36,Telangana,693,Wanaparthy,33,33,0,33,3
+petrol,36,Telangana,522,Warangal,248,248,0,248,0
+petrol,27,Maharashtra,498,Wardha,104,104,0,104,1
+petrol,27,Maharashtra,499,Washim,62,62,0,62,3
+petrol,32,Kerala,567,Wayanad,32,32,0,32,0
+petrol,7,Delhi,85,West,0,0,0,0,0
+petrol,17,Meghalaya,278,West Garo Hills,44,44,0,44,0
+petrol,28,Andhra Pradesh,523,West Godavari,279,279,0,279,5
+petrol,17,Meghalaya,275,West Jaintia Hills,5,5,0,5,0
+petrol,12,Arunachal Pradesh,242,West Kameng,14,14,0,14,0
+petrol,18,Assam,710,West Karbi Anglong,2,2,0,2,0
+petrol,17,Meghalaya,279,West Khasi Hills,21,21,0,21,0
+petrol,12,Arunachal Pradesh,243,West Siang,16,16,0,16,0
+petrol,20,Jharkhand,343,West Singhbhum,36,36,0,36,0
+petrol,16,Tripura,272,West Tripura,48,48,0,48,0
+petrol,13,Nagaland,250,Wokha,5,5,0,5,0
+petrol,28,Andhra Pradesh,504,Y.S.R. Kadapa,56,56,0,56,2
+petrol,36,Telangana,697,Yadadri Bhuvanagiri,69,69,0,69,1
+petrol,29,Karnataka,635,Yadgir,35,35,0,35,2
+petrol,6,Haryana,76,Yamunanagar,194,194,0,194,1
+petrol,27,Maharashtra,500,Yavatmal,141,141,0,141,1
+petrol,13,Nagaland,251,Zunheboto,0,0,0,0,0
+diesel,36,Telangana,501,Adilabad,191,191,0,191,0
+diesel,23,Madhya Pradesh,667,Agar-Malwa,16,16,0,16,1
+diesel,9,Uttar Pradesh,118,Agra,276,276,0,276,4
+diesel,27,Maharashtra,466,Ahilyanagar,0,0,0,0,0
+diesel,24,Gujarat,438,Ahmedabad,389,389,0,389,6
+diesel,15,Mizoram,261,Aizawl,43,43,0,43,0
+diesel,8,Rajasthan,86,Ajmer,222,222,0,222,2
+diesel,27,Maharashtra,467,Akola,127,127,0,127,4
+diesel,32,Kerala,554,Alappuzha,131,131,0,131,0
+diesel,9,Uttar Pradesh,119,Aligarh,164,164,0,164,5
+diesel,19,West Bengal,664,Alipurduar,18,18,0,18,4
+diesel,23,Madhya Pradesh,639,Alirajpur,12,12,0,12,2
+diesel,28,Andhra Pradesh,745,Alluri Sitharama Raju,0,0,0,0,0
+diesel,5,Uttarakhand,45,Almora,23,23,0,23,1
+diesel,8,Rajasthan,87,Alwar,162,162,0,162,1
+diesel,6,Haryana,58,Ambala,163,163,0,163,0
+diesel,9,Uttar Pradesh,121,Ambedkar Nagar,158,158,0,158,0
+diesel,9,Uttar Pradesh,640,Amethi,57,57,0,57,2
+diesel,27,Maharashtra,468,Amravati,173,173,0,173,3
+diesel,24,Gujarat,439,Amreli,134,134,0,134,2
+diesel,3,Punjab,27,Amritsar,344,344,0,344,2
+diesel,9,Uttar Pradesh,154,Amroha,59,59,0,59,2
+diesel,28,Andhra Pradesh,744,Anakapalli,44,44,0,44,3
+diesel,24,Gujarat,440,Anand,154,154,0,154,2
+diesel,28,Andhra Pradesh,502,Ananthapuramu,0,0,0,0,0
+diesel,1,Jammu And Kashmir,1,Anantnag,80,80,0,80,1
+diesel,12,Arunachal Pradesh,628,Anjaw,0,0,0,0,0
+diesel,28,Andhra Pradesh,753,Annamayya,37,37,0,37,3
+diesel,21,Odisha,344,Anugola,0,0,0,0,0
+diesel,23,Madhya Pradesh,390,Anuppur,31,31,0,31,0
+diesel,10,Bihar,188,Araria,77,77,0,77,1
+diesel,33,Tamil Nadu,610,Ariyalur,67,67,0,67,0
+diesel,24,Gujarat,672,Arvalli,37,37,0,37,0
+diesel,10,Bihar,611,Arwal,12,12,0,12,1
+diesel,23,Madhya Pradesh,391,Ashoknagar,86,86,0,86,0
+diesel,9,Uttar Pradesh,122,Auraiya,79,79,0,79,2
+diesel,10,Bihar,189,Aurangabad,98,98,0,98,1
+diesel,9,Uttar Pradesh,140,Ayodhya,0,0,0,0,0
+diesel,9,Uttar Pradesh,123,Azamgarh,250,250,0,250,2
+diesel,29,Karnataka,524,Bagalkote,0,0,0,0,0
+diesel,5,Uttarakhand,46,Bageshwar,11,11,0,11,0
+diesel,9,Uttar Pradesh,124,Baghpat,47,47,0,47,0
+diesel,9,Uttar Pradesh,125,Bahraich,111,111,0,111,3
+diesel,18,Assam,739,Bajali,0,0,0,0,0
+diesel,18,Assam,616,Baksa,0,0,0,0,0
+diesel,23,Madhya Pradesh,392,Balaghat,99,99,0,99,1
+diesel,21,Odisha,345,Balangir,76,76,0,76,0
+diesel,21,Odisha,346,Baleshwar,0,0,0,0,0
+diesel,29,Karnataka,528,Ballari,0,0,0,0,0
+diesel,9,Uttar Pradesh,126,Ballia,143,143,0,143,2
+diesel,22,Chhattisgarh,646,Balod,23,23,0,23,0
+diesel,22,Chhattisgarh,644,Balodabazar-Bhatapara,0,0,0,0,0
+diesel,8,Rajasthan,775,Balotra,21,21,0,21,0
+diesel,9,Uttar Pradesh,127,Balrampur,90,90,0,90,2
+diesel,22,Chhattisgarh,649,Balrampur-Ramanujganj,0,0,0,0,0
+diesel,24,Gujarat,441,Banas Kantha,198,198,0,198,4
+diesel,9,Uttar Pradesh,128,Banda,123,123,0,123,1
+diesel,1,Jammu And Kashmir,623,Bandipora,4,4,0,4,0
+diesel,10,Bihar,190,Banka,50,50,0,50,2
+diesel,19,West Bengal,305,Bankura,151,151,0,151,4
+diesel,8,Rajasthan,88,Banswara,106,106,0,106,1
+diesel,28,Andhra Pradesh,750,Bapatla,34,34,0,34,4
+diesel,9,Uttar Pradesh,129,Bara Banki,219,219,0,219,5
+diesel,21,Odisha,347,Baragada,0,0,0,0,0
+diesel,1,Jammu And Kashmir,3,Baramulla,49,49,0,49,0
+diesel,8,Rajasthan,89,Baran,116,116,0,116,2
+diesel,9,Uttar Pradesh,130,Bareilly,217,217,0,217,6
+diesel,8,Rajasthan,90,Barmer,192,192,0,192,0
+diesel,3,Punjab,605,Barnala,43,43,0,43,1
+diesel,18,Assam,280,Barpeta,54,54,0,54,0
+diesel,23,Madhya Pradesh,393,Barwani,70,70,0,70,0
+diesel,22,Chhattisgarh,374,Bastar,47,47,0,47,1
+diesel,9,Uttar Pradesh,131,Basti,178,178,0,178,1
+diesel,3,Punjab,28,Bathinda,255,255,0,255,4
+diesel,8,Rajasthan,774,Beawar,39,39,0,39,1
+diesel,27,Maharashtra,470,Beed,210,210,0,210,5
+diesel,10,Bihar,191,Begusarai,133,133,0,133,3
+diesel,29,Karnataka,527,Belagavi,8,8,0,8,0
+diesel,22,Chhattisgarh,650,Bemetara,42,42,0,42,1
+diesel,29,Karnataka,526,Bengaluru Rural,0,0,0,0,0
+diesel,29,Karnataka,631,Bengaluru South,0,0,0,0,0
+diesel,29,Karnataka,525,Bengaluru Urban,0,0,0,0,0
+diesel,23,Madhya Pradesh,394,Betul,139,139,0,139,2
+diesel,9,Uttar Pradesh,179,Bhadohi,26,26,0,26,0
+diesel,36,Telangana,690,Bhadradri Kothagudem,26,26,0,26,2
+diesel,21,Odisha,348,Bhadrak,58,58,0,58,1
+diesel,10,Bihar,192,Bhagalpur,97,97,0,97,1
+diesel,27,Maharashtra,471,Bhandara,70,70,0,70,0
+diesel,8,Rajasthan,91,Bharatpur,162,162,0,162,1
+diesel,24,Gujarat,442,Bharuch,125,125,0,125,1
+diesel,24,Gujarat,443,Bhavnagar,168,168,0,168,3
+diesel,8,Rajasthan,92,Bhilwara,231,231,0,231,3
+diesel,23,Madhya Pradesh,395,Bhind,138,138,0,138,6
+diesel,6,Haryana,59,Bhiwani,238,238,0,238,4
+diesel,10,Bihar,193,Bhojpur,83,83,0,83,1
+diesel,23,Madhya Pradesh,396,Bhopal,212,212,0,212,3
+diesel,12,Arunachal Pradesh,787,Bichom,0,0,0,0,0
+diesel,29,Karnataka,529,Bidar,169,169,0,169,1
+diesel,22,Chhattisgarh,636,Bijapur,8,8,0,8,0
+diesel,9,Uttar Pradesh,132,Bijnor,175,175,0,175,2
+diesel,8,Rajasthan,93,Bikaner,245,245,0,245,2
+diesel,22,Chhattisgarh,375,Bilaspur,172,172,0,172,6
+diesel,2,Himachal Pradesh,15,Bilaspur,59,59,0,59,1
+diesel,19,West Bengal,307,Birbhum,139,139,0,139,4
+diesel,14,Manipur,252,Bishnupur,20,20,0,20,0
+diesel,18,Assam,705,Biswanath,6,6,0,6,1
+diesel,20,Jharkhand,322,Bokaro,117,117,0,117,1
+diesel,18,Assam,281,Bongaigaon,65,65,0,65,0
+diesel,24,Gujarat,676,Botad,30,30,0,30,1
+diesel,21,Odisha,349,Boudh,33,33,0,33,0
+diesel,9,Uttar Pradesh,133,Budaun,185,185,0,185,6
+diesel,1,Jammu And Kashmir,2,Budgam,31,31,0,31,1
+diesel,9,Uttar Pradesh,134,Bulandshahr,139,139,0,139,1
+diesel,27,Maharashtra,472,Buldhana,116,116,0,116,0
+diesel,8,Rajasthan,94,Bundi,134,134,0,134,2
+diesel,23,Madhya Pradesh,397,Burhanpur,36,36,0,36,0
+diesel,10,Bihar,194,Buxar,64,64,0,64,1
+diesel,18,Assam,282,Cachar,54,54,0,54,0
+diesel,7,Delhi,77,Central,0,0,0,0,0
+diesel,7,Delhi,796,Central North,0,0,0,0,0
+diesel,29,Karnataka,531,Chamarajanagar,21,21,0,21,1
+diesel,2,Himachal Pradesh,16,Chamba,24,24,0,24,0
+diesel,5,Uttarakhand,47,Chamoli,23,23,0,23,1
+diesel,5,Uttarakhand,48,Champawat,9,9,0,9,0
+diesel,15,Mizoram,262,Champhai,13,13,0,13,0
+diesel,9,Uttar Pradesh,135,Chandauli,109,109,0,109,2
+diesel,14,Manipur,253,Chandel,5,5,0,5,0
+diesel,4,Chandigarh,44,Chandigarh,43,43,0,43,0
+diesel,27,Maharashtra,473,Chandrapur,150,150,0,150,2
+diesel,12,Arunachal Pradesh,229,Changlang,12,12,0,12,0
+diesel,18,Assam,708,Charaideo,3,3,0,3,0
+diesel,6,Haryana,701,Charkhi Dadri,41,41,0,41,0
+diesel,20,Jharkhand,323,Chatra,68,68,0,68,1
+diesel,33,Tamil Nadu,730,Chengalpattu,54,54,0,54,1
+diesel,33,Tamil Nadu,568,Chennai,332,332,0,332,18
+diesel,23,Madhya Pradesh,398,Chhatarpur,106,106,0,106,2
+diesel,27,Maharashtra,469,Chhatrapati Sambhajinagar,0,0,0,0,0
+diesel,23,Madhya Pradesh,399,Chhindwara,111,111,0,111,0
+diesel,24,Gujarat,668,Chhotaudepur,24,24,0,24,1
+diesel,29,Karnataka,630,Chikkaballapura,0,0,0,0,0
+diesel,29,Karnataka,532,Chikkamagaluru,0,0,0,0,0
+diesel,18,Assam,612,Chirang,5,5,0,5,0
+diesel,29,Karnataka,533,Chitradurga,163,163,0,163,6
+diesel,9,Uttar Pradesh,136,Chitrakoot,12,12,0,12,0
+diesel,28,Andhra Pradesh,503,Chittoor,241,241,0,241,9
+diesel,8,Rajasthan,95,Chittorgarh,134,134,0,134,0
+diesel,13,Nagaland,758,Chumoukedima,0,0,0,0,0
+diesel,14,Manipur,254,Churachandpur,10,10,0,10,0
+diesel,8,Rajasthan,96,Churu,122,122,0,122,1
+diesel,33,Tamil Nadu,569,Coimbatore,503,503,0,503,18
+diesel,19,West Bengal,308,Cooch Behar,117,117,0,117,1
+diesel,33,Tamil Nadu,570,Cuddalore,189,189,0,189,2
+diesel,38,The Dadra And Nagar Haveli And Daman And Diu,465,Dadra And Nagar Haveli,0,0,0,0,0
+diesel,24,Gujarat,445,Dahod,85,85,0,85,0
+diesel,22,Chhattisgarh,376,Dakshin Bastar Dantewada,0,0,0,0,0
+diesel,19,West Bengal,310,Dakshin Dinajpur,13,13,0,13,1
+diesel,29,Karnataka,534,Dakshina Kannada,128,128,0,128,0
+diesel,38,The Dadra And Nagar Haveli And Daman And Diu,463,Daman,27,27,0,27,0
+diesel,23,Madhya Pradesh,400,Damoh,92,92,0,92,1
+diesel,24,Gujarat,444,Dangs,0,0,0,0,0
+diesel,10,Bihar,195,Darbhanga,127,127,0,127,1
+diesel,19,West Bengal,309,Darjeeling,69,69,0,69,2
+diesel,18,Assam,283,Darrang,48,48,0,48,0
+diesel,23,Madhya Pradesh,401,Datia,55,55,0,55,1
+diesel,8,Rajasthan,97,Dausa,126,126,0,126,2
+diesel,29,Karnataka,535,Davanagere,163,163,0,163,0
+diesel,21,Odisha,351,Debagada,0,0,0,0,0
+diesel,8,Rajasthan,767,Deeg,10,10,0,10,0
+diesel,5,Uttarakhand,49,Dehradun,110,110,0,110,2
+diesel,20,Jharkhand,324,Deoghar,65,65,0,65,0
+diesel,9,Uttar Pradesh,137,Deoria,177,177,0,177,1
+diesel,24,Gujarat,674,Devbhumi Dwarka,41,41,0,41,0
+diesel,23,Madhya Pradesh,402,Dewas,144,144,0,144,5
+diesel,16,Tripura,269,Dhalai,8,8,0,8,0
+diesel,22,Chhattisgarh,377,Dhamtari,63,63,0,63,0
+diesel,20,Jharkhand,325,Dhanbad,176,176,0,176,4
+diesel,23,Madhya Pradesh,403,Dhar,209,209,0,209,3
+diesel,27,Maharashtra,488,Dharashiv,0,0,0,0,0
+diesel,33,Tamil Nadu,571,Dharmapuri,197,197,0,197,4
+diesel,29,Karnataka,536,Dharwad,69,69,0,69,4
+diesel,18,Assam,284,Dhemaji,32,32,0,32,1
+diesel,21,Odisha,352,Dhenkanal,77,77,0,77,0
+diesel,8,Rajasthan,98,Dholpur,76,76,0,76,1
+diesel,18,Assam,285,Dhubri,43,43,0,43,1
+diesel,27,Maharashtra,474,Dhule,202,202,0,202,8
+diesel,12,Arunachal Pradesh,230,Dibang Valley,2,2,0,2,0
+diesel,18,Assam,286,Dibrugarh,74,74,0,74,0
+diesel,8,Rajasthan,768,Didwana-Kuchaman,41,41,0,41,1
+diesel,18,Assam,299,Dima Hasao,7,7,0,7,0
+diesel,13,Nagaland,244,Dimapur,64,64,0,64,0
+diesel,33,Tamil Nadu,572,Dindigul,204,204,0,204,8
+diesel,23,Madhya Pradesh,404,Dindori,31,31,0,31,0
+diesel,38,The Dadra And Nagar Haveli And Daman And Diu,464,Diu,4,4,0,4,1
+diesel,1,Jammu And Kashmir,4,Doda,27,27,0,27,1
+diesel,28,Andhra Pradesh,747,Dr. B.R. Ambedkar Konaseema,0,0,0,0,0
+diesel,20,Jharkhand,326,Dumka,53,53,0,53,0
+diesel,8,Rajasthan,99,Dungarpur,92,92,0,92,1
+diesel,22,Chhattisgarh,378,Durg,209,209,0,209,5
+diesel,7,Delhi,78,East,0,0,0,0,0
+diesel,17,Meghalaya,273,East Garo Hills,13,13,0,13,0
+diesel,28,Andhra Pradesh,505,East Godavari,273,273,0,273,1
+diesel,17,Meghalaya,657,East Jaintia Hills,17,17,0,17,0
+diesel,12,Arunachal Pradesh,231,East Kameng,5,5,0,5,0
+diesel,17,Meghalaya,274,East Khasi Hills,58,58,0,58,0
+diesel,12,Arunachal Pradesh,232,East Siang,15,15,0,15,0
+diesel,20,Jharkhand,327,East Singhbum,0,0,0,0,0
+diesel,17,Meghalaya,740,Eastern West Khasi Hills,0,0,0,0,0
+diesel,28,Andhra Pradesh,748,Eluru,62,62,0,62,5
+diesel,32,Kerala,555,Ernakulam,211,211,0,211,0
+diesel,33,Tamil Nadu,573,Erode,367,367,0,367,5
+diesel,9,Uttar Pradesh,138,Etah,153,153,0,153,0
+diesel,9,Uttar Pradesh,139,Etawah,96,96,0,96,0
+diesel,6,Haryana,60,Faridabad,122,122,0,122,0
+diesel,3,Punjab,29,Faridkot,120,120,0,120,2
+diesel,9,Uttar Pradesh,141,Farrukhabad,99,99,0,99,2
+diesel,6,Haryana,61,Fatehabad,153,153,0,153,1
+diesel,3,Punjab,30,Fatehgarh Sahib,88,88,0,88,6
+diesel,9,Uttar Pradesh,142,Fatehpur,115,115,0,115,0
+diesel,3,Punjab,651,Fazilka,71,71,0,71,3
+diesel,3,Punjab,31,Ferozepur,0,0,0,0,0
+diesel,9,Uttar Pradesh,143,Firozabad,101,101,0,101,0
+diesel,29,Karnataka,537,Gadag,120,120,0,120,3
+diesel,27,Maharashtra,475,Gadchiroli,32,32,0,32,0
+diesel,21,Odisha,353,Gajapati,17,17,0,17,0
+diesel,1,Jammu And Kashmir,626,Ganderbal,5,5,0,5,0
+diesel,24,Gujarat,446,Gandhinagar,114,114,0,114,3
+diesel,8,Rajasthan,100,Ganganagar,0,0,0,0,0
+diesel,11,Sikkim,225,Gangtok,13,13,0,13,0
+diesel,21,Odisha,354,Ganjam,118,118,0,118,0
+diesel,20,Jharkhand,328,Garhwa,60,60,0,60,0
+diesel,22,Chhattisgarh,645,Gariyaband,11,11,0,11,0
+diesel,22,Chhattisgarh,734,Gaurela-Pendra-Marwahi,3,3,0,3,0
+diesel,9,Uttar Pradesh,144,Gautam Buddha Nagar,19,19,0,19,0
+diesel,10,Bihar,196,Gaya,142,142,0,142,2
+diesel,9,Uttar Pradesh,145,Ghaziabad,144,144,0,144,2
+diesel,9,Uttar Pradesh,146,Ghazipur,83,83,0,83,0
+diesel,24,Gujarat,675,Gir Somnath,28,28,0,28,0
+diesel,20,Jharkhand,329,Giridih,119,119,0,119,1
+diesel,18,Assam,287,Goalpara,39,39,0,39,0
+diesel,20,Jharkhand,330,Godda,27,27,0,27,0
+diesel,18,Assam,288,Golaghat,61,61,0,61,2
+diesel,16,Tripura,654,Gomati,1,1,0,1,0
+diesel,9,Uttar Pradesh,147,Gonda,181,181,0,181,1
+diesel,27,Maharashtra,476,Gondia,84,84,0,84,1
+diesel,10,Bihar,197,Gopalganj,106,106,0,106,1
+diesel,9,Uttar Pradesh,148,Gorakhpur,237,237,0,237,2
+diesel,20,Jharkhand,331,Gumla,54,54,0,54,1
+diesel,23,Madhya Pradesh,406,Guna,90,90,0,90,0
+diesel,28,Andhra Pradesh,506,Guntur,341,341,0,341,3
+diesel,3,Punjab,32,Gurdaspur,225,225,0,225,4
+diesel,6,Haryana,62,Gurugram,202,202,0,202,0
+diesel,23,Madhya Pradesh,407,Gwalior,226,226,0,226,4
+diesel,11,Sikkim,228,Gyalshing,4,4,0,4,0
+diesel,18,Assam,289,Hailakandi,19,19,0,19,0
+diesel,2,Himachal Pradesh,17,Hamirpur,45,45,0,45,0
+diesel,9,Uttar Pradesh,149,Hamirpur,95,95,0,95,0
+diesel,6,Haryana,792,Hansi,0,0,0,0,0
+diesel,36,Telangana,686,Hanumakonda,0,0,0,0,0
+diesel,8,Rajasthan,101,Hanumangarh,78,78,0,78,0
+diesel,9,Uttar Pradesh,661,Hapur,38,38,0,38,2
+diesel,23,Madhya Pradesh,408,Harda,68,68,0,68,4
+diesel,9,Uttar Pradesh,150,Hardoi,205,205,0,205,0
+diesel,5,Uttarakhand,50,Haridwar,129,129,0,129,2
+diesel,29,Karnataka,539,Hassan,208,208,0,208,4
+diesel,9,Uttar Pradesh,163,Hathras,87,87,0,87,2
+diesel,29,Karnataka,540,Haveri,161,161,0,161,1
+diesel,20,Jharkhand,332,Hazaribagh,125,125,0,125,0
+diesel,27,Maharashtra,477,Hingoli,76,76,0,76,1
+diesel,6,Haryana,63,Hisar,223,223,0,223,1
+diesel,15,Mizoram,726,Hnahthial,1,1,0,1,0
+diesel,18,Assam,709,Hojai,15,15,0,15,0
+diesel,19,West Bengal,312,Hooghly,179,179,0,179,4
+diesel,3,Punjab,33,Hoshiarpur,199,199,0,199,1
+diesel,19,West Bengal,313,Howrah,133,133,0,133,12
+diesel,36,Telangana,507,Hyderabad,428,428,0,428,8
+diesel,32,Kerala,556,Idukki,85,85,0,85,1
+diesel,14,Manipur,255,Imphal East,35,35,0,35,0
+diesel,14,Manipur,256,Imphal West,13,13,0,13,0
+diesel,23,Madhya Pradesh,410,Indore,284,284,0,284,7
+diesel,23,Madhya Pradesh,411,Jabalpur,183,183,0,183,1
+diesel,21,Odisha,355,Jagatsinghapur,43,43,0,43,0
+diesel,36,Telangana,681,Jagitial,28,28,0,28,0
+diesel,8,Rajasthan,102,Jaipur,429,429,0,429,3
+diesel,8,Rajasthan,103,Jaisalmer,78,78,0,78,0
+diesel,21,Odisha,356,Jajpur,119,119,0,119,4
+diesel,3,Punjab,34,Jalandhar,244,244,0,244,6
+diesel,9,Uttar Pradesh,151,Jalaun,151,151,0,151,5
+diesel,27,Maharashtra,478,Jalgaon,293,293,0,293,6
+diesel,27,Maharashtra,479,Jalna,141,141,0,141,3
+diesel,8,Rajasthan,104,Jalore,160,160,0,160,2
+diesel,19,West Bengal,314,Jalpaiguri,129,129,0,129,2
+diesel,1,Jammu And Kashmir,5,Jammu,155,155,0,155,5
+diesel,24,Gujarat,447,Jamnagar,144,144,0,144,1
+diesel,20,Jharkhand,333,Jamtara,22,22,0,22,0
+diesel,10,Bihar,198,Jamui,38,38,0,38,3
+diesel,36,Telangana,689,Jangoan,21,21,0,21,1
+diesel,22,Chhattisgarh,379,Janjgir-Champa,118,118,0,118,1
+diesel,22,Chhattisgarh,380,Jashpur,72,72,0,72,1
+diesel,9,Uttar Pradesh,152,Jaunpur,242,242,0,242,5
+diesel,36,Telangana,687,Jayashankar Bhupalapally,0,0,0,0,0
+diesel,10,Bihar,199,Jehanabad,45,45,0,45,0
+diesel,23,Madhya Pradesh,412,Jhabua,80,80,0,80,0
+diesel,6,Haryana,64,Jhajjar,141,141,0,141,3
+diesel,8,Rajasthan,105,Jhalawar,114,114,0,114,1
+diesel,9,Uttar Pradesh,153,Jhansi,175,175,0,175,4
+diesel,19,West Bengal,703,Jhargram,10,10,0,10,1
+diesel,21,Odisha,357,Jharsuguda,72,72,0,72,3
+diesel,8,Rajasthan,106,Jhunjhunu,98,98,0,98,0
+diesel,6,Haryana,65,Jind,126,126,0,126,0
+diesel,14,Manipur,713,Jiribam,4,4,0,4,0
+diesel,8,Rajasthan,107,Jodhpur,341,341,0,341,2
+diesel,36,Telangana,695,Jogulamba Gadwal,20,20,0,20,3
+diesel,18,Assam,290,Jorhat,59,59,0,59,0
+diesel,24,Gujarat,448,Junagadh,163,163,0,163,1
+diesel,22,Chhattisgarh,382,Kabeerdham,0,0,0,0,0
+diesel,24,Gujarat,449,Kachchh,131,131,0,131,0
+diesel,10,Bihar,200,Kaimur (Bhabua),0,0,0,0,0
+diesel,6,Haryana,66,Kaithal,156,156,0,156,0
+diesel,14,Manipur,711,Kakching,5,5,0,5,0
+diesel,28,Andhra Pradesh,746,Kakinada,66,66,0,66,1
+diesel,29,Karnataka,538,Kalaburagi,41,41,0,41,0
+diesel,21,Odisha,358,Kalahandi,89,89,0,89,1
+diesel,19,West Bengal,702,Kalimpong,5,5,0,5,0
+diesel,33,Tamil Nadu,729,Kallakurichi,45,45,0,45,2
+diesel,36,Telangana,685,Kamareddy,42,42,0,42,4
+diesel,14,Manipur,717,Kamjong,0,0,0,0,0
+diesel,12,Arunachal Pradesh,718,Kamle,2,2,0,2,0
+diesel,18,Assam,291,Kamrup,130,130,0,130,2
+diesel,18,Assam,618,Kamrup Metro,0,0,0,0,0
+diesel,33,Tamil Nadu,574,Kancheepuram,44,44,0,44,1
+diesel,21,Odisha,359,Kandhamala,0,0,0,0,0
+diesel,14,Manipur,712,Kangpokpi,0,0,0,0,0
+diesel,2,Himachal Pradesh,18,Kangra,114,114,0,114,0
+diesel,9,Uttar Pradesh,155,Kannauj,54,54,0,54,0
+diesel,33,Tamil Nadu,575,Kanniyakumari,0,0,0,0,0
+diesel,32,Kerala,557,Kannur,206,206,0,206,1
+diesel,9,Uttar Pradesh,156,Kanpur Dehat,175,175,0,175,4
+diesel,9,Uttar Pradesh,157,Kanpur Nagar,190,190,0,190,4
+diesel,3,Punjab,35,Kapurthala,105,105,0,105,0
+diesel,34,Puducherry,598,Karaikal,26,26,0,26,0
+diesel,8,Rajasthan,108,Karauli,93,93,0,93,0
+diesel,18,Assam,292,Karbi Anglong,41,41,0,41,0
+diesel,37,Ladakh,6,Kargil,4,4,0,4,0
+diesel,36,Telangana,508,Karimnagar,373,373,0,373,3
+diesel,6,Haryana,67,Karnal,214,214,0,214,5
+diesel,33,Tamil Nadu,576,Karur,135,135,0,135,2
+diesel,32,Kerala,558,Kasaragod,90,90,0,90,3
+diesel,9,Uttar Pradesh,633,Kasganj,15,15,0,15,0
+diesel,21,Odisha,350,Kataka,0,0,0,0,0
+diesel,1,Jammu And Kashmir,7,Kathua,55,55,0,55,1
+diesel,10,Bihar,201,Katihar,82,82,0,82,0
+diesel,23,Madhya Pradesh,413,Katni,103,103,0,103,2
+diesel,9,Uttar Pradesh,158,Kaushambi,77,77,0,77,1
+diesel,21,Odisha,360,Kendrapada,0,0,0,0,0
+diesel,21,Odisha,361,Kendujhar,109,109,0,109,0
+diesel,12,Arunachal Pradesh,786,Keyi Panyor,0,0,0,0,0
+diesel,10,Bihar,202,Khagaria,55,55,0,55,2
+diesel,22,Chhattisgarh,759,Khairagarh-Chhuikhadan-Gandai,0,0,0,0,0
+diesel,8,Rajasthan,770,Khairthal-Tijara,6,6,0,6,1
+diesel,36,Telangana,509,Khammam,244,244,0,244,5
+diesel,23,Madhya Pradesh,405,Khandwa (East Nimar),0,0,0,0,0
+diesel,23,Madhya Pradesh,414,Khargone (West Nimar),0,0,0,0,0
+diesel,15,Mizoram,728,Khawzawl,0,0,0,0,0
+diesel,24,Gujarat,450,Kheda,131,131,0,131,3
+diesel,9,Uttar Pradesh,159,Kheri,0,0,0,0,0
+diesel,21,Odisha,362,Khordha,0,0,0,0,0
+diesel,16,Tripura,652,Khowai,1,1,0,1,0
+diesel,20,Jharkhand,606,Khunti,6,6,0,6,0
+diesel,2,Himachal Pradesh,19,Kinnaur,9,9,0,9,0
+diesel,13,Nagaland,614,Kiphire,2,2,0,2,0
+diesel,10,Bihar,203,Kishanganj,42,42,0,42,0
+diesel,1,Jammu And Kashmir,620,Kishtwar,2,2,0,2,0
+diesel,29,Karnataka,541,Kodagu,52,52,0,52,1
+diesel,20,Jharkhand,334,Koderma,44,44,0,44,2
+diesel,13,Nagaland,245,Kohima,28,28,0,28,0
+diesel,18,Assam,294,Kokrajhar,45,45,0,45,1
+diesel,29,Karnataka,542,Kolar,233,233,0,233,3
+diesel,15,Mizoram,263,Kolasib,14,14,0,14,0
+diesel,27,Maharashtra,480,Kolhapur,287,287,0,287,7
+diesel,19,West Bengal,315,Kolkata,243,243,0,243,4
+diesel,32,Kerala,559,Kollam,199,199,0,199,0
+diesel,22,Chhattisgarh,643,Kondagaon,18,18,0,18,0
+diesel,29,Karnataka,543,Koppal,150,150,0,150,3
+diesel,21,Odisha,363,Koraput,59,59,0,59,2
+diesel,22,Chhattisgarh,383,Korba,95,95,0,95,0
+diesel,22,Chhattisgarh,384,Korea,8,8,0,8,0
+diesel,8,Rajasthan,109,Kota,142,142,0,142,1
+diesel,8,Rajasthan,782,Kotputli-Behror,20,20,0,20,2
+diesel,32,Kerala,560,Kottayam,184,184,0,184,0
+diesel,32,Kerala,561,Kozhikode,187,187,0,187,2
+diesel,12,Arunachal Pradesh,677,Kra Daadi,0,0,0,0,0
+diesel,28,Andhra Pradesh,510,Krishna,308,308,0,308,5
+diesel,33,Tamil Nadu,577,Krishnagiri,204,204,0,204,11
+diesel,1,Jammu And Kashmir,622,Kulgam,6,6,0,6,0
+diesel,2,Himachal Pradesh,20,Kullu,22,22,0,22,0
+diesel,36,Telangana,699,Kumuram Bheem Asifabad,0,0,0,0,0
+diesel,1,Jammu And Kashmir,8,Kupwara,15,15,0,15,0
+diesel,28,Andhra Pradesh,511,Kurnool,266,266,0,266,5
+diesel,6,Haryana,68,Kurukshetra,148,148,0,148,0
+diesel,12,Arunachal Pradesh,233,Kurung Kumey,3,3,0,3,0
+diesel,30,Goa,793,Kushavati,0,0,0,0,0
+diesel,9,Uttar Pradesh,160,Kushinagar,142,142,0,142,0
+diesel,2,Himachal Pradesh,21,Lahaul And Spiti,0,0,0,0,0
+diesel,18,Assam,295,Lakhimpur,34,34,0,34,3
+diesel,10,Bihar,204,Lakhisarai,38,38,0,38,0
+diesel,31,Lakshadweep,553,Lakshadweep District,0,0,0,0,0
+diesel,9,Uttar Pradesh,161,Lalitpur,117,117,0,117,0
+diesel,20,Jharkhand,335,Latehar,42,42,0,42,2
+diesel,27,Maharashtra,481,Latur,167,167,0,167,2
+diesel,15,Mizoram,264,Lawngtlai,9,9,0,9,0
+diesel,37,Ladakh,9,Leh Ladakh,4,4,0,4,1
+diesel,12,Arunachal Pradesh,724,Leparada,1,1,0,1,1
+diesel,20,Jharkhand,336,Lohardaga,28,28,0,28,1
+diesel,12,Arunachal Pradesh,234,Lohit,7,7,0,7,0
+diesel,12,Arunachal Pradesh,666,Longding,2,2,0,2,0
+diesel,13,Nagaland,615,Longleng,3,3,0,3,0
+diesel,12,Arunachal Pradesh,235,Lower Dibang Valley,13,13,0,13,2
+diesel,12,Arunachal Pradesh,719,Lower Siang,1,1,0,1,0
+diesel,12,Arunachal Pradesh,236,Lower Subansiri,15,15,0,15,0
+diesel,9,Uttar Pradesh,162,Lucknow,287,287,0,287,3
+diesel,3,Punjab,36,Ludhiana,357,357,0,357,10
+diesel,15,Mizoram,265,Lunglei,10,10,0,10,0
+diesel,10,Bihar,205,Madhepura,83,83,0,83,1
+diesel,10,Bihar,206,Madhubani,121,121,0,121,2
+diesel,33,Tamil Nadu,578,Madurai,206,206,0,206,3
+diesel,36,Telangana,688,Mahabubabad,41,41,0,41,3
+diesel,36,Telangana,512,Mahabubnagar,284,284,0,284,1
+diesel,22,Chhattisgarh,385,Mahasamund,88,88,0,88,1
+diesel,6,Haryana,69,Mahendragarh,136,136,0,136,0
+diesel,24,Gujarat,451,Mahesana,0,0,0,0,0
+diesel,24,Gujarat,669,Mahisagar,16,16,0,16,0
+diesel,9,Uttar Pradesh,165,Mahoba,81,81,0,81,3
+diesel,9,Uttar Pradesh,164,Mahrajganj,0,0,0,0,0
+diesel,23,Madhya Pradesh,784,Maihar,0,0,0,0,0
+diesel,9,Uttar Pradesh,166,Mainpuri,103,103,0,103,2
+diesel,18,Assam,706,Majuli,2,2,0,2,0
+diesel,32,Kerala,562,Malappuram,247,247,0,247,4
+diesel,19,West Bengal,316,Malda,138,138,0,138,0
+diesel,3,Punjab,737,Malerkotla,49,49,0,49,3
+diesel,21,Odisha,364,Malkangiri,25,25,0,25,0
+diesel,15,Mizoram,266,Mamit,0,0,0,0,0
+diesel,36,Telangana,684,Mancherial,33,33,0,33,3
+diesel,2,Himachal Pradesh,22,Mandi,77,77,0,77,0
+diesel,23,Madhya Pradesh,415,Mandla,47,47,0,47,2
+diesel,23,Madhya Pradesh,416,Mandsaur,134,134,0,134,2
+diesel,29,Karnataka,544,Mandya,189,189,0,189,6
+diesel,22,Chhattisgarh,760,Manendragarh-Chirmiri-Bharatpur(M C B),0,0,0,0,0
+diesel,11,Sikkim,226,Mangan,1,1,0,1,0
+diesel,3,Punjab,37,Mansa,128,128,0,128,1
+diesel,18,Assam,296,Marigaon,8,8,0,8,0
+diesel,28,Andhra Pradesh,790,Markapuram,0,0,0,0,0
+diesel,9,Uttar Pradesh,167,Mathura,166,166,0,166,4
+diesel,9,Uttar Pradesh,168,Mau,75,75,0,75,0
+diesel,23,Madhya Pradesh,766,MAUGANJ,0,0,0,0,0
+diesel,33,Tamil Nadu,735,Mayiladuthurai,30,30,0,30,0
+diesel,21,Odisha,365,Mayurbhanj,91,91,0,91,3
+diesel,36,Telangana,513,Medak,268,268,0,268,0
+diesel,36,Telangana,700,Medchal Malkajgiri,73,73,0,73,9
+diesel,9,Uttar Pradesh,169,Meerut,191,191,0,191,3
+diesel,13,Nagaland,788,Meluri,0,0,0,0,0
+diesel,9,Uttar Pradesh,170,Mirzapur,201,201,0,201,1
+diesel,3,Punjab,38,Moga,124,124,0,124,3
+diesel,22,Chhattisgarh,761,Mohla-Manpur-Ambagarh Chouki,0,0,0,0,0
+diesel,13,Nagaland,246,Mokokchung,16,16,0,16,0
+diesel,13,Nagaland,247,Mon,12,12,0,12,0
+diesel,9,Uttar Pradesh,171,Moradabad,208,208,0,208,1
+diesel,24,Gujarat,673,Morbi,84,84,0,84,2
+diesel,23,Madhya Pradesh,417,Morena,117,117,0,117,3
+diesel,36,Telangana,720,Mulugu,10,10,0,10,2
+diesel,27,Maharashtra,482,Mumbai,140,140,0,140,0
+diesel,27,Maharashtra,483,Mumbai Suburban,39,39,0,39,2
+diesel,22,Chhattisgarh,647,Mungeli,25,25,0,25,0
+diesel,10,Bihar,207,Munger,23,23,0,23,0
+diesel,19,West Bengal,319,Murshidabad,176,176,0,176,0
+diesel,9,Uttar Pradesh,172,Muzaffarnagar,180,180,0,180,1
+diesel,10,Bihar,208,Muzaffarpur,154,154,0,154,0
+diesel,29,Karnataka,545,Mysuru,4,4,0,4,0
+diesel,21,Odisha,366,Nabarangpur,0,0,0,0,0
+diesel,19,West Bengal,320,Nadia,119,119,0,119,1
+diesel,18,Assam,297,Nagaon,67,67,0,67,0
+diesel,33,Tamil Nadu,579,Nagapattinam,89,89,0,89,0
+diesel,36,Telangana,694,Nagarkurnool,43,43,0,43,1
+diesel,8,Rajasthan,110,Nagaur,297,297,0,297,3
+diesel,27,Maharashtra,484,Nagpur,353,353,0,353,4
+diesel,5,Uttarakhand,51,Nainital,80,80,0,80,2
+diesel,10,Bihar,209,Nalanda,90,90,0,90,1
+diesel,18,Assam,298,Nalbari,46,46,0,46,0
+diesel,36,Telangana,514,Nalgonda,335,335,0,335,6
+diesel,33,Tamil Nadu,580,Namakkal,251,251,0,251,7
+diesel,11,Sikkim,227,Namchi,5,5,0,5,0
+diesel,12,Arunachal Pradesh,678,Namsai,7,7,0,7,0
+diesel,27,Maharashtra,485,Nanded,216,216,0,216,3
+diesel,27,Maharashtra,486,Nandurbar,75,75,0,75,4
+diesel,28,Andhra Pradesh,755,Nandyal,44,44,0,44,2
+diesel,36,Telangana,721,Narayanpet,22,22,0,22,3
+diesel,22,Chhattisgarh,637,Narayanpur,6,6,0,6,0
+diesel,24,Gujarat,452,Narmada,25,25,0,25,1
+diesel,23,Madhya Pradesh,409,Narmadapuram,49,49,0,49,0
+diesel,23,Madhya Pradesh,418,Narsimhapur,41,41,0,41,5
+diesel,27,Maharashtra,487,Nashik,339,339,0,339,0
+diesel,24,Gujarat,453,Navsari,115,115,0,115,2
+diesel,10,Bihar,210,Nawada,57,57,0,57,0
+diesel,21,Odisha,367,Nayagada,0,0,0,0,0
+diesel,23,Madhya Pradesh,419,Neemuch,41,41,0,41,0
+diesel,7,Delhi,79,New Delhi,288,288,0,288,0
+diesel,35,Andaman And Nicobar Islands,603,Nicobars,0,0,0,0,0
+diesel,36,Telangana,680,Nirmal,33,33,0,33,3
+diesel,13,Nagaland,764,Niuland,0,0,0,0,0
+diesel,23,Madhya Pradesh,722,Niwari,3,3,0,3,0
+diesel,36,Telangana,516,Nizamabad,267,267,0,267,4
+diesel,13,Nagaland,736,Noklak,1,1,0,1,0
+diesel,14,Manipur,714,Noney,2,2,0,2,0
+diesel,7,Delhi,80,North,0,0,0,0,0
+diesel,19,West Bengal,303,North 24 Parganas,182,182,0,182,5
+diesel,35,Andaman And Nicobar Islands,632,North And Middle Andaman,5,5,0,5,0
+diesel,7,Delhi,81,North East,0,0,0,0,0
+diesel,17,Meghalaya,656,North Garo Hills,4,4,0,4,0
+diesel,30,Goa,551,North Goa,67,67,0,67,0
+diesel,16,Tripura,270,North Tripura,25,25,0,25,0
+diesel,7,Delhi,82,North West,0,0,0,0,0
+diesel,28,Andhra Pradesh,749,Ntr,34,34,0,34,1
+diesel,21,Odisha,368,Nuapada,34,34,0,34,2
+diesel,6,Haryana,604,Nuh,37,37,0,37,0
+diesel,7,Delhi,795,Old Delhi,0,0,0,0,0
+diesel,7,Delhi,794,Outer North,0,0,0,0,0
+diesel,12,Arunachal Pradesh,723,Pakke Kessang,0,0,0,0,0
+diesel,20,Jharkhand,337,Pakur,22,22,0,22,0
+diesel,11,Sikkim,741,Pakyong,6,6,0,6,0
+diesel,32,Kerala,563,Palakkad,213,213,0,213,6
+diesel,20,Jharkhand,338,Palamu,18,18,0,18,2
+diesel,27,Maharashtra,665,Palghar,52,52,0,52,2
+diesel,8,Rajasthan,111,Pali,194,194,0,194,4
+diesel,28,Andhra Pradesh,751,Palnadu,63,63,0,63,3
+diesel,6,Haryana,619,Palwal,66,66,0,66,0
+diesel,24,Gujarat,454,Panch Mahals,89,89,0,89,2
+diesel,6,Haryana,70,Panchkula,50,50,0,50,0
+diesel,23,Madhya Pradesh,785,Pandhurna,0,0,0,0,0
+diesel,6,Haryana,71,Panipat,155,155,0,155,1
+diesel,23,Madhya Pradesh,420,Panna,71,71,0,71,0
+diesel,12,Arunachal Pradesh,237,Papum Pare,36,36,0,36,0
+diesel,27,Maharashtra,489,Parbhani,85,85,0,85,0
+diesel,28,Andhra Pradesh,743,Parvathipuram Manyam,9,9,0,9,0
+diesel,19,West Bengal,704,Paschim Bardhaman,45,45,0,45,10
+diesel,19,West Bengal,318,Paschim Medinipur,32,32,0,32,5
+diesel,10,Bihar,211,Pashchim Champaran,0,0,0,0,0
+diesel,24,Gujarat,455,Patan,95,95,0,95,4
+diesel,32,Kerala,564,Pathanamthitta,66,66,0,66,0
+diesel,3,Punjab,662,Pathankot,42,42,0,42,0
+diesel,3,Punjab,41,Patiala,255,255,0,255,5
+diesel,10,Bihar,212,Patna,204,204,0,204,8
+diesel,5,Uttarakhand,52,Pauri Garhwal,17,17,0,17,0
+diesel,36,Telangana,682,Peddapalli,30,30,0,30,1
+diesel,33,Tamil Nadu,581,Perambalur,74,74,0,74,1
+diesel,13,Nagaland,613,Peren,5,5,0,5,0
+diesel,8,Rajasthan,772,Phalodi,11,11,0,11,0
+diesel,13,Nagaland,248,Phek,15,15,0,15,0
+diesel,14,Manipur,715,Pherzawl,0,0,0,0,0
+diesel,9,Uttar Pradesh,173,Pilibhit,53,53,0,53,0
+diesel,5,Uttarakhand,53,Pithoragarh,20,20,0,20,0
+diesel,28,Andhra Pradesh,791,Polavaram,0,0,0,0,0
+diesel,1,Jammu And Kashmir,10,Poonch,26,26,0,26,0
+diesel,24,Gujarat,456,Porbandar,42,42,0,42,0
+diesel,28,Andhra Pradesh,517,Prakasam,309,309,0,309,2
+diesel,8,Rajasthan,629,Pratapgarh,21,21,0,21,1
+diesel,9,Uttar Pradesh,174,Pratapgarh,230,230,0,230,2
+diesel,9,Uttar Pradesh,120,Prayagraj,280,280,0,280,0
+diesel,34,Puducherry,600,Puducherry,111,111,0,111,3
+diesel,33,Tamil Nadu,582,Pudukkottai,168,168,0,168,2
+diesel,1,Jammu And Kashmir,11,Pulwama,41,41,0,41,0
+diesel,27,Maharashtra,490,Pune,855,855,0,855,18
+diesel,19,West Bengal,306,Purba Bardhaman,7,7,0,7,0
+diesel,19,West Bengal,317,Purba Medinipur,39,39,0,39,3
+diesel,10,Bihar,213,Purbi Champaran,0,0,0,0,0
+diesel,21,Odisha,369,Puri,66,66,0,66,1
+diesel,10,Bihar,214,Purnia,129,129,0,129,1
+diesel,19,West Bengal,321,Purulia,39,39,0,39,5
+diesel,9,Uttar Pradesh,175,Rae Bareli,130,130,0,130,0
+diesel,29,Karnataka,546,Raichur,154,154,0,154,2
+diesel,27,Maharashtra,491,Raigad,98,98,0,98,3
+diesel,22,Chhattisgarh,386,Raigarh,174,174,0,174,8
+diesel,22,Chhattisgarh,387,Raipur,356,356,0,356,6
+diesel,23,Madhya Pradesh,421,Raisen,133,133,0,133,1
+diesel,36,Telangana,683,Rajanna Sircilla,26,26,0,26,1
+diesel,23,Madhya Pradesh,422,Rajgarh,119,119,0,119,1
+diesel,24,Gujarat,457,Rajkot,242,242,0,242,1
+diesel,22,Chhattisgarh,388,Rajnandgaon,86,86,0,86,0
+diesel,1,Jammu And Kashmir,12,Rajouri,15,15,0,15,0
+diesel,8,Rajasthan,112,Rajsamand,105,105,0,105,1
+diesel,33,Tamil Nadu,583,Ramanathapuram,129,129,0,129,0
+diesel,1,Jammu And Kashmir,621,Ramban,2,2,0,2,0
+diesel,20,Jharkhand,607,Ramgarh,32,32,0,32,2
+diesel,9,Uttar Pradesh,176,Rampur,141,141,0,141,2
+diesel,20,Jharkhand,339,Ranchi,220,220,0,220,4
+diesel,36,Telangana,518,Ranga Reddy,265,265,0,265,10
+diesel,33,Tamil Nadu,731,Ranipet,28,28,0,28,2
+diesel,23,Madhya Pradesh,423,Ratlam,164,164,0,164,3
+diesel,27,Maharashtra,492,Ratnagiri,96,96,0,96,3
+diesel,21,Odisha,370,Rayagada,50,50,0,50,0
+diesel,1,Jammu And Kashmir,627,Reasi,7,7,0,7,0
+diesel,23,Madhya Pradesh,424,Rewa,135,135,0,135,5
+diesel,6,Haryana,72,Rewari,176,176,0,176,1
+diesel,17,Meghalaya,276,Ri Bhoi,47,47,0,47,0
+diesel,6,Haryana,73,Rohtak,150,150,0,150,2
+diesel,10,Bihar,215,Rohtas,110,110,0,110,2
+diesel,5,Uttarakhand,54,Rudraprayag,12,12,0,12,0
+diesel,3,Punjab,42,Rupnagar,49,49,0,49,0
+diesel,3,Punjab,608,S.A.S Nagar,22,22,0,22,1
+diesel,24,Gujarat,458,Sabar Kantha,139,139,0,139,1
+diesel,23,Madhya Pradesh,425,Sagar,174,174,0,174,5
+diesel,9,Uttar Pradesh,177,Saharanpur,165,165,0,165,4
+diesel,10,Bihar,216,Saharsa,64,64,0,64,2
+diesel,20,Jharkhand,340,Sahebganj,0,0,0,0,0
+diesel,15,Mizoram,727,Saitual,0,0,0,0,0
+diesel,22,Chhattisgarh,762,Sakti,9,9,0,9,0
+diesel,33,Tamil Nadu,584,Salem,370,370,0,370,8
+diesel,8,Rajasthan,777,Salumbar,0,0,0,0,0
+diesel,10,Bihar,217,Samastipur,147,147,0,147,4
+diesel,1,Jammu And Kashmir,624,Samba,20,20,0,20,0
+diesel,21,Odisha,371,Sambalpur,105,105,0,105,4
+diesel,9,Uttar Pradesh,659,Sambhal,60,60,0,60,0
+diesel,36,Telangana,691,Sangareddy,62,62,0,62,7
+diesel,27,Maharashtra,493,Sangli,239,239,0,239,7
+diesel,3,Punjab,43,Sangrur,294,294,0,294,7
+diesel,9,Uttar Pradesh,178,Sant Kabir Nagar,54,54,0,54,0
+diesel,20,Jharkhand,341,Saraikela Kharsawan,6,6,0,6,0
+diesel,10,Bihar,218,Saran,123,123,0,123,0
+diesel,22,Chhattisgarh,763,Sarangarh-Bilaigarh,7,7,0,7,1
+diesel,27,Maharashtra,494,Satara,251,251,0,251,5
+diesel,23,Madhya Pradesh,426,Satna,151,151,0,151,3
+diesel,8,Rajasthan,113,Sawai Madhopur,91,91,0,91,1
+diesel,23,Madhya Pradesh,427,Sehore,161,161,0,161,2
+diesel,14,Manipur,257,Senapati,7,7,0,7,0
+diesel,23,Madhya Pradesh,428,Seoni,125,125,0,125,3
+diesel,16,Tripura,653,Sepahijala,2,2,0,2,0
+diesel,15,Mizoram,268,Serchhip,8,8,0,8,0
+diesel,23,Madhya Pradesh,429,Shahdol,67,67,0,67,0
+diesel,3,Punjab,40,Shahid Bhagat Singh Nagar,0,0,0,0,0
+diesel,9,Uttar Pradesh,180,Shahjahanpur,187,187,0,187,2
+diesel,23,Madhya Pradesh,430,Shajapur,84,84,0,84,0
+diesel,13,Nagaland,765,Shamator,0,0,0,0,0
+diesel,9,Uttar Pradesh,660,Shamli,26,26,0,26,0
+diesel,10,Bihar,219,Sheikhpura,24,24,0,24,0
+diesel,10,Bihar,220,Sheohar,18,18,0,18,0
+diesel,23,Madhya Pradesh,431,Sheopur,51,51,0,51,0
+diesel,12,Arunachal Pradesh,725,Shi Yomi,0,0,0,0,0
+diesel,2,Himachal Pradesh,23,Shimla,62,62,0,62,0
+diesel,29,Karnataka,547,Shivamogga,0,0,0,0,0
+diesel,23,Madhya Pradesh,432,Shivpuri,132,132,0,132,2
+diesel,1,Jammu And Kashmir,625,Shopian,5,5,0,5,0
+diesel,9,Uttar Pradesh,181,Shrawasti,23,23,0,23,0
+diesel,15,Mizoram,267,Siaha,0,0,0,0,0
+diesel,12,Arunachal Pradesh,679,Siang,2,2,0,2,0
+diesel,9,Uttar Pradesh,182,Siddharthnagar,82,82,0,82,0
+diesel,36,Telangana,692,Siddipet,60,60,0,60,2
+diesel,23,Madhya Pradesh,433,Sidhi,99,99,0,99,1
+diesel,8,Rajasthan,114,Sikar,213,213,0,213,1
+diesel,20,Jharkhand,342,Simdega,31,31,0,31,0
+diesel,27,Maharashtra,495,Sindhudurg,59,59,0,59,0
+diesel,23,Madhya Pradesh,638,Singrauli,35,35,0,35,2
+diesel,2,Himachal Pradesh,24,Sirmaur,36,36,0,36,0
+diesel,8,Rajasthan,115,Sirohi,117,117,0,117,2
+diesel,6,Haryana,74,Sirsa,219,219,0,219,1
+diesel,10,Bihar,221,Sitamarhi,96,96,0,96,2
+diesel,9,Uttar Pradesh,183,Sitapur,204,204,0,204,3
+diesel,33,Tamil Nadu,585,Sivaganga,107,107,0,107,1
+diesel,18,Assam,300,Sivasagar,61,61,0,61,0
+diesel,10,Bihar,222,Siwan,102,102,0,102,2
+diesel,2,Himachal Pradesh,25,Solan,41,41,0,41,0
+diesel,27,Maharashtra,496,Solapur,265,265,0,265,0
+diesel,9,Uttar Pradesh,184,Sonbhadra,160,160,0,160,1
+diesel,6,Haryana,75,Sonipat,159,159,0,159,1
+diesel,18,Assam,301,Sonitpur,53,53,0,53,0
+diesel,11,Sikkim,742,Soreng,4,4,0,4,0
+diesel,7,Delhi,83,South,0,0,0,0,0
+diesel,19,West Bengal,304,South 24 Parganas,140,140,0,140,3
+diesel,35,Andaman And Nicobar Islands,602,South Andamans,0,0,0,0,0
+diesel,7,Delhi,670,South East,0,0,0,0,0
+diesel,17,Meghalaya,277,South Garo Hills,5,5,0,5,1
+diesel,30,Goa,552,South Goa,55,55,0,55,2
+diesel,18,Assam,707,South Salmara Mancachar,0,0,0,0,0
+diesel,16,Tripura,271,South Tripura,28,28,0,28,0
+diesel,7,Delhi,84,South West,0,0,0,0,0
+diesel,17,Meghalaya,663,South West Garo Hills,0,0,0,0,0
+diesel,17,Meghalaya,658,South West Khasi Hills,0,0,0,0,0
+diesel,3,Punjab,39,Sri Muktsar Sahib,0,0,0,0,0
+diesel,28,Andhra Pradesh,515,Sri Potti Sriramulu Nellore,0,0,0,0,0
+diesel,28,Andhra Pradesh,754,Sri Sathya Sai,22,22,0,22,1
+diesel,18,Assam,293,Sribhumi,0,0,0,0,0
+diesel,28,Andhra Pradesh,519,Srikakulam,145,145,0,145,1
+diesel,1,Jammu And Kashmir,13,Srinagar,62,62,0,62,1
+diesel,21,Odisha,372,Subarnapur,0,0,0,0,0
+diesel,22,Chhattisgarh,642,Sukma,3,3,0,3,1
+diesel,9,Uttar Pradesh,185,Sultanpur,183,183,0,183,1
+diesel,21,Odisha,373,Sundaragada,0,0,0,0,0
+diesel,10,Bihar,223,Supaul,65,65,0,65,0
+diesel,22,Chhattisgarh,648,Surajpur,11,11,0,11,1
+diesel,24,Gujarat,459,Surat,326,326,0,326,5
+diesel,24,Gujarat,460,Surendranagar,199,199,0,199,2
+diesel,22,Chhattisgarh,389,Surguja,103,103,0,103,0
+diesel,36,Telangana,696,Suryapet,91,91,0,91,6
+diesel,14,Manipur,258,Tamenglong,7,7,0,7,0
+diesel,18,Assam,756,Tamulpur,3,3,0,3,0
+diesel,24,Gujarat,641,Tapi,24,24,0,24,3
+diesel,3,Punjab,609,Tarn Taran,41,41,0,41,2
+diesel,12,Arunachal Pradesh,238,Tawang,8,8,0,8,0
+diesel,5,Uttarakhand,55,Tehri Garhwal,27,27,0,27,0
+diesel,14,Manipur,716,Tengnoupal,0,0,0,0,0
+diesel,33,Tamil Nadu,733,Tenkasi,33,33,0,33,1
+diesel,27,Maharashtra,497,Thane,184,184,0,184,0
+diesel,33,Tamil Nadu,586,Thanjavur,223,223,0,223,5
+diesel,33,Tamil Nadu,587,The Nilgiris,12,12,0,12,0
+diesel,33,Tamil Nadu,588,Theni,109,109,0,109,2
+diesel,33,Tamil Nadu,589,Thiruvallur,1,1,0,1,0
+diesel,32,Kerala,565,Thiruvananthapuram,210,210,0,210,2
+diesel,33,Tamil Nadu,590,Thiruvarur,48,48,0,48,0
+diesel,33,Tamil Nadu,594,Thoothukkudi,0,0,0,0,0
+diesel,14,Manipur,259,Thoubal,37,37,0,37,0
+diesel,32,Kerala,566,Thrissur,228,228,0,228,0
+diesel,23,Madhya Pradesh,434,Tikamgarh,54,54,0,54,3
+diesel,18,Assam,302,Tinsukia,62,62,0,62,2
+diesel,12,Arunachal Pradesh,239,Tirap,11,11,0,11,0
+diesel,33,Tamil Nadu,591,Tiruchirappalli,147,147,0,147,0
+diesel,33,Tamil Nadu,592,Tirunelveli,257,257,0,257,2
+diesel,33,Tamil Nadu,732,Tirupathur,40,40,0,40,1
+diesel,28,Andhra Pradesh,752,Tirupati,90,90,0,90,5
+diesel,33,Tamil Nadu,634,Tiruppur,173,173,0,173,6
+diesel,33,Tamil Nadu,593,Tiruvannamalai,194,194,0,194,4
+diesel,8,Rajasthan,116,Tonk,182,182,0,182,2
+diesel,13,Nagaland,757,Tseminyu,0,0,0,0,0
+diesel,13,Nagaland,249,Tuensang,6,6,0,6,0
+diesel,29,Karnataka,548,Tumakuru,0,0,0,0,0
+diesel,8,Rajasthan,117,Udaipur,227,227,0,227,4
+diesel,18,Assam,617,Udalguri,15,15,0,15,0
+diesel,5,Uttarakhand,56,Udham Singh Nagar,157,157,0,157,3
+diesel,1,Jammu And Kashmir,14,Udhampur,35,35,0,35,1
+diesel,29,Karnataka,549,Udupi,152,152,0,152,2
+diesel,23,Madhya Pradesh,435,Ujjain,224,224,0,224,5
+diesel,14,Manipur,260,Ukhrul,4,4,0,4,0
+diesel,23,Madhya Pradesh,436,Umaria,28,28,0,28,1
+diesel,2,Himachal Pradesh,26,Una,81,81,0,81,0
+diesel,16,Tripura,655,Unakoti,2,2,0,2,0
+diesel,9,Uttar Pradesh,186,Unnao,192,192,0,192,3
+diesel,12,Arunachal Pradesh,240,Upper Siang,6,6,0,6,0
+diesel,12,Arunachal Pradesh,241,Upper Subansiri,7,7,0,7,0
+diesel,22,Chhattisgarh,381,Uttar Bastar Kanker,0,0,0,0,0
+diesel,19,West Bengal,311,Uttar Dinajpur,57,57,0,57,1
+diesel,29,Karnataka,550,Uttara Kannada,63,63,0,63,0
+diesel,5,Uttarakhand,57,Uttarkashi,11,11,0,11,0
+diesel,24,Gujarat,461,Vadodara,257,257,0,257,4
+diesel,10,Bihar,224,Vaishali,81,81,0,81,1
+diesel,24,Gujarat,462,Valsad,109,109,0,109,2
+diesel,9,Uttar Pradesh,187,Varanasi,196,196,0,196,4
+diesel,24,Gujarat,789,Vav-Tharad,0,0,0,0,0
+diesel,33,Tamil Nadu,595,Vellore,220,220,0,220,1
+diesel,23,Madhya Pradesh,437,Vidisha,185,185,0,185,2
+diesel,29,Karnataka,738,Vijayanagara,35,35,0,35,2
+diesel,29,Karnataka,530,Vijayapura,2,2,0,2,0
+diesel,36,Telangana,698,Vikarabad,43,43,0,43,5
+diesel,33,Tamil Nadu,596,Viluppuram,30,30,0,30,0
+diesel,33,Tamil Nadu,597,Virudhunagar,132,132,0,132,0
+diesel,28,Andhra Pradesh,520,Visakhapatnam,230,230,0,230,2
+diesel,28,Andhra Pradesh,521,Vizianagaram,127,127,0,127,0
+diesel,36,Telangana,693,Wanaparthy,33,33,0,33,3
+diesel,36,Telangana,522,Warangal,248,248,0,248,0
+diesel,27,Maharashtra,498,Wardha,104,104,0,104,1
+diesel,27,Maharashtra,499,Washim,62,62,0,62,3
+diesel,32,Kerala,567,Wayanad,32,32,0,32,0
+diesel,7,Delhi,85,West,0,0,0,0,0
+diesel,17,Meghalaya,278,West Garo Hills,44,44,0,44,0
+diesel,28,Andhra Pradesh,523,West Godavari,279,279,0,279,5
+diesel,17,Meghalaya,275,West Jaintia Hills,5,5,0,5,0
+diesel,12,Arunachal Pradesh,242,West Kameng,14,14,0,14,0
+diesel,18,Assam,710,West Karbi Anglong,2,2,0,2,0
+diesel,17,Meghalaya,279,West Khasi Hills,21,21,0,21,0
+diesel,12,Arunachal Pradesh,243,West Siang,16,16,0,16,0
+diesel,20,Jharkhand,343,West Singhbhum,36,36,0,36,0
+diesel,16,Tripura,272,West Tripura,48,48,0,48,0
+diesel,13,Nagaland,250,Wokha,5,5,0,5,0
+diesel,28,Andhra Pradesh,504,Y.S.R. Kadapa,56,56,0,56,2
+diesel,36,Telangana,697,Yadadri Bhuvanagiri,69,69,0,69,1
+diesel,29,Karnataka,635,Yadgir,35,35,0,35,2
+diesel,6,Haryana,76,Yamunanagar,194,194,0,194,1
+diesel,27,Maharashtra,500,Yavatmal,141,141,0,141,1
+diesel,13,Nagaland,251,Zunheboto,0,0,0,0,0
