@@ -50,3 +50,27 @@ Request the station-wise list (or a machine-readable extract) submitted by each 
 ## Release gate
 
 Do not mark national CNG coverage complete until every GA/operator has been reconciled, station-level duplicates have been reviewed, and unresolved count differences are documented. The 9,338 figure is a benchmark—not a row-count target to manufacture.
+
+## Additional national discovery source: CNGRadar (candidate cross-check only)
+
+CNGRadar publicly states that its map contains 7,294 indicative CNG station locations across 1,021+ cities, 28 states and 56 gas networks. Its methodology says it combines operator locators and a national aggregator, merges nearby points at approximately 55 m, and warns that locations are indicative rather than official/live. It also states that only 258 stations carry a PIN code and 533 carry an indicative price.
+
+Source pages:
+- https://cngradar.in/
+- https://cngradar.in/methodology
+- https://cngradar.in/map
+
+Use this source to identify geographic/operator coverage gaps and potential missing-station candidates only. Do not copy or bulk-import its database unless its owner grants an appropriate data licence/API/export permission. Even with permission, retain CNGRadar as a distinct provenance source and independently validate each station against an operator locator, authoritative map evidence, or direct operator confirmation.
+
+The 7,294 count is not directly comparable to PNGRB's 9,338 aggregate because the sources use different coverage, deduplication and verification methods. It is not proof that exactly 2,044 stations are missing.
+
+## Expanded acquisition priority
+
+Acquire station-level records from every authorized CGD entity, not just the largest consumer-facing brands. The PNGRB entity-wise GA table identifies a broad long tail of operators, including PSU/OMC entities and regional CGD companies. Build an operator-by-GA checklist and mark each locator as: extractable list, interactive-only, PDF-only, no public locator, or data-request required.
+
+Priority acquisition groups:
+1. Large multi-GA operators: IGL, MGL, Gujarat Gas/Gujarat Energy, Adani Total Gas, Torrent Gas, GAIL Gas, IOCL, BPCL and HPCL.
+2. Regional operators: MNGL, Aavantika Gas, Green Gas, CUGL, Bhagyanagar Gas, Sabarmati Gas, AG&P Pratham, Think Gas, Megha Gas, Haryana City Gas, Rajasthan State Gas, IRM Energy, Unison Enviro and others.
+3. PSU/consortium and smaller authorized CGD entities: capture each authorized GA and its entity from PNGRB's latest register, then request station lists where no public locator exists.
+
+For each source, preserve raw source snapshots and extraction metadata. Report discovered candidates separately from independently verified stations.
