@@ -1,0 +1,40 @@
+{
+  "generated_at": "2026-12-08T14:03:14.362861+00:00",
+  "country": "India",
+  "fuel_outlets": {
+    "petrol": {
+      "outlets": 87953,
+      "declared": 68744
+    },
+    "diesel": {
+      "outlets": 87953,
+      "declared": 68703
+    }
+  },
+  "files": {
+    "petrol": "petrol_stations.csv",
+    "diesel": "diesel_stations.csv",
+    "cng": "cng_stations.json",
+    "ev_charging": "ev_charging_stations.csv",
+    "raw_petrol_diesel_source": "raw/fuel_outlets_india.csv.gz"
+  },
+  "sources": {
+    "petrol_diesel": {
+      "url": "https://github.com/bertythomas/india-fuel-stations",
+      "license": "CC BY 4.0"
+    },
+    "cng": {
+      "url": "https://github.com/bash1401/cng-route-planner-india-data",
+      "license": "ODbL 1.0 (verify upstream attribution/terms)"
+    },
+    "ev_charging": {
+      "url": "https://github.com/reclaimchennai/india-ev-charging-dataset",
+      "license": "ODbL 1.0"
+    }
+  },
+  "data_quality": [
+    "Third-party snapshots; not a live station-status feed.",
+    "not_stated means the source did not declare that fuel; it does not mean unavailable.",
+    "Check source attribution and licence obligations before redistribution or merging."
+  ]
+}
