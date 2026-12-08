@@ -7,6 +7,7 @@ Uncertain road classes are explicitly marked inferred/unverified.
 import argparse, gzip, json, os, sys, tempfile, urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
+from pyproj import Geod
 
 INDIA_PBF = "https://download.geofabrik.de/asia/india-latest.osm.pbf"
 TAXONOMY = {
@@ -87,6 +88,7 @@ def main():
     roads=osm.get_network(network_type="driving",nodes=False)
     if roads is None or roads.empty:
         raise RuntimeError("No drivable road features returned from India PBF")
+    geod=Geod(ellps="WGS84")
     stamp=datetime.now(timezone.utc).isoformat()
     report={"generated_at":stamp,"source":{"name":"OpenStreetMap via Geofabrik India extract","url":INDIA_PBF,
       "license":"ODbL 1.0","attribution":"© OpenStreetMap contributors","retrieved_at":stamp,
@@ -105,6 +107,9 @@ def main():
             primary,status,tags=classify(props)
             props.update({
               "road_segment_id":f"osm:{props.get('id',idx)}",
+              "road_number":props.get("ref"),
+              "road_name":props.get("name") or props.get("official_name"),
+              "length_km":round(abs(geod.geometry_length(geom))/1000,6),
               "source_id":clean(props.get("id",idx)),
               "source_name":"OpenStreetMap/Geofabrik",
               "source_url":INDIA_PBF,
