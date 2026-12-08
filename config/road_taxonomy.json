@@ -1,0 +1,147 @@
+{
+  "schema_version": "1.0.0",
+  "scope": "India nationwide road network",
+  "principle": "Keep legal/administrative road class separate from functional tags. A physical road may have one primary class and multiple functional tags; never create duplicate physical roads for tags.",
+  "primary_classes": [
+    {
+      "code": "NH",
+      "name": "National Highway",
+      "authority": "MoRTH",
+      "numbering_required": true
+    },
+    {
+      "code": "NE",
+      "name": "National Expressway",
+      "authority": "MoRTH / notified authority",
+      "numbering_required": true
+    },
+    {
+      "code": "SH",
+      "name": "State Highway",
+      "authority": "State PWD / State road agency",
+      "numbering_required": true
+    },
+    {
+      "code": "MDR",
+      "name": "Major District Road",
+      "authority": "State PWD / district road authority",
+      "numbering_required": false
+    },
+    {
+      "code": "ODR",
+      "name": "Other District Road",
+      "authority": "State PWD / district road authority",
+      "numbering_required": false
+    },
+    {
+      "code": "VR",
+      "name": "Village Road",
+      "authority": "State rural works / Panchayati Raj / PMGSY authority",
+      "numbering_required": false
+    },
+    {
+      "code": "UR",
+      "name": "Urban Road",
+      "authority": "Municipality / urban development authority",
+      "numbering_required": false
+    },
+    {
+      "code": "OTHER",
+      "name": "Other / not yet classified",
+      "authority": "Source authority pending confirmation",
+      "numbering_required": false
+    }
+  ],
+  "functional_tags": [
+    {
+      "code": "EXPRESSWAY",
+      "name": "Expressway",
+      "description": "Access-controlled or high-speed expressway function; use NE as primary class only when officially designated."
+    },
+    {
+      "code": "BYPASS",
+      "name": "Bypass Road"
+    },
+    {
+      "code": "RING_ROAD",
+      "name": "Ring / Peripheral Road"
+    },
+    {
+      "code": "FEEDER",
+      "name": "Feeder Road"
+    },
+    {
+      "code": "LINK",
+      "name": "Link Road"
+    },
+    {
+      "code": "BORDER",
+      "name": "Border / strategic road"
+    },
+    {
+      "code": "HILL_GHAT",
+      "name": "Hill / Ghat / mountain road"
+    },
+    {
+      "code": "COASTAL",
+      "name": "Coastal road"
+    },
+    {
+      "code": "INDUSTRIAL",
+      "name": "Industrial connectivity road"
+    },
+    {
+      "code": "PORT",
+      "name": "Port connectivity road"
+    }
+  ],
+  "required_fields": [
+    "road_segment_id",
+    "source_id",
+    "source_name",
+    "source_url",
+    "source_license",
+    "primary_class",
+    "road_number",
+    "road_name",
+    "state_lgd_code",
+    "district_lgd_code",
+    "subdistrict_lgd_code",
+    "start_name",
+    "end_name",
+    "length_km",
+    "geometry",
+    "geometry_crs",
+    "source_updated_at",
+    "ingested_at",
+    "verification_status"
+  ],
+  "verification_status": [
+    "source_imported_unverified",
+    "administrative_match_pending",
+    "geometry_validated",
+    "authority_verified",
+    "field_verified",
+    "rejected"
+  ],
+  "geometry_policy": {
+    "storage_crs": "EPSG:4326",
+    "geometry_type": "LineString or MultiLineString",
+    "length_policy": "Calculate length from projected/geodesic geometry; do not trust manually entered route-card distances.",
+    "duplicate_policy": "Use source_id and geometry similarity to flag review candidates. Never delete nearby parallel roads or merge records solely by name/proximity."
+  },
+  "station_link_policy": {
+    "relationship": "Many-to-many road_segment_station",
+    "store_fields": [
+      "station_id",
+      "road_segment_id",
+      "snap_distance_m",
+      "network_detour_km",
+      "route_direction",
+      "access_type",
+      "evidence_source",
+      "verified_at"
+    ],
+    "warning": "A nearby station is not necessarily accessible from the road or located on a controlled-access expressway. Verify legal access and route detour."
+  }
+}
