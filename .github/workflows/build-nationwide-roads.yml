@@ -9,6 +9,14 @@ on:
         default: "0"
   schedule:
     - cron: "20 3 1 * *"
+  pull_request:
+    branches: [main]
+    paths:
+      - "scripts/build_nationwide_roads.py"
+      - "scripts/validate_road_network.py"
+      - "config/road_taxonomy.json"
+      - "requirements-road.txt"
+      - ".github/workflows/build-nationwide-roads.yml"
   push:
     branches: [main]
     paths:
@@ -45,26 +53,9 @@ jobs:
           MAX_FEATURES: ${{ github.event.inputs.max_features || '0' }}
         run: |
           python scripts/build_nationwide_roads.py --output-dir data/roads/osm --max-features "${MAX_FEATURES}"
-      - name: Validate output and preserve source manifest
+      - name: Validate compressed GeoJSONL
         run: |
-          python - <<'PY'
-          import gzip, json
-          from pathlib import Path
-          p=Path("data/roads/osm/road_segments.geojsonl.gz")
-          count=0
-          with gzip.open(p,"rt",encoding="utf-8") as f:
-              for line in f:
-                  feature=json.loads(line)
-                  assert feature.get("type")=="Feature"
-                  assert feature.get("geometry",{}).get("type") in ("LineString","MultiLineString")
-                  props=feature.get("properties",{})
-                  assert props.get("road_segment_id")
-                  assert props.get("primary_class") in ("NH","NE","SH","MDR","ODR","VR","UR","OTHER")
-                  count+=1
-          report=json.loads(Path("data/roads/osm/road_ingestion_report.json").read_text())
-          assert count==report["feature_count"] and count>0
-          print(f"Validated {count:,} road features")
-          PY
+          python scripts/validate_road_network.py --input data/roads/osm/road_segments.geojsonl.gz --report reports/road_network_validation.json
       - name: Upload road data and report
         uses: actions/upload-artifact@v4
         with:
@@ -72,5 +63,6 @@ jobs:
           path: |
             data/roads/osm/road_segments.geojsonl.gz
             data/roads/osm/road_ingestion_report.json
+            reports/road_network_validation.json
           if-no-files-found: error
           retention-days: 30
