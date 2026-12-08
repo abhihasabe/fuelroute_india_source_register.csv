@@ -9,7 +9,7 @@ ADMIN.mkdir(parents=True,exist_ok=True); REPORTS.mkdir(parents=True,exist_ok=Tru
 UPSTREAM="https://raw.githubusercontent.com/vanga/india-local-government-directory/main/data/"
 ATTRIBUTION="Local Government Directory (LGD), Government of India"
 EXPECTED=["Andaman and Nicobar Islands","Andhra Pradesh","Arunachal Pradesh","Assam","Bihar","Chandigarh","Chhattisgarh","Dadra and Nagar Haveli and Daman and Diu","Delhi","Goa","Gujarat","Haryana","Himachal Pradesh","Jammu and Kashmir","Jharkhand","Karnataka","Kerala","Ladakh","Lakshadweep","Madhya Pradesh","Maharashtra","Manipur","Meghalaya","Mizoram","Nagaland","Odisha","Puducherry","Punjab","Rajasthan","Sikkim","Tamil Nadu","Telangana","Tripura","Uttar Pradesh","Uttarakhand","West Bengal"]
-ALIASES={"jammukashmir":"jammuandkashmir","orissa":"odisha","pondicherry":"puducherry","uttaranchal":"uttarakhand","nctofdelhi":"delhi"}
+ALIASES={"jammukashmir":"jammuandkashmir","orissa":"odisha","pondicherry":"puducherry","uttaranchal":"uttarakhand","nctofdelhi":"delhi","dadraandnagarhavelianddamanddiu":"thedadraandnagarhavelianddamanddiu"}
 def norm(v):
  s=re.sub(r"[^a-z0-9]","",str(v or "").lower()); return ALIASES.get(s,s)
 def readj(p): return json.loads(p.read_text(encoding="utf-8"))
