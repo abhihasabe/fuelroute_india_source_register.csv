@@ -89,20 +89,20 @@ def parse_observation(url, source, parser):
     name=re.sub(r"^[^A-Za-z0-9]+","",name)
     name=re.sub(r"\s*[—–-]\s*(Live Queue|Live Map|Live Status|Live Queue & Price).*$","",name,flags=re.I)
 
-    address=first_match(r"(?:Address:\\s*|📍\\s*)([^\\n]+)",text)
+    address=first_match(r"(?:Address:\s*|📍\s*)([^\n]+)",text)
     if not address:
         # CNGbunk pages put the address directly below the H1.
         for item in parser.text:
-            if re.search(r",\\s*(India|Maharashtra|Telangana|Gujarat|Karnataka|Delhi|Haryana|Uttar Pradesh)",item,re.I) and len(item)>18:
+            if re.search(r",\s*(India|Maharashtra|Telangana|Gujarat|Karnataka|Delhi|Haryana|Uttar Pradesh)",item,re.I) and len(item)>18:
                 address=item; break
-    operator=first_match(r"(?:Operator|Authorized CGD Operator)\\s*[:：]?\\s*([^\\n]+)",text)
-    coords=first_match(r"(?:GPS coordinates|Exact GPS Coordinates)\\s*[:：]?\\s*([0-9.]+\\s*,\\s*[0-9.]+)",text)
+    operator=first_match(r"(?:Operator|Authorized CGD Operator)\s*[:：]?\s*([^\n]+)",text)
+    coords=first_match(r"(?:GPS coordinates|Exact GPS Coordinates)\s*[:：]?\s*([0-9.]+\s*,\s*[0-9.]+)",text)
     lat=lon=""
     if coords:
         parts=[x.strip() for x in coords.split(",")]
         if len(parts)==2: lat,lon=parts
-    hours=first_match(r"(?:Operating Hours|Hours)\\s*[:：]?\\s*([^\\n]+)",text)
-    reported=first_match(r"(?:Live Driver Status|Live Status)\\s*[:：]?\\s*([^\\n]+)",text)
+    hours=first_match(r"(?:Operating Hours|Hours)\s*[:：]?\s*([^\n]+)",text)
+    reported=first_match(r"(?:Live Driver Status|Live Status)\s*[:：]?\s*([^\n]+)",text)
     if not name or not address: return None
     return {
         "station_name":name,"address":address,"operator_as_published":operator,
