@@ -143,3 +143,23 @@ Important scope caveats: the directory has 28 labels, not India's 36 State/UT ad
 Source directory: https://www.cngradar.in/states
 Methodology: https://cngradar.in/methodology
 Every row is marked `state_aggregate_not_station_rows`, `source_claim_unverified`, and `not_reconciled_to_lgd`. Do not merge aggregate counts into `data/cng_stations.json` or add them to other city-level aggregate files.
+
+### CNGRadar to official LGD State/UT reconciliation (9 Dec 2026)
+
+Added `data/cngradar_lgd_state_ut_reconciliation.csv`, a 36-unit administrative coverage matrix plus one separate unmatched-source row. The matrix uses the 36 State/UT names and numeric LGD codes in the LGD-derived 1 October 2026 export; the Ministry of Panchayati Raj describes LGD as the maintained standard directory for administrative units and assigns unique LGD codes. The OGD Platform's LGD States resource is updated monthly.
+
+Reference sources:
+- LGD States resource (Ministry of Panchayati Raj, OGD Platform): https://data.gov.in/resource/local-government-directory-lgd-states
+- LGD overview (Ministry of Panchayati Raj): https://panchayat.gov.in/lgd/
+- State/UT list and numeric codes, LGD-derived export dated 1 October 2026: https://buildsetu.app/talukas.php?lang=en
+- CNGRadar source directory: https://www.cngradar.in/states
+
+Mapping decisions:
+- Exact-name matches are retained as source aggregates only; they are not independently verified station counts.
+- `Pondicherry` is mapped to the current administrative name `Puducherry` as a legacy-name alias.
+- `NCT` is provisionally associated with Delhi, but is marked as requiring publisher confirmation before the count is treated as Delhi coverage.
+- CNGRadar's separate `Dadra and Nagar Haveli` and `Daman and Diu` labels are treated as legacy constituent-area labels of the current merged Union Territory. Their advertised counts (7 and 4) are deliberately not summed or assigned to the merged UT because station-level spatial reconciliation is required.
+- `Central Region` is retained as an unmatched non-administrative source label and is not assigned to any State/UT.
+- All State/UT units without a distinct CNGRadar directory entry have blank count fields and `not_represented_not_zero` status. Blank does not mean zero CNG stations.
+
+The matrix is a name/code coverage reconciliation, not a confirmation that the aggregator's geography is correct. Numeric codes and names should be refreshed against the current LGD export before downstream production joins. No aggregate observations were added to `data/cng_stations.json`; the 1,558-row candidate register is unchanged.
