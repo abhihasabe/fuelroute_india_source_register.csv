@@ -132,3 +132,14 @@ Added `data/cng_source_city_coverage_cngradar_maharashtra.csv` with the 96 city/
 
 Source: https://www.cngradar.in/state/maharashtra
 All rows are marked `city_aggregate_not_station_rows` and `source_claim_unverified`. Use this file to prioritize subsequent station-level acquisition and administrative-boundary reconciliation only. CNGRadar's methodology states that its location data is indicative, not official/live.
+
+
+### CNGRadar India state-level coverage index (9 Dec 2026)
+
+Added `data/cng_source_state_coverage_cngradar.csv` from the publisher's `/states` directory. It captures all 28 displayed labels, their advertised station totals and city counts, and the corresponding state-page URLs. The displayed totals sum to 7,294 locations across 1,021 city labels, matching CNGRadar's national headline. This is a reconciliation of the publisher's own aggregates only; it is not an independent census, station-level dataset, or verified operational count.
+
+Important scope caveats: the directory has 28 labels, not India's 36 State/UT administrative units. It includes non-standard labels such as Central Region and NCT, and legacy names such as Pondicherry and Daman and Diu. Some actual States/UTs are not represented as distinct entries. Do not map these labels directly to LGD State/UT codes or interpret an absent page as zero CNG stations. The 28-row file is a source coverage index, not a substitute for the official 36-unit coverage matrix.
+
+Source directory: https://www.cngradar.in/states
+Methodology: https://cngradar.in/methodology
+Every row is marked `state_aggregate_not_station_rows`, `source_claim_unverified`, and `not_reconciled_to_lgd`. Do not merge aggregate counts into `data/cng_stations.json` or add them to other city-level aggregate files.
