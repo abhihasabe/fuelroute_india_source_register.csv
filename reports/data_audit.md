@@ -1,6 +1,6 @@
 # FuelRoute India automated data audit
 
-Generated: 2026-12-08T17:29:51.813933+00:00
+Generated: 2026-12-08T17:35:12.360272+00:00
 
 > Coverage is measured against the 28 states and 8 UT names listed in this validator. Missing geography means no row carries that state label; it does not prove no station exists there.
 
