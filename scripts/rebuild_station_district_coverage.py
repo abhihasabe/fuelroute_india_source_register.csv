@@ -39,6 +39,8 @@ STATE_ALIASES = {
     "uttaranchal": "uttarakhand",
     "dadra&nagarhavelianddaman&diu": "thedadraandnagarhavelianddamananddiu",
     "dadraandnagarhavelianddamananddiu": "thedadraandnagarhavelianddamananddiu",
+    "dadranagarhavelianddamandiu": "thedadraandnagarhavelianddamananddiu",
+    "dadranagarhavelianddamananddiu": "thedadraandnagarhavelianddamananddiu",
 }
 # Only unambiguous, documented administrative renames are normalized here.
 DISTRICT_ALIASES = {
