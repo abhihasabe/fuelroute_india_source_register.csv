@@ -226,6 +226,15 @@ def main():
         if "source_counts" in d: lines += [f"- CNG source labels: {d['source_counts']}",f"- Generic/blank station names: {len(d['generic_or_blank_names_row_numbers'])}"]
         if "operators" in d: lines += [f"- EV operators: {len(d['operators'])}",f"- Rows missing connector detail: {d['blank_connectors']}"]
         lines.append("")
+    if "cng_verification" in report:
+        cv = report["cng_verification"]
+        lines += ["## CNG primary-source verification",
+          f"- Records queued for evidence review: {cv['records_queued']}",
+          f"- Records verified as actual CNG dispensing stations: {cv['verified_as_actual_cng_dispensers']}",
+          f"- Verification status: {cv['status']}",
+          f"- Priority counts: {cv['priority_counts']}",
+          "- Every record remains unverified until corroborated by an official operator/CGD source and a direct source reference.",
+          "- Detailed row-by-row review file: reports/cng_verification_queue.csv", ""]
     lines += ["## Validation errors",""] + ([f"- {e}" for e in errors] or ["- None"])
     lines += ["","## Important limitations","- This report measures the supplied snapshots only; it cannot certify all physical stations in India.",
       "- Proximity candidates are review flags, not deletions. Nearby stations are retained.",
