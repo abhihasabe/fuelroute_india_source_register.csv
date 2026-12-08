@@ -33,6 +33,10 @@ jobs:
         run: python scripts/build_india_location_crosscheck.py
       - name: Rebuild independent district coverage and zero-match queues
         run: python scripts/rebuild_station_district_coverage.py
+      - name: Run station schema, coordinate, provenance and duplicate-candidate audit
+        run: python scripts/audit_station_data.py
+      - name: Generate production-readiness release gate report
+        run: python scripts/production_readiness_gate.py
       - name: Commit India geography masters and nationwide audit reports
         run: |
           git config user.name "github-actions[bot]"
@@ -40,3 +44,5 @@ jobs:
           git add data/admin reports/
           git diff --cached --quiet || git commit -m "Refresh India LGD geography and nationwide station audits"
           git push
+      - name: Enforce production-readiness acceptance criteria
+        run: python scripts/production_readiness_gate.py --strict
