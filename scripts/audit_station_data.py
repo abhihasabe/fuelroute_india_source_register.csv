@@ -116,7 +116,24 @@ def main():
           "near_duplicate_candidates_30m":geo_duplicates(cng,"latitude","longitude")}
         report["issues"].append("CNG source labels and inferred records require upstream/source-level verification; automated checks cannot prove a station dispenses CNG.")
     else: errors.append("Missing required file: data/cng_stations.json")
-    manifestp=DATA/"manifest.json"
+    # Reconcile petrol and diesel snapshots by stable upstream source + source_id.
+    petrolp, dieselp = DATA/"petrol_stations.csv", DATA/"diesel_stations.csv"
+    if petrolp.exists() and dieselp.exists():
+        pr, dr = read_csv(petrolp), read_csv(dieselp)
+        pmap = {(r.get("source",""),r.get("source_id","")):r for r in pr}
+        dmap = {(r.get("source",""),r.get("source_id","")):r for r in dr}
+        common = set(pmap) & set(dmap)
+        report["petrol_diesel_reconciliation"] = {
+          "petrol_records":len(pr),"diesel_records":len(dr),
+          "shared_source_id_records":len(common),
+          "petrol_only_ids":len(set(pmap)-set(dmap)),
+          "diesel_only_ids":len(set(dmap)-set(pmap)),
+          "name_mismatches":[{"source":k[0],"source_id":k[1],"petrol_name":pmap[k].get("name"),"diesel_name":dmap[k].get("name")}
+            for k in sorted(common) if (pmap[k].get("name") or "").strip().casefold() != (dmap[k].get("name") or "").strip().casefold()][:500],
+          "coordinate_mismatches":[{"source":k[0],"source_id":k[1]} for k in sorted(common)
+            if pmap[k].get("lat") != dmap[k].get("lat") or pmap[k].get("lon") != dmap[k].get("lon")][:500]
+        }
+        manifestp=DATA/"manifest.json"
     if manifestp.exists():
         manifest=json.loads(manifestp.read_text(encoding="utf-8-sig"))
         report["licensing_and_sources"]={"sources":manifest.get("sources",{}),"data_quality":manifest.get("data_quality",[])}
