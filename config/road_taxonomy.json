@@ -93,6 +93,14 @@
     {
       "code": "PORT",
       "name": "Port connectivity road"
+    },
+    {
+      "code": "URBAN",
+      "name": "Urban road function"
+    },
+    {
+      "code": "RURAL",
+      "name": "Rural road function"
     }
   ],
   "required_fields": [
@@ -102,17 +110,8 @@
     "source_url",
     "source_license",
     "primary_class",
-    "road_number",
-    "road_name",
-    "state_lgd_code",
-    "district_lgd_code",
-    "subdistrict_lgd_code",
-    "start_name",
-    "end_name",
     "length_km",
-    "geometry",
     "geometry_crs",
-    "source_updated_at",
     "ingested_at",
     "verification_status"
   ],
@@ -122,7 +121,10 @@
     "geometry_validated",
     "authority_verified",
     "field_verified",
-    "rejected"
+    "rejected",
+    "osm_inferred_unverified",
+    "osm_ref_candidate_requires_authority_verification",
+    "osm_function_inferred_not_legal_class"
   ],
   "geometry_policy": {
     "storage_crs": "EPSG:4326",
