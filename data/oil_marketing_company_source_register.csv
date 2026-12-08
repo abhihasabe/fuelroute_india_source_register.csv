@@ -1,0 +1,8 @@
+"operator","official_website","official_locator_url","station_level_export_url","source_type","station_list_captured","retrieved_at","licence_terms","notes"
+"Indian Oil Corporation Limited","https://iocl.com/","","","official_retail_network","no","","","Official corporate website recorded; exact locator export and reuse terms still need capture."
+"Bharat Petroleum Corporation Limited","https://www.bharatpetroleum.in/","","","official_retail_network","no","","","Official corporate website recorded; exact locator export and reuse terms still need capture."
+"Hindustan Petroleum Corporation Limited","https://www.hindustanpetroleum.com/","","","official_retail_network","no","","","Official corporate website recorded; exact locator export and reuse terms still need capture."
+"Nayara Energy","https://www.nayaraenergy.com/","","","official_retail_network","no","","","Official corporate website recorded; exact locator export and reuse terms still need capture."
+"Jio-bp","https://www.jiobp.com/","","","official_retail_network","no","","","Official corporate website recorded; exact locator export and reuse terms still need capture."
+"Shell India","https://www.shell.in/","","","official_retail_network","no","","","Official corporate website recorded; exact locator export and reuse terms still need capture."
+"Other active retail fuel marketers","https://ppac.gov.in/","","","regulatory_completeness_check","no","","","Use PPAC/MoPNG and regulator references to identify all additional active retail marketers; this is a discovery row, not a station source."
