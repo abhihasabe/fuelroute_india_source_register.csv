@@ -94,6 +94,7 @@ def main():
         coords=sum(valid_coord(r.get("lat"),r.get("lon",r.get("lng"))) for r in rows)
         report["datasets"][filename]={"records":len(rows),"missing_columns":missing,
           "valid_india_coordinates":coords,"invalid_or_missing_coordinates":len(rows)-coords,
+          "blank_station_names":sum(not (r.get("name") or "").strip() for r in rows),
           "coverage":state_cov}
         if filename in ("petrol_stations.csv","diesel_stations.csv"):
             decl=next((k for k in headers if k.endswith("_declaration")),None)
@@ -116,6 +117,8 @@ def main():
         source_counts=Counter(r.get("source","[blank]") for r in cng)
         report["datasets"]["cng_stations.json"]={"records":len(cng),"coverage":cov,
           "source_counts":dict(source_counts),"generic_or_blank_names_row_numbers":bad_names,
+          "blank_station_names":sum(not str(r.get("name") or "").strip() for r in cng),
+          "invalid_or_missing_india_coordinates":len(bad_coords),
           "invalid_or_missing_india_coordinates_row_numbers":bad_coords,
           "near_duplicate_candidates_30m":geo_duplicates(cng,"latitude","longitude")}
         report["issues"].append("CNG source labels and inferred records require upstream/source-level verification; automated checks cannot prove a station dispenses CNG.")
