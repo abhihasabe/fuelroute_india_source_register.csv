@@ -1,6 +1,6 @@
 # FuelRoute India production-readiness gate
 
-**Result: BLOCKED — 3/8 criteria passed.**
+**Result: BLOCKED — 4/10 criteria passed.**
 
 | Criterion | Status | Evidence |
 |---|---|---|
@@ -11,6 +11,8 @@
 | EV operators and connector inventories reconciled | **FAIL** | 235 operator labels in snapshot; 235 tracked in register; 0 with archived station-level exports; blank connector rows: 15713 |
 | Petrol and diesel OMC outlet reconciliation | **FAIL** | 7 OMC/discovery rows tracked; 0 with archived official station-level exports; petrol/diesel snapshots remain third-party source extracts |
 | Missing stations verified against primary sources | **FAIL** | 0 CNG records currently evidenced as verified actual CNG dispensers by the automated audit; review queues are not verification |
+| Full station names and valid coordinates retained | **PARTIAL** | Missing/invalid coordinate records across four datasets: 2936; blank names in CSV datasets: 175; generic/weak CNG names: 124 |
+| Source attribution and licence metadata preserved | **PASS** | Dataset source URLs/licences: present for all three upstream datasets; LGD attribution: present; per-station evidence remains subject to source reconciliation |
 | Automated schema/data audit | **PASS** | reports/data_audit.json exists with no validation errors |
 
 ## Required action
@@ -20,6 +22,7 @@
 - **EV operators and connector inventories reconciled:** For every operator label, confirm the operator identity, capture an official station/connector feed with retrieval date and licence terms, reconcile station IDs and connector counts, and resolve blank connector records.
 - **Petrol and diesel OMC outlet reconciliation:** Capture official IOCL, BPCL, HPCL and all other active retail-network locator exports, document licence terms, and reconcile outlet IDs, names, coordinates and fuel declarations.
 - **Missing stations verified against primary sources:** Complete primary-source review and retain evidence per station. Do not add speculative records or interpret zero-match districts as station-free.
+- **Full station names and valid coordinates retained:** Resolve missing/out-of-India coordinates and weak or blank station names from source evidence; retain original names and never fill by guesswork.
 
 ## Safety
 

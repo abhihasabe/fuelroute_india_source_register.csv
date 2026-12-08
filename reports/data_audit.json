@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:27:40.126811+00:00",
+  "generated_at": "2026-12-08T17:29:51.813933+00:00",
   "expected_geographies": {
     "states": 28,
     "union_territories": 8,
@@ -11,6 +11,7 @@
       "missing_columns": [],
       "valid_india_coordinates": 86485,
       "invalid_or_missing_coordinates": 1468,
+      "blank_station_names": 0,
       "coverage": {
         "states_present": [
           "Andaman and Nicobar Islands",
@@ -2940,6 +2941,7 @@
       "missing_columns": [],
       "valid_india_coordinates": 86485,
       "invalid_or_missing_coordinates": 1468,
+      "blank_station_names": 0,
       "coverage": {
         "states_present": [
           "Andaman and Nicobar Islands",
@@ -5869,6 +5871,7 @@
       "missing_columns": [],
       "valid_india_coordinates": 30601,
       "invalid_or_missing_coordinates": 0,
+      "blank_station_names": 175,
       "coverage": {
         "states_present": [
           "Andaman and Nicobar Islands",
@@ -7920,6 +7923,8 @@
         1430,
         1431
       ],
+      "blank_station_names": 0,
+      "invalid_or_missing_india_coordinates": 0,
       "invalid_or_missing_india_coordinates_row_numbers": [],
       "near_duplicate_candidates_30m": []
     }

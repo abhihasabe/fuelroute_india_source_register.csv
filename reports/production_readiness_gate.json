@@ -1,7 +1,7 @@
 {
   "purpose": "Release gate; a successful script run does not certify station completeness.",
-  "criteria_passed": 3,
-  "criteria_total": 8,
+  "criteria_passed": 4,
+  "criteria_total": 10,
   "production_ready": false,
   "gates": [
     {
@@ -45,6 +45,18 @@
       "status": "FAIL",
       "evidence": "0 CNG records currently evidenced as verified actual CNG dispensers by the automated audit; review queues are not verification",
       "blocker": "Complete primary-source review and retain evidence per station. Do not add speculative records or interpret zero-match districts as station-free."
+    },
+    {
+      "criterion": "Full station names and valid coordinates retained",
+      "status": "PARTIAL",
+      "evidence": "Missing/invalid coordinate records across four datasets: 2936; blank names in CSV datasets: 175; generic/weak CNG names: 124",
+      "blocker": "Resolve missing/out-of-India coordinates and weak or blank station names from source evidence; retain original names and never fill by guesswork."
+    },
+    {
+      "criterion": "Source attribution and licence metadata preserved",
+      "status": "PASS",
+      "evidence": "Dataset source URLs/licences: present for all three upstream datasets; LGD attribution: present; per-station evidence remains subject to source reconciliation",
+      "blocker": "Preserve upstream source URL, licence, attribution and any share-alike obligations in redistributed datasets and generated derivatives."
     },
     {
       "criterion": "Automated schema/data audit",
