@@ -107,7 +107,7 @@ def main():
     }
     output = ROOT / args.report
     output.parent.mkdir(parents=True, exist_ok=True)
-    output.write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\\n", encoding="utf-8")
+    output.write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(json.dumps({k: v for k, v in report.items() if k != "issues"}, indent=2))
     print(f"Detailed report: {output}")
     return 1 if issues else 0
