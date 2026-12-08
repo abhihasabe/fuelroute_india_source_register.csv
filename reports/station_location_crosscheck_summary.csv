@@ -1,0 +1,5 @@
+dataset,records,state_exact_match,district_supplied,district_exact_match,place_supplied,place_exact_match,review_queue_rows,interpretation
+cng,1499,1493,2,2,823,434,1497,Exact administrative-name comparison only; unmatched city names may be legitimate localities not represented as LGD ULB/subdistrict/village names.
+ev,30601,30509,30362,24266,21393,15973,17079,Exact administrative-name comparison only; unmatched city names may be legitimate localities not represented as LGD ULB/subdistrict/village names.
+petrol,87953,86885,84705,67186,0,0,87953,Exact administrative-name comparison only; unmatched city names may be legitimate localities not represented as LGD ULB/subdistrict/village names.
+diesel,87953,86885,84705,67186,0,0,87953,Exact administrative-name comparison only; unmatched city names may be legitimate localities not represented as LGD ULB/subdistrict/village names.

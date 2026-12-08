@@ -1,0 +1,17 @@
+{
+  "states_in_directory": 36,
+  "expected_state_ut_names": 36,
+  "districts": 784,
+  "subdistricts": 7092,
+  "urban_local_bodies": 5050,
+  "villages": 676743,
+  "village_snapshot_generated_at": "2026-05-25T10:12:47.864334+00:00",
+  "station_records_crosschecked": 208006,
+  "station_records_in_review_queue": 194482,
+  "files": [
+    "data/admin/villages.csv.gz",
+    "reports/india_admin_coverage_by_state.csv",
+    "reports/station_location_crosscheck_summary.csv",
+    "reports/station_location_review_queue.csv.gz"
+  ]
+}

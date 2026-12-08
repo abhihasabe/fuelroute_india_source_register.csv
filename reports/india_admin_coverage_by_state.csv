@@ -1,0 +1,38 @@
+state_code,state_name,state_type,district_count,subdistrict_count,urban_local_body_count,village_count,state_directory_match
+35,Andaman And Nicobar Islands,U,3,9,1,559,matched
+28,Andhra Pradesh,S,28,688,124,17957,matched
+12,Arunachal Pradesh,S,27,209,35,5491,matched
+18,Assam,S,35,161,115,28910,matched
+10,Bihar,S,38,537,264,48927,matched
+4,Chandigarh,U,1,1,1,0,matched
+22,Chhattisgarh,S,33,252,194,20665,matched
+7,Delhi,U,13,39,4,353,matched
+30,Goa,S,3,12,14,429,matched
+24,Gujarat,S,34,306,170,19105,matched
+6,Haryana,S,23,143,87,7090,matched
+2,Himachal Pradesh,S,12,193,76,21593,matched
+1,Jammu And Kashmir,U,20,208,78,6857,matched
+20,Jharkhand,S,24,264,49,32737,matched
+29,Karnataka,S,31,240,330,30771,matched
+32,Kerala,S,14,78,93,1666,matched
+37,Ladakh,U,2,15,2,248,matched
+31,Lakshadweep,U,1,10,0,27,matched
+23,Madhya Pradesh,S,55,445,413,57497,matched
+27,Maharashtra,S,36,358,422,44812,matched
+14,Manipur,S,16,65,27,3850,matched
+17,Meghalaya,S,12,56,11,7203,matched
+15,Mizoram,S,11,28,23,887,matched
+13,Nagaland,S,17,120,39,1554,matched
+21,Odisha,S,30,317,143,51800,matched
+34,Puducherry,U,2,8,5,129,matched
+3,Punjab,S,23,97,166,13014,matched
+8,Rajasthan,S,41,425,309,52516,matched
+11,Sikkim,S,6,19,9,485,matched
+33,Tamil Nadu,S,38,317,650,18681,matched
+36,Telangana,S,33,621,161,11308,matched
+38,The Dadra And Nagar Haveli And Daman And Diu,U,3,3,3,101,matched
+16,Tripura,S,8,23,27,898,matched
+9,Uttar Pradesh,S,75,350,770,110274,matched
+5,Uttarakhand,S,13,129,107,17343,matched
+19,West Bengal,S,23,346,128,41006,matched
+,Dadra and Nagar Haveli and Daman and Diu,,0,0,0,0,missing_from_state_master
