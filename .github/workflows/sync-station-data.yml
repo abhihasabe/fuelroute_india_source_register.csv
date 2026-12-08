@@ -6,6 +6,7 @@ on:
     paths:
       - ".github/workflows/sync-station-data.yml"
       - "scripts/build_station_datasets.py"
+      - "scripts/import_cng_declared_outlets.py"
 
 permissions:
   contents: write
@@ -24,6 +25,8 @@ jobs:
           curl -fL --retry 3 "https://raw.githubusercontent.com/bertythomas/india-fuel-stations/main/data/fuel_outlets_india.csv.gz" -o data/raw/fuel_outlets_india.csv.gz
           curl -fL --retry 3 "https://raw.githubusercontent.com/reclaimchennai/india-ev-charging-dataset/main/data/charging_stations.csv" -o data/ev_charging_stations.csv
           curl -fL --retry 3 "https://raw.githubusercontent.com/bash1401/cng-route-planner-india-data/main/dataset/stations.json" -o data/cng_stations.json
+      - name: Import additional CNG outlets explicitly declaring CNG
+        run: python scripts/import_cng_declared_outlets.py
       - name: Build petrol and diesel extracts
         run: python scripts/build_station_datasets.py
       - name: Commit datasets
