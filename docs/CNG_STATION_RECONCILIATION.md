@@ -96,3 +96,14 @@ Source URLs:
 A polite public-HTML extractor is provided at `scripts/extract_cng_web_sources.py`. It checks robots.txt, uses a descriptive user-agent and delay, limits pages, does not access private APIs/authenticated app traffic, and emits observations only when structured data is parseable. Review each site's terms and obtain permission for bulk reuse. The script is an initial framework: site-specific selectors/HTML parsing must be added after permitted source access; it does not claim to have downloaded the advertised national totals.
 
 Do not treat any third-party "active" label or community queue report as confirmed operational status. Preserve raw observations and source URLs; independently validate station identity, coordinates and CNG product before production import.
+
+
+### Extracted public-page candidate batches (9 Dec 2026)
+
+- `data/cng_source_observations_cngwala_pune.csv`: 68 observations transcribed from the CNGWALA Pune city page.
+- `data/cng_source_observations_cngbunk_mumbai_pune.csv`: 25 observations transcribed from the Mumbai–Pune corridor station list embedded in a CNGbunk station detail page.
+- Combined: 93 source observations in two separate raw-evidence files. These have intentionally not been merged into `data/cng_stations.json`, because they lack independent identity/coordinate verification and may overlap the existing 1,558 records.
+
+CNGbunk's homepage advertises 14,594 records, while its individual detail page footer also describes 480+ verified bunks and says 14,000+ are verified. This presentation is internally ambiguous; do not treat either figure as a verified national station count without clarification from the publisher. The 25 corridor rows are only the route-list entries visible on the inspected page, not a full export.
+
+The extraction framework is committed but has not been run against the live websites from CI in this change. Its crawl must first pass robots.txt and publisher terms checks; any source that disallows automated collection is skipped. The 93 rows above were manually transcribed from public page text and retain the exact page URL as provenance.
