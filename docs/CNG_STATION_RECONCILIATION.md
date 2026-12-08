@@ -163,3 +163,29 @@ Mapping decisions:
 - All State/UT units without a distinct CNGRadar directory entry have blank count fields and `not_represented_not_zero` status. Blank does not mean zero CNG stations.
 
 The matrix is a name/code coverage reconciliation, not a confirmation that the aggregator's geography is correct. Numeric codes and names should be refreshed against the current LGD export before downstream production joins. No aggregate observations were added to `data/cng_stations.json`; the 1,558-row candidate register is unchanged.
+
+
+### CNGRadar city coverage — first four high-count states (9 Dec 2026)
+
+Added `data/cng_source_city_coverage_cngradar_top4_states.csv` with all city/area labels displayed on the CNGRadar state pages for the four largest advertised state totals:
+
+| Source state page | Displayed labels | Sum of displayed counts | Page headline |
+|---|---:|---:|---:|
+| Gujarat | 147 | 1,203 | 1,203 |
+| Uttar Pradesh | 131 | 1,122 | 1,122 |
+| Haryana | 50 | 952 | 952 |
+| Karnataka | 79 | 471 | 471 |
+| **Total** | **407** | **3,748** | **3,748** |
+
+The count sums reconcile exactly to each page's own headline. This is only an internal arithmetic check of CNGRadar's published aggregates, not independent verification of station existence or uniqueness. Every row remains `city_aggregate_not_station_rows`, `source_claim_unverified`, and `not_reconciled_to_lgd`; source labels are preserved verbatim and no city counts have been added to `data/cng_stations.json`.
+
+Source pages:
+- Gujarat: https://www.cngradar.in/state/gujarat
+- Uttar Pradesh: https://www.cngradar.in/state/uttar-pradesh
+- Haryana: https://www.cngradar.in/state/haryana
+- Karnataka: https://www.cngradar.in/state/karnataka
+- Methodology: https://cngradar.in/methodology
+
+Administrative warning: these pages mix district names, municipal places, towns, industrial areas and wider localities. They also contain apparent cross-boundary or ambiguous labels: Haryana's page includes `New Delhi` (414) and `Bhiwadi`; Gujarat's page includes `Dungarpur`; Uttar Pradesh's page includes `Udham Singh Nagar`; Karnataka's page includes several industrial-area/locality labels. These must remain source labels until each station is geospatially resolved against authoritative LGD boundaries. Do not assign the whole city aggregate to the named state/district simply because it appears on that state page.
+
+This first batch prioritizes the four largest source-page totals. It is not the complete national city coverage index: the other CNGRadar state pages still need extraction. Next, acquire station-detail pages from the largest cities and compare their candidate locations with official CGD operator locators.
