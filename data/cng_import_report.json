@@ -1,11 +1,14 @@
 {
-  "generated_at": "2026-12-08T20:43:09.780698+00:00",
+  "generated_at": "2026-12-08T20:57:53.985398+00:00",
   "source_index": "https://raw.githubusercontent.com/ForceGT/india-fuel-pumps/main/dataset/index.json",
   "source_generated_at": "2026-12-08T15:40:36.639Z",
   "source_total_outlets": 104465,
   "source_shards": 197,
   "shards_failed": [],
-  "cng_declared_records": 65,
+  "cng_declared_records_in_source": 65,
+  "new_records_added": 61,
+  "duplicate_source_matches": 4,
+  "national_file_records": 1558,
   "verification_status": "source_declared_unverified",
-  "note": "Only outlets whose source products array explicitly lists CNG are included. Not a PNGRB-verified census or live availability feed."
+  "note": "Single national CNG file. Dataset record count is not a PNGRB-verified census or live availability feed."
 }
