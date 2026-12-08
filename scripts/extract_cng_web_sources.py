@@ -29,18 +29,21 @@ SEEDS = {
 class Page(HTMLParser):
     def __init__(self):
         super().__init__()
-        self.links=[]; self.text=[]; self.raw=[]
+        self.links=[]; self.text=[]; self.raw=[]; self.in_h1=False; self.h1=[]
         self._href=None; self._anchor_text=[]
     def handle_starttag(self, tag, attrs):
         attrs=dict(attrs)
+        if tag=="h1": self.in_h1=True
         if tag=="a" and attrs.get("href"):
             self._href=attrs["href"]; self._anchor_text=[]
     def handle_data(self, data):
         s=" ".join(data.split())
         if s:
             self.text.append(s)
+            if self.in_h1: self.h1.append(s)
             if self._href is not None: self._anchor_text.append(s)
     def handle_endtag(self, tag):
+        if tag=="h1": self.in_h1=False
         if tag=="a" and self._href is not None:
             self.links.append((self._href," ".join(self._anchor_text)))
             self._href=None; self._anchor_text=[]
@@ -82,10 +85,7 @@ def parse_observation(url, source, parser):
 
     name=""
     # H1 is first substantive title; strip status emoji/marketing suffix later.
-    name=parser.text[0] if parser.text else ""
-    for item in parser.text:
-        if len(item)>5 and ("CNG" in item.upper() or "STATION" in item.upper()):
-            name=item; break
+    name=" ".join(parser.h1).strip() or (parser.text[0] if parser.text else "")
     name=re.sub(r"^[^A-Za-z0-9]+","",name)
     name=re.sub(r"\s*[—–-]\s*(Live Queue|Live Map|Live Status|Live Queue & Price).*$","",name,flags=re.I)
 
