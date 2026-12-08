@@ -101,7 +101,31 @@ def main():
         f"{verified} CNG records currently evidenced as verified actual CNG dispensers by the automated audit; review queues are not verification",
         "Complete primary-source review and retain evidence per station. Do not add speculative records or interpret zero-match districts as station-free."))
 
-    audit_ok = data_audit_path.exists() and not read_json(data_audit_path).get("errors", [])
+    audit_data = read_json(data_audit_path) if data_audit_path.exists() else {}
+    datasets = audit_data.get("datasets", {})
+    coordinate_gaps = sum(v.get("invalid_or_missing_coordinates", v.get("invalid_or_missing_india_coordinates", 0))
+                          for k, v in datasets.items() if k in ("petrol_stations.csv", "diesel_stations.csv", "ev_charging_stations.csv", "cng_stations.json"))
+    blank_names = sum(v.get("blank_station_names", 0) for v in datasets.values())
+    generic_cng_names = len(datasets.get("cng_stations.json", {}).get("generic_or_blank_names_row_numbers", []))
+    name_coordinate_complete = coordinate_gaps == 0 and blank_names == 0 and generic_cng_names == 0
+    results.append(gate("Full station names and valid coordinates retained",
+        "PASS" if name_coordinate_complete else "PARTIAL",
+        f"Missing/invalid coordinate records across four datasets: {coordinate_gaps}; blank names in CSV datasets: {blank_names}; generic/weak CNG names: {generic_cng_names}",
+        "Resolve missing/out-of-India coordinates and weak or blank station names from source evidence; retain original names and never fill by guesswork."))
+
+    manifest_path = DATA / "manifest.json"
+    manifest = read_json(manifest_path) if manifest_path.exists() else {}
+    source_meta = manifest.get("sources", {})
+    source_keys = {"petrol_diesel": ("url", "license"), "cng": ("url", "license"), "ev_charging": ("url", "license")}
+    manifest_complete = all(all(source_meta.get(k, {}).get(field) for field in fields)
+                            for k, fields in source_keys.items())
+    admin_attribution = metadata.get("attribution_required") or metadata.get("administrative_standard")
+    results.append(gate("Source attribution and licence metadata preserved",
+        "PASS" if manifest_complete and admin_attribution else "FAIL",
+        f"Dataset source URLs/licences: {'present for all three upstream datasets' if manifest_complete else 'incomplete'}; LGD attribution: {'present' if admin_attribution else 'missing'}; per-station evidence remains subject to source reconciliation",
+        "Preserve upstream source URL, licence, attribution and any share-alike obligations in redistributed datasets and generated derivatives."))
+
+    audit_ok = data_audit_path.exists() and not audit_data.get("errors", [])
     results.append(gate("Automated schema/data audit",
         "PASS" if audit_ok else "FAIL",
         "reports/data_audit.json " + ("exists with no validation errors" if audit_ok else "missing or contains validation errors"),
