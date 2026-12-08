@@ -141,6 +141,77 @@ def main():
             if not manifest.get("sources",{}).get(k,{}).get("url"): errors.append(f"manifest.json missing source URL: {k}")
             if not manifest.get("sources",{}).get(k,{}).get("license"): errors.append(f"manifest.json missing licence: {k}")
     else: errors.append("Missing data/manifest.json")
+    # Build a review queue for every CNG record. A source label alone is not proof
+    # that a physical site currently dispenses CNG; keep all source records intact.
+    if cngp.exists():
+        queue_path = OUT / "cng_verification_queue.csv"
+        cng_rows = json.loads(cngp.read_text(encoding="utf-8-sig"))
+        fields = ["id","name","source","state","district","city","latitude","longitude",
+                  "verification_status","priority","review_reason","missing_evidence"]
+        with queue_path.open("w", encoding="utf-8-sig", newline="") as qf:
+            writer = csv.DictWriter(qf, fieldnames=fields)
+            writer.writeheader()
+            source_counter = Counter()
+            priority_counter = Counter()
+            for r in cng_rows:
+                name = str(r.get("name") or "").strip()
+                source = str(r.get("source") or "").strip()
+                low_name = name.casefold()
+                reasons = []
+                missing = []
+                if source == "cgd_inferred":
+                    reasons.append("CNG inferred from CGD/geographic context; dispensing site not proven")
+                elif source in ("osm", "osm_allstations", "nominatim_grid"):
+                    reasons.append("Map/geocoding source label is not independent proof of CNG dispensing")
+                elif source in ("all_india_fuel", "gail_pdf", "mngl", "igl_mgl", "cngwala", "wikidata"):
+                    reasons.append("Upstream record requires source-document/operator cross-check")
+                else:
+                    reasons.append("Unknown or blank source label")
+                if low_name in GENERIC or len(name) < 4:
+                    reasons.append("Generic or weak station name")
+                if not any(token in low_name for token in ("cng", "gas", "compressed natural")):
+                    reasons.append("Station name does not explicitly identify CNG")
+                if not r.get("district"):
+                    missing.append("district")
+                if not r.get("city"):
+                    missing.append("city/locality")
+                if not r.get("source_url"):
+                    missing.append("direct source URL/document reference")
+                if not r.get("operator"):
+                    missing.append("CNG distribution/operator identity")
+                if not r.get("source_id"):
+                    missing.append("stable upstream source ID")
+                if not valid_coord(r.get("latitude"), r.get("longitude")):
+                    reasons.append("Invalid or out-of-India coordinates")
+                priority = "high" if source == "cgd_inferred" or low_name in GENERIC else "normal"
+                source_counter[source or "[blank]"] += 1
+                priority_counter[priority] += 1
+                writer.writerow({
+                    "id": r.get("id",""), "name": name, "source": source,
+                    "state": r.get("state",""), "district": r.get("district",""),
+                    "city": r.get("city",""), "latitude": r.get("latitude",""),
+                    "longitude": r.get("longitude",""),
+                    "verification_status": "unverified_pending_primary_evidence",
+                    "priority": priority, "review_reason": "; ".join(reasons),
+                    "missing_evidence": "; ".join(missing)
+                })
+        report["cng_verification"] = {
+            "records_queued": len(cng_rows),
+            "verified_as_actual_cng_dispensers": 0,
+            "status": "not_verified_by_available_dataset",
+            "priority_counts": dict(priority_counter),
+            "source_counts": dict(source_counter),
+            "required_evidence": [
+                "operator or CGD company station locator / official station list",
+                "direct station page, official PDF, or dated operator confirmation",
+                "stable source ID and source URL",
+                "coordinates and state/district/locality corroboration"
+            ],
+            "queue_file": "reports/cng_verification_queue.csv",
+            "note": "No record is marked verified solely from its source label or station name."
+        }
+    else:
+        errors.append("Cannot create CNG verification queue: data/cng_stations.json missing")
     report["errors"]=errors
     (OUT/"data_audit.json").write_text(json.dumps(report,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
     lines=["# FuelRoute India automated data audit","",f"Generated: {report['generated_at']}","",
