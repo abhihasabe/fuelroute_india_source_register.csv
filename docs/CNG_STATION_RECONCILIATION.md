@@ -189,3 +189,20 @@ Source pages:
 Administrative warning: these pages mix district names, municipal places, towns, industrial areas and wider localities. They also contain apparent cross-boundary or ambiguous labels: Haryana's page includes `New Delhi` (414) and `Bhiwadi`; Gujarat's page includes `Dungarpur`; Uttar Pradesh's page includes `Udham Singh Nagar`; Karnataka's page includes several industrial-area/locality labels. These must remain source labels until each station is geospatially resolved against authoritative LGD boundaries. Do not assign the whole city aggregate to the named state/district simply because it appears on that state page.
 
 This first batch prioritizes the four largest source-page totals. It is not the complete national city coverage index: the other CNGRadar state pages still need extraction. Next, acquire station-detail pages from the largest cities and compare their candidate locations with official CGD operator locators.
+
+
+## Additional CNGRadar city aggregate coverage — next four states
+
+Captured the published city/area labels from the CNGRadar state pages for Rajasthan, Tamil Nadu, Madhya Pradesh and Punjab in `data/cng_source_city_coverage_cngradar_next4_states.csv`.
+
+| Source state page | Published labels | Advertised locations |
+|---|---:|---:|
+| Rajasthan | 40 | 376 |
+| Tamil Nadu | 63 | 363 |
+| Madhya Pradesh | 42 | 305 |
+| Punjab | 45 | 302 |
+| **Total** | **190** | **1,346** |
+
+Each state's sum of city/area counts matches the page headline at capture time. These are publisher aggregates, not station-level records or independently verified counts. All rows remain `city_aggregate_not_station_rows`, `source_claim_unverified` and `not_reconciled_to_lgd`; none are merged into `data/cng_stations.json`. Source labels such as industrial areas, localities and urban names are retained verbatim and must not be assumed to be LGD districts or municipalities. Recheck the live source before using these values operationally.
+
+Sources: [Rajasthan](https://www.cngradar.in/state/rajasthan), [Tamil Nadu](https://www.cngradar.in/state/tamil-nadu), [Madhya Pradesh](https://www.cngradar.in/state/madhya-pradesh), [Punjab](https://www.cngradar.in/state/punjab), [CNGRadar methodology](https://cngradar.in/methodology).
