@@ -75,16 +75,23 @@ def main():
     ev_register = DATA / "ev_operator_source_register.csv"
     ev_audit = read_json(data_audit_path).get("datasets", {}).get("ev_charging_stations.csv", {}) if data_audit_path.exists() else {}
     ev_operators = ev_audit.get("operators", {})
+    ev_rows = read_csv(ev_register) if ev_register.exists() else []
+    ev_labels = {r.get("operator_label", "") for r in ev_rows}
+    ev_captured = sum(1 for r in ev_rows if r.get("capture_status") == "captured" and r.get("station_level_export_url"))
+    ev_register_complete = set(ev_operators).issubset(ev_labels) and ev_captured == len(ev_operators) and len(ev_rows) >= len(ev_operators)
     results.append(gate("EV operators and connector inventories reconciled",
-        "PASS" if ev_register.exists() and ev_operators else "FAIL",
-        f"{len(ev_operators)} operator labels in current EV snapshot; operator source register {'present' if ev_register.exists() else 'missing'}; blank connector rows: {ev_audit.get('blank_connectors', 'not audited')}",
-        "Create and populate an operator-by-operator primary-source register, archive station/connector feeds and reconcile each site and connector. A list of operator labels is not source reconciliation."))
+        "PASS" if ev_register_complete and ev_audit.get("blank_connectors", 1) == 0 else "FAIL",
+        f"{len(ev_operators)} operator labels in snapshot; {len(ev_rows)} tracked in register; {ev_captured} with archived station-level exports; blank connector rows: {ev_audit.get('blank_connectors', 'not audited')}",
+        "For every operator label, confirm the operator identity, capture an official station/connector feed with retrieval date and licence terms, reconcile station IDs and connector counts, and resolve blank connector records."))
 
     omc_register = DATA / "oil_marketing_company_source_register.csv"
+    omc_rows = read_csv(omc_register) if omc_register.exists() else []
+    omc_captured = sum(1 for r in omc_rows if r.get("station_list_captured", "").lower() == "yes" and r.get("station_level_export_url"))
+    omc_complete = bool(omc_rows) and omc_captured == len(omc_rows)
     results.append(gate("Petrol and diesel OMC outlet reconciliation",
-        "PASS" if omc_register.exists() else "FAIL",
-        f"OMC primary-source register {'present' if omc_register.exists() else 'missing'}; petrol/diesel snapshots are third-party source extracts",
-        "Capture official IOCL, BPCL, HPCL and other active retail-network locator exports and reconcile outlet IDs, names, coordinates and fuel declarations."))
+        "PASS" if omc_complete else "FAIL",
+        f"{len(omc_rows)} OMC/discovery rows tracked; {omc_captured} with archived official station-level exports; petrol/diesel snapshots remain third-party source extracts",
+        "Capture official IOCL, BPCL, HPCL and all other active retail-network locator exports, document licence terms, and reconcile outlet IDs, names, coordinates and fuel declarations."))
 
     verified = 0
     cng_verification = read_json(data_audit_path).get("cng_verification", {}) if data_audit_path.exists() else {}
