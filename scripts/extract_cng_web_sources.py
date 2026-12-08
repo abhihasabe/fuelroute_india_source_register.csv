@@ -118,8 +118,8 @@ def relevant_link(source, url):
     if source=="cngwala":
         return path.startswith(("/city/","/station/"))
     if source=="cngbunk":
-        return "/station/" in path or "/city/" in path or "/state/" in path
-    return path.startswith(("/city/","/state/","/network/")) or "/station/" in path
+        return "/station/" in path or path.startswith(("/city/","/cities","/state/","/states"))
+    return path.startswith(("/city/","/state/","/states","/network/","/networks")) or "/station/" in path
 
 def main():
     ap=argparse.ArgumentParser()
