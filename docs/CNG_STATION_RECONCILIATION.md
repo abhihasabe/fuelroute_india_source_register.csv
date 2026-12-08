@@ -74,3 +74,25 @@ Priority acquisition groups:
 3. PSU/consortium and smaller authorized CGD entities: capture each authorized GA and its entity from PNGRB's latest register, then request station lists where no public locator exists.
 
 For each source, preserve raw source snapshots and extraction metadata. Report discovered candidates separately from independently verified stations.
+
+
+## Third-party public CNG sources reviewed (9 Dec 2026)
+
+The following public sources were inspected. Their advertised totals are source claims, not additive station counts:
+
+- Nawgati / CNG Eco Connect Google Play listing: claims 4,000+ CNG stations and route discovery. Treat as a data-partnership lead; do not reverse-engineer authenticated app endpoints. Contact the publisher for a licensed export/API.
+- CNGWALA: advertises 7,000+ stations and publishes city pages and station detail pages. A public Pune city page lists 68 candidate station rows with names and addresses. A 68-row transcription is stored separately in `data/cng_source_observations_cngwala_pune.csv`; these are candidate observations, not verified additions to the production register. The page count includes nearby towns/places and should not be interpreted as Pune municipal limits.
+- CNGbunk: homepage advertises 14,594 records and renders station names, addresses, network labels and detail/map links. This count is a source claim; request permission/export terms before bulk ingestion.
+- CNGRadar: advertises 7,294 locations across 1,021+ cities and 56 networks. Its methodology explicitly calls locations indicative and describes ~55 m duplicate merging. Use as a comparison/candidate source; seek permission before bulk copying its database.
+
+Source URLs:
+- https://play.google.com/store/apps/details?id=in.cng.ecoconnect&hl=en_IN
+- https://www.cngwala.com/
+- https://www.cngwala.com/city/pune
+- https://cngbunk.com/
+- https://cngradar.in/
+- https://cngradar.in/methodology
+
+A polite public-HTML extractor is provided at `scripts/extract_cng_web_sources.py`. It checks robots.txt, uses a descriptive user-agent and delay, limits pages, does not access private APIs/authenticated app traffic, and emits observations only when structured data is parseable. Review each site's terms and obtain permission for bulk reuse. The script is an initial framework: site-specific selectors/HTML parsing must be added after permitted source access; it does not claim to have downloaded the advertised national totals.
+
+Do not treat any third-party "active" label or community queue report as confirmed operational status. Preserve raw observations and source URLs; independently validate station identity, coordinates and CNG product before production import.
