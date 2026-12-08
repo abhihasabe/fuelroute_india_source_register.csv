@@ -8,10 +8,12 @@ on:
     paths:
       - ".github/workflows/sync-india-location-master.yml"
       - "scripts/build_india_location_crosscheck.py"
-      - "data/admin/states.json"
-      - "data/admin/districts.json"
-      - "data/admin/subdistricts.json"
-      - "data/admin/urban_local_bodies.json"
+      - "data/admin/**"
+      - "data/cng_stations.json"
+      - "data/ev_charging_stations.csv"
+      - "data/petrol_stations.csv"
+      - "data/diesel_stations.csv"
+      - "data/manifest.json"
 
 permissions:
   contents: write
@@ -33,5 +35,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/admin reports/
-          git diff --cached --quiet || git commit -m "Add India LGD village master and station location cross-check"
+          git diff --cached --quiet || git commit -m "Refresh India LGD geography and nationwide station location audit"
           git push
