@@ -1,0 +1,35 @@
+name: Sync India station datasets
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/sync-station-data.yml"
+      - "scripts/build_station_datasets.py"
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download source datasets
+        run: |
+          mkdir -p data/raw
+          curl -fL --retry 3 "https://raw.githubusercontent.com/bertythomas/india-fuel-stations/main/data/fuel_outlets_india.csv.gz" -o data/raw/fuel_outlets_india.csv.gz
+          curl -fL --retry 3 "https://raw.githubusercontent.com/reclaimchennai/india-ev-charging-dataset/main/data/charging_stations.csv" -o data/ev_charging_stations.csv
+          curl -fL --retry 3 "https://raw.githubusercontent.com/bash1401/cng-route-planner-india-data/main/dataset/stations.json" -o data/cng_stations.json
+      - name: Build petrol and diesel extracts
+        run: python scripts/build_station_datasets.py
+      - name: Commit datasets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "Add India petrol, diesel, CNG and EV station datasets"
+          git push
