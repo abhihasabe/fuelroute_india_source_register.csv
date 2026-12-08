@@ -1,0 +1,53 @@
+name: Validate station datasets
+
+on:
+  push:
+    paths:
+      - "data/**"
+      - "scripts/audit_station_data.py"
+      - ".github/workflows/validate-station-data.yml"
+  pull_request:
+    paths:
+      - "data/**"
+      - "scripts/audit_station_data.py"
+      - ".github/workflows/validate-station-data.yml"
+  workflow_dispatch:
+  schedule:
+    - cron: "17 2 * * 1"
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run dataset audit
+        id: audit
+        run: |
+          set +e
+          python scripts/audit_station_data.py | tee audit-output.txt
+          status=${PIPESTATUS[0]}
+          echo "status=$status" >> "$GITHUB_OUTPUT"
+          exit "$status"
+      - name: Publish audit summary
+        if: always()
+        run: |
+          if [ -f reports/data_audit.md ]; then
+            cat reports/data_audit.md >> "$GITHUB_STEP_SUMMARY"
+          else
+            cat audit-output.txt >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || true
+          fi
+      - name: Upload audit reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: fuelroute-data-audit
+          path: reports/
+          if-no-files-found: warn
