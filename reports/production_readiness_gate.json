@@ -19,8 +19,8 @@
     {
       "criterion": "Village/subdistrict/district master version consistency",
       "status": "PARTIAL",
-      "evidence": "Village snapshot metadata: 35 states, 781 districts, 7073 subdistricts; current district master: 784",
-      "blocker": "Reconcile village-export codes against the current LGD state/district/subdistrict masters; document retired, split and zero-village administrative units."
+      "evidence": "Village snapshot metadata: 35 states, 781 districts, 7073 subdistricts; current LGD masters: 36 states, 784 districts, 7092 subdistricts",
+      "blocker": "Reconcile village-export state, district and subdistrict codes against current LGD masters; document additions, retirements, splits, merges and zero-village administrative units."
     },
     {
       "criterion": "CNG CGD operators individually reconciled",
