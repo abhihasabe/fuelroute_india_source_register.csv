@@ -114,3 +114,10 @@ The extraction framework is committed but has not been run against the live webs
 Added `data/cng_source_city_coverage_cngradar_top24.csv` with 24 city-page aggregate observations from CNGRadar's national landing page. The advertised counts sum to 2183 across these 24 named city pages, but this is a page-coverage subtotal, not a count of unique stations: city boundaries may overlap (for example Mumbai/Navi Mumbai), city labels may include wider regions, and the source describes locations as indicative. Do not add this subtotal to the station inventory or compare it directly to PNGRB's GA/state aggregate.
 
 The CSV preserves each city's own source page URL and marks every row `city_aggregate_not_station_rows` / `source_claim_unverified`. It is useful for prioritizing detailed city-page extraction and gap checks only.
+
+
+### CNGRadar Pune station-detail observations
+
+Added `data/cng_source_observations_cngradar_pune_first10.csv` containing 10 individually opened public station detail pages. The observations include published station/host-pump name, address, Torrent Gas network label, host fuel brand, indicative price, coordinates, and the exact source detail URL.
+
+These 10 are a sample from the 145 entries advertised on CNGRadar's Pune city page, not a complete Pune export. The city page includes outlying settlements such as Manchar, Narayangaon, Bhigwan, Bhor, Khalad, Dalaj and Pabal under its Pune label. Keep the source city label separate from independently resolved administrative city/district. All rows remain candidate_unverified and unknown availability; coordinates and prices are source-indicative, not operator-confirmed.
