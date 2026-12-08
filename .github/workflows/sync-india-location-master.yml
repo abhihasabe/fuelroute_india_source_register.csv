@@ -8,6 +8,7 @@ on:
     paths:
       - ".github/workflows/sync-india-location-master.yml"
       - "scripts/build_india_location_crosscheck.py"
+      - "scripts/rebuild_station_district_coverage.py"
       - "data/admin/**"
       - "data/cng_stations.json"
       - "data/ev_charging_stations.csv"
@@ -30,10 +31,12 @@ jobs:
         run: python -m pip install --upgrade pandas pyarrow
       - name: Download LGD village snapshot and cross-check all station datasets
         run: python scripts/build_india_location_crosscheck.py
-      - name: Commit India location master and review reports
+      - name: Rebuild independent district coverage and zero-match queues
+        run: python scripts/rebuild_station_district_coverage.py
+      - name: Commit India geography masters and nationwide audit reports
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/admin reports/
-          git diff --cached --quiet || git commit -m "Refresh India LGD geography and nationwide station location audit"
+          git diff --cached --quiet || git commit -m "Refresh India LGD geography and nationwide station audits"
           git push
