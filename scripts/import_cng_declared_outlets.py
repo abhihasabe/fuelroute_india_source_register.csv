@@ -58,7 +58,15 @@ def main():
           if abs(s["latitude"]-c["latitude"])>.002 or abs(s["longitude"]-c["longitude"])>.002: continue
           if distance_m(s,c)<100: match=s;break
       if match:
-        match.setdefault("additional_sources",[]).append({"source":c["source"],"source_url":c["source_url"],"source_station_id":c["source_station_id"],"verification_status":c["verification_status"]});duplicates+=1
+        same_source_id = c["source_station_id"] and (
+            match.get("source_station_id") == c["source_station_id"] or any(
+                item.get("source_station_id") == c["source_station_id"]
+                for item in match.get("additional_sources", [])
+            )
+        )
+        if not same_source_id:
+          match.setdefault("additional_sources",[]).append({"source":c["source"],"source_url":c["source_url"],"source_station_id":c["source_station_id"],"verification_status":c["verification_status"]})
+        duplicates+=1
       else: stations.append(c);added+=1
     stations.sort(key=lambda x:(x.get("state") or "",x.get("city") or "",x.get("name") or ""))
     OUTPUT.write_text(json.dumps(stations,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
