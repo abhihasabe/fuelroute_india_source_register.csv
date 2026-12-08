@@ -13767,46 +13767,5 @@
     "city": "",
     "state": "West Bengal",
     "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-tasgaon-kadam-fuels",
-    "name": "Kadam Fuels & CNG",
-    "operator": "Bharat Petroleum Corporation Limited (BPCL)",
-    "latitude": 17.01015,
-    "longitude": 74.61035,
-    "city": "Tasgaon",
-    "district": "Sangli",
-    "state": "Maharashtra",
-    "pincode": "416312",
-    "address": "At Gat No. 56/1/2/1/A, NH 160, Tasgaon, Sangli, Maharashtra 416312",
-    "fuel": [
-      "CNG",
-      "Petrol",
-      "Diesel"
-    ],
-    "source": "cngwala",
-    "source_url": "https://www.cngwala.com/station/155c5a3a-35d9-498e-a09f-e74699e0e446",
-    "coordinate_source": "CNGWALA station listing",
-    "last_verified": "2026-12-08"
-  },
-  {
-    "id": "cng-tasgaon-sai-samarth-petroleum",
-    "name": "Bharat Petroleum CNG – Sai Samarth Petroleum",
-    "operator": "Bharat Petroleum Corporation Limited (BPCL)",
-    "latitude": 17.02616,
-    "longitude": 74.61207,
-    "city": "Tasgaon",
-    "district": "Sangli",
-    "state": "Maharashtra",
-    "pincode": "416312",
-    "address": "Tasgaon–Manerajuri Road, Vasumbe Phata, At Post Tasgaon, Sangli, Maharashtra 416312",
-    "fuel": [
-      "CNG",
-      "Petrol"
-    ],
-    "source": "cngwala",
-    "source_url": "https://www.cngwala.com/station/bd2e07f9-0b86-4e86-9a92-9e972f315c0b",
-    "coordinate_source": "CNGWALA station listing",
-    "last_verified": "2026-12-08"
   }
 ]
