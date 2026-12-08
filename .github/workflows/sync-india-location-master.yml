@@ -25,6 +25,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: fuelroute-india-location-audit
+  cancel-in-progress: false
+
 jobs:
   sync-and-audit:
     runs-on: ubuntu-latest
@@ -49,7 +53,11 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/admin reports/
           git diff --cached --quiet || git commit -m "Refresh India LGD geography and nationwide station audits"
-          git push
+          # Other commits may land while the lengthy nationwide audit is running.
+          # Rebase generated report changes onto the latest main before pushing.
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
       - name: Publish production-readiness status (release may remain blocked)
         run: |
           python scripts/production_readiness_gate.py
