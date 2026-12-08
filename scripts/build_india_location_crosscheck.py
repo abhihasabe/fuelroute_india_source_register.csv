@@ -9,7 +9,7 @@ ADMIN.mkdir(parents=True,exist_ok=True); REPORTS.mkdir(parents=True,exist_ok=Tru
 UPSTREAM="https://raw.githubusercontent.com/vanga/india-local-government-directory/main/data/"
 ATTRIBUTION="Local Government Directory (LGD), Government of India"
 EXPECTED=["Andaman and Nicobar Islands","Andhra Pradesh","Arunachal Pradesh","Assam","Bihar","Chandigarh","Chhattisgarh","Dadra and Nagar Haveli and Daman and Diu","Delhi","Goa","Gujarat","Haryana","Himachal Pradesh","Jammu and Kashmir","Jharkhand","Karnataka","Kerala","Ladakh","Lakshadweep","Madhya Pradesh","Maharashtra","Manipur","Meghalaya","Mizoram","Nagaland","Odisha","Puducherry","Punjab","Rajasthan","Sikkim","Tamil Nadu","Telangana","Tripura","Uttar Pradesh","Uttarakhand","West Bengal"]
-ALIASES={"jammukashmir":"jammuandkashmir","orissa":"odisha","pondicherry":"puducherry","uttaranchal":"uttarakhand","nctofdelhi":"delhi","dadraandnagarhavelianddamanddiu":"thedadraandnagarhavelianddamanddiu"}
+ALIASES={"jammukashmir":"jammuandkashmir","orissa":"odisha","pondicherry":"puducherry","uttaranchal":"uttarakhand","nctofdelhi":"delhi","thedadraandnagarhavelianddamanddiu":"dadraandnagarhavelianddamanddiu"}
 def norm(v):
  s=re.sub(r"[^a-z0-9]","",str(v or "").lower()); return ALIASES.get(s,s)
 def readj(p): return json.loads(p.read_text(encoding="utf-8"))
@@ -41,10 +41,15 @@ states=readj(ADMIN/"states.json"); districts=readj(ADMIN/"districts.json")
 subdistricts=readj(ADMIN/"subdistricts.json"); ulbs=readj(ADMIN/"urban_local_bodies.json")
 state_by_norm={norm(x["name"]):x for x in states}; district_by_state=defaultdict(dict)
 for d in districts: district_by_state[str(d.get("stateCode") or "")][norm(d["name"])]=d
-village_names=defaultdict(set); subdistrict_names=defaultdict(set); ulb_names=defaultdict(set)
-for x in villages[["state_code","village_name"]].dropna().itertuples(index=False): village_names[str(x.state_code)].add(norm(x.village_name))
-for x in subdistricts: subdistrict_names[str(x.get("stateCode") or "")].add(norm(x.get("name")))
-for x in ulbs: ulb_names[str(x.get("stateCode") or "")].add(norm(x.get("name")))
+village_names_by_district=defaultdict(set); village_names_by_state=defaultdict(set)
+subdistrict_names_by_district=defaultdict(set); ulb_names_by_state=defaultdict(set)
+for x in villages[["state_code","district_code","village_name"]].dropna().itertuples(index=False):
+ state_code=str(x.state_code); district_code=str(x.district_code); name=norm(x.village_name)
+ village_names_by_district[(state_code,district_code)].add(name); village_names_by_state[state_code].add(name)
+for x in subdistricts:
+ state_code=str(x.get("stateCode") or ""); district_code=str(x.get("districtCode") or "")
+ subdistrict_names_by_district[(state_code,district_code)].add(norm(x.get("name")))
+for x in ulbs: ulb_names_by_state[str(x.get("stateCode") or "")].add(norm(x.get("name")))
 vc=Counter(villages["state_code"].astype(str)); dc=Counter(str(x.get("stateCode") or "") for x in districts)
 sc=Counter(str(x.get("stateCode") or "") for x in subdistricts); uc=Counter(str(x.get("stateCode") or "") for x in ulbs)
 state_rows=[]
@@ -70,16 +75,28 @@ for ds,path,kind in datasets:
   st=state_by_norm.get(norm(state)); code=str(st["code"]) if st else ""
   dmatch=bool(district and norm(district) in district_by_state.get(code,{}))
   p=norm(place); kinds=[]
+  district_obj=district_by_state.get(code,{}).get(norm(district)) if district else None
+  district_code=str(district_obj.get("code") or "") if district_obj else ""
   if p and code:
-   if p in ulb_names[code]: kinds.append("urban_local_body")
-   if p in subdistrict_names[code]: kinds.append("subdistrict")
-   if p in village_names[code]: kinds.append("village")
+   # Prefer strict state + district hierarchy whenever a district is supplied.
+   if district_code:
+    if p in village_names_by_district[(code,district_code)]: kinds.append("village_in_matched_district")
+    if p in subdistrict_names_by_district[(code,district_code)]: kinds.append("subdistrict_in_matched_district")
+   # ULB source currently has no districtCode, so only a state-scoped fallback is possible.
+   if p in ulb_names_by_state[code]: kinds.append("urban_local_body_state_scope")
+   # If district was not supplied, retain a lower-confidence state-only candidate for review.
+   if not district:
+    if p in village_names_by_state[code]: kinds.append("village_state_only_candidate")
+    if any(p in names for (state_code,_),names in subdistrict_names_by_district.items() if state_code==code):
+     kinds.append("subdistrict_state_only_candidate")
   smatch=bool(st); pmatch=bool(kinds); reasons=[]
   if not smatch: reasons.append("state_not_exactly_matched_to_LGD")
   if not district: reasons.append("district_not_supplied_by_source")
   elif not dmatch: reasons.append("district_not_exactly_matched_to_LGD")
   if not place: reasons.append("city_village_not_supplied_by_source")
-  elif not pmatch: reasons.append("place_not_exactly_matched_to_ULB_subdistrict_or_village_name")
+  elif not pmatch: reasons.append("place_not_matched_within_supplied_district_or_state_scoped_ULB")
+  elif district and dmatch and not any(k.endswith("_in_matched_district") for k in kinds) and "urban_local_body_state_scope" in kinds:
+   reasons.append("place_only_matched_to_state_scoped_ULB_district_not_encoded_in_ULB_master")
   summary[(ds,"records")]+=1; summary[(ds,"state_match")]+=int(smatch)
   summary[(ds,"district_supplied")]+=int(bool(district)); summary[(ds,"district_match")]+=int(dmatch)
   summary[(ds,"place_supplied")]+=int(bool(place)); summary[(ds,"place_match")]+=int(pmatch)
@@ -91,7 +108,7 @@ summary_rows=[]
 for ds,_,_ in datasets:
  n=summary[(ds,"records")]
  if not n: continue
- summary_rows.append({"dataset":ds,"records":n,"state_exact_match":summary[(ds,"state_match")],"district_supplied":summary[(ds,"district_supplied")],"district_exact_match":summary[(ds,"district_match")],"place_supplied":summary[(ds,"place_supplied")],"place_exact_match":summary[(ds,"place_match")],"review_queue_rows":sum(1 for x in reviews if x["dataset"]==ds),"interpretation":"Exact administrative-name comparison only; unmatched city names may be legitimate localities not represented as LGD ULB/subdistrict/village names."})
+ summary_rows.append({"dataset":ds,"records":n,"state_exact_match":summary[(ds,"state_match")],"district_supplied":summary[(ds,"district_supplied")],"district_exact_match":summary[(ds,"district_match")],"place_supplied":summary[(ds,"place_supplied")],"place_exact_match":summary[(ds,"place_match")],"review_queue_rows":sum(1 for x in reviews if x["dataset"]==ds),"interpretation":"Hierarchical exact-name comparison; ULB source has state scope only because districtCode is absent; unmatched names may be legitimate localities."})
 writecsv(REPORTS/"station_location_crosscheck_summary.csv",summary_rows,["dataset","records","state_exact_match","district_supplied","district_exact_match","place_supplied","place_exact_match","review_queue_rows","interpretation"])
 source_meta={"administrative_standard":"Local Government Directory (LGD), Government of India","official_source":"https://lgdirectory.gov.in/","open_data_catalog":"https://data.gov.in/catalog/local-government-directory-lgd","village_source_mirror":"https://github.com/vanga/india-local-government-directory","village_source_metadata":meta,"village_parquet_sha256_verified":digest,"state_district_subdistrict_ulb_snapshot":"2026-09-23","attribution_required":"Local Government Directory (LGD), Government of India","limitations":["LGD administrative names and codes are not fuel-station inventories.","Village export may lag the latest LGD portal.","Urban Local Bodies are separate from revenue villages; informal city/locality names may not exactly equal ULB names.","A station place-name match does not prove that the station exists, is open, or dispenses a fuel.","Do not auto-delete nearby station records or overwrite original source fields based only on name matching."]}
 (ADMIN/"source_metadata.json").write_text(json.dumps(source_meta,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
