@@ -107,3 +107,10 @@ Do not treat any third-party "active" label or community queue report as confirm
 CNGbunk's homepage advertises 14,594 records, while its individual detail page footer also describes 480+ verified bunks and says 14,000+ are verified. This presentation is internally ambiguous; do not treat either figure as a verified national station count without clarification from the publisher. The 25 corridor rows are only the route-list entries visible on the inspected page, not a full export.
 
 The extraction framework is committed but has not been run against the live websites from CI in this change. Its crawl must first pass robots.txt and publisher terms checks; any source that disallows automated collection is skipped. The 93 rows above were manually transcribed from public page text and retain the exact page URL as provenance.
+
+
+### CNGRadar city coverage index (9 Dec 2026)
+
+Added `data/cng_source_city_coverage_cngradar_top24.csv` with 24 city-page aggregate observations from CNGRadar's national landing page. The advertised counts sum to 2183 across these 24 named city pages, but this is a page-coverage subtotal, not a count of unique stations: city boundaries may overlap (for example Mumbai/Navi Mumbai), city labels may include wider regions, and the source describes locations as indicative. Do not add this subtotal to the station inventory or compare it directly to PNGRB's GA/state aggregate.
+
+The CSV preserves each city's own source page URL and marks every row `city_aggregate_not_station_rows` / `source_claim_unverified`. It is useful for prioritizing detailed city-page extraction and gap checks only.
