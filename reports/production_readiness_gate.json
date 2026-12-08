@@ -31,14 +31,14 @@
     {
       "criterion": "EV operators and connector inventories reconciled",
       "status": "FAIL",
-      "evidence": "235 operator labels in current EV snapshot; operator source register missing; blank connector rows: 15713",
-      "blocker": "Create and populate an operator-by-operator primary-source register, archive station/connector feeds and reconcile each site and connector. A list of operator labels is not source reconciliation."
+      "evidence": "235 operator labels in snapshot; 235 tracked in register; 0 with archived station-level exports; blank connector rows: 15713",
+      "blocker": "For every operator label, confirm the operator identity, capture an official station/connector feed with retrieval date and licence terms, reconcile station IDs and connector counts, and resolve blank connector records."
     },
     {
       "criterion": "Petrol and diesel OMC outlet reconciliation",
       "status": "FAIL",
-      "evidence": "OMC primary-source register missing; petrol/diesel snapshots are third-party source extracts",
-      "blocker": "Capture official IOCL, BPCL, HPCL and other active retail-network locator exports and reconcile outlet IDs, names, coordinates and fuel declarations."
+      "evidence": "7 OMC/discovery rows tracked; 0 with archived official station-level exports; petrol/diesel snapshots remain third-party source extracts",
+      "blocker": "Capture official IOCL, BPCL, HPCL and all other active retail-network locator exports, document licence terms, and reconcile outlet IDs, names, coordinates and fuel declarations."
     },
     {
       "criterion": "Missing stations verified against primary sources",
