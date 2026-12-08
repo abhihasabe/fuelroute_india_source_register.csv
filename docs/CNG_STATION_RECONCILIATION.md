@@ -124,3 +124,11 @@ These 10 are a sample from the 145 entries advertised on CNGRadar's Pune city pa
 
 
 A second batch of 10 individually opened CNGRadar Pune detail pages is stored in `data/cng_source_observations_cngradar_pune_next10.csv`. This brings the CNGRadar Pune detail-page sample to 20 observations (first 10 + next 10). Several addresses are in outlying talukas/settlements such as Shirur, Khed/Rajgurunagar, Ambegaon, Kurkumbh, Alephata and Mulshi even though the source city page labels them Pune. This is direct evidence that source city labels must not be blindly copied into FuelRoute's administrative district fields.
+
+
+### CNGRadar Maharashtra state-city coverage observations (9 Dec 2026)
+
+Added `data/cng_source_city_coverage_cngradar_maharashtra.csv` with the 96 city/area labels and advertised counts displayed on CNGRadar's Maharashtra state page. The page reports 963 locations across 96 cities; the 96 displayed city/area counts sum to 963. These are source-published city aggregates, not 963 independently inspected station records. Preserve the source labels exactly: entries include municipal areas, wider regions, industrial areas and nearby settlements (for example Mumbai/Navi Mumbai, Pune/Pimpri Chinchwad, MIHAN and Umbergaon). Do not assume these labels correspond to LGD districts, towns or villages, and do not sum them with other city pages because boundaries can overlap.
+
+Source: https://www.cngradar.in/state/maharashtra
+All rows are marked `city_aggregate_not_station_rows` and `source_claim_unverified`. Use this file to prioritize subsequent station-level acquisition and administrative-boundary reconciliation only. CNGRadar's methodology states that its location data is indicative, not official/live.
