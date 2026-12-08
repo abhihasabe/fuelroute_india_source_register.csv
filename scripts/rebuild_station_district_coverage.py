@@ -30,6 +30,7 @@ DATASETS = [
 
 STATE_ALIASES = {
     "jammu&kashmir": "jammuandkashmir",
+    "jammukashmir": "jammuandkashmir",
     "jammuandkashmir": "jammuandkashmir",
     "nctofdelhi": "delhi",
     "newdelhi": "delhi",
