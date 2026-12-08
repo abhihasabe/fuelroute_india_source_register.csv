@@ -1,0 +1,76 @@
+name: Build nationwide road network baseline
+
+on:
+  workflow_dispatch:
+    inputs:
+      max_features:
+        description: "QA-only feature cap (0 = full India extract)"
+        required: false
+        default: "0"
+  schedule:
+    - cron: "20 3 1 * *"
+  push:
+    branches: [main]
+    paths:
+      - "scripts/build_nationwide_roads.py"
+      - "requirements-road.txt"
+      - ".github/workflows/build-nationwide-roads.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: nationwide-road-network
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements-road.txt
+      - name: Install GIS dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y lib expat1 libspatialindex-dev
+          python -m pip install --upgrade pip
+          pip install -r requirements-road.txt
+      - name: Build India road baseline
+        env:
+          MAX_FEATURES: ${{ github.event.inputs.max_features || '0' }}
+        run: |
+          python scripts/build_nationwide_roads.py --output-dir data/roads/osm --max-features "${MAX_FEATURES}"
+      - name: Validate output and preserve source manifest
+        run: |
+          python - <<'PY'
+          import gzip, json
+          from pathlib import Path
+          p=Path("data/roads/osm/road_segments.geojsonl.gz")
+          count=0
+          with gzip.open(p,"rt",encoding="utf-8") as f:
+              for line in f:
+                  feature=json.loads(line)
+                  assert feature.get("type")=="Feature"
+                  assert feature.get("geometry",{}).get("type") in ("LineString","MultiLineString")
+                  props=feature.get("properties",{})
+                  assert props.get("road_segment_id")
+                  assert props.get("primary_class") in ("NH","NE","SH","MDR","ODR","VR","UR","OTHER")
+                  count+=1
+          report=json.loads(Path("data/roads/osm/road_ingestion_report.json").read_text())
+          assert count==report["feature_count"] and count>0
+          print(f"Validated {count:,} road features")
+          PY
+      - name: Upload road data and report
+        uses: actions/upload-artifact@v4
+        with:
+          name: fuelroute-india-road-network-${{ github.run_number }}
+          path: |
+            data/roads/osm/road_segments.geojsonl.gz
+            data/roads/osm/road_ingestion_report.json
+          if-no-files-found: error
+          retention-days: 30
