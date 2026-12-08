@@ -57,13 +57,20 @@ def main():
     village_state_count = vm.get("state_count")
     village_district_count = vm.get("district_count")
     village_subdistrict_count = vm.get("subdistrict_count")
-    # The village export is a separate administrative layer. A count mismatch
-    # must remain visible until its codes are reconciled with current LGD masters.
-    admin_districts = district_count
+    # Compare every published hierarchy count, not just states and districts.
+    # The builder's canonical LGD subdistrict master is the current baseline.
+    subdistrict_master_path = DATA / "admin" / "subdistricts.json"
+    subdistrict_master = read_json(subdistrict_master_path) if subdistrict_master_path.exists() else []
+    current_subdistrict_count = len(subdistrict_master)
+    hierarchy_counts_match = (
+        village_state_count == admin_matched == 36
+        and village_district_count == district_count
+        and village_subdistrict_count == current_subdistrict_count
+    )
     results.append(gate("Village/subdistrict/district master version consistency",
-        "PASS" if village_state_count == 36 and village_district_count == admin_districts else "PARTIAL",
-        f"Village snapshot metadata: {village_state_count} states, {village_district_count} districts, {village_subdistrict_count} subdistricts; current district master: {admin_districts}",
-        "Reconcile village-export codes against the current LGD state/district/subdistrict masters; document retired, split and zero-village administrative units."))
+        "PASS" if hierarchy_counts_match else "PARTIAL",
+        f"Village snapshot metadata: {village_state_count} states, {village_district_count} districts, {village_subdistrict_count} subdistricts; current LGD masters: {admin_matched} states, {district_count} districts, {current_subdistrict_count} subdistricts",
+        "Reconcile village-export state, district and subdistrict codes against current LGD masters; document additions, retirements, splits, merges and zero-village administrative units."))
 
     cgd = read_csv(cgd_path) if cgd_path.exists() else []
     captured = sum(1 for r in cgd if str(r.get("official_station_list_captured", "")).lower() == "yes")
