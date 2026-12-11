@@ -1,0 +1,77 @@
+name: Build nationwide road network baseline
+
+on:
+  workflow_dispatch:
+    inputs:
+      max_features:
+        description: "QA-only feature cap (0 = full India extract)"
+        required: false
+        default: "0"
+  schedule:
+    - cron: "20 3 1 * *"
+  pull_request:
+    branches: [main]
+    paths:
+      - "scripts/build_nationwide_roads.py"
+      - "scripts/validate_road_network.py"
+      - "config/road_taxonomy.json"
+      - "requirements-road.txt"
+      - ".github/workflows/build-nationwide-roads.yml"
+  push:
+    branches: [main]
+    paths:
+      - "scripts/build_nationwide_roads.py"
+      - "requirements-road.txt"
+      - ".github/workflows/build-nationwide-roads.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: nationwide-road-network
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements-road.txt
+      - name: Compile Python scripts
+        run: python -m py_compile scripts/build_nationwide_roads.py scripts/validate_road_network.py
+      - name: Validate test fixture (pull request)
+        if: github.event_name == 'pull_request'
+        run: python scripts/validate_road_network.py --input tests/fixtures/road_sample.geojsonl --report /tmp/road-test-report.json
+      - name: Install GIS dependencies
+        if: github.event_name != 'pull_request'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libexpat1 libspatialindex-dev
+          python -m pip install --upgrade pip
+          pip install -r requirements-road.txt
+      - name: Build India road baseline
+        if: github.event_name != 'pull_request'
+        env:
+          MAX_FEATURES: ${{ github.event.inputs.max_features || '0' }}
+        run: |
+          python scripts/build_nationwide_roads.py --output-dir data/roads/osm --max-features "${MAX_FEATURES}"
+      - name: Validate compressed GeoJSONL
+        if: github.event_name != 'pull_request'
+        run: |
+          python scripts/validate_road_network.py --input data/roads/osm/road_segments.geojsonl.gz --report reports/road_network_validation.json
+      - name: Upload road data and report
+        if: github.event_name != 'pull_request'
+        uses: actions/upload-artifact@v4
+        with:
+          name: fuelroute-india-road-network-${{ github.run_number }}
+          path: |
+            data/roads/osm/road_segments.geojsonl.gz
+            data/roads/osm/road_ingestion_report.json
+            reports/road_network_validation.json
+          if-no-files-found: error
+          retention-days: 30
